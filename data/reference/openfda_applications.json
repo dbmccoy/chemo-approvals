@@ -1,4 +1,5 @@
 {
+ "abecma": [],
  "abraxane": [
   {
    "application_number": "NDA021660",
@@ -146,6 +147,7 @@
    "submissions": []
   }
  ],
+ "adstiladrin": [],
  "afinitor": [
   {
    "application_number": "NDA022334",
@@ -526,6 +528,7 @@
    ]
   }
  ],
+ "amtagvi": [],
  "arimidex": [
   {
    "application_number": "NDA020541",
@@ -717,6 +720,7 @@
    ]
   }
  ],
+ "aucatzyl": [],
  "augtyro": [
   {
    "application_number": "NDA218213",
@@ -1340,6 +1344,7 @@
    ]
   }
  ],
+ "breyanzi": [],
  "brukinsa": [
   {
    "application_number": "NDA213217",
@@ -1702,6 +1707,7 @@
    ]
   }
  ],
+ "carvykti": [],
  "casodex": [
   {
    "application_number": "NDA022310",
@@ -3731,6 +3737,40 @@
    ]
   }
  ],
+ "gomekli": [
+  {
+   "application_number": "NDA219379",
+   "brand_names": [
+    "GOMEKLI"
+   ],
+   "sponsor_name": "SPRINGWORKS",
+   "submissions": [
+    {
+     "class": "TYPE 1",
+     "date": "2025-02-11",
+     "number": "1",
+     "priority": "PRIORITY",
+     "type": "ORIG"
+    }
+   ]
+  },
+  {
+   "application_number": "NDA219389",
+   "brand_names": [
+    "GOMEKLI"
+   ],
+   "sponsor_name": "SPRINGWORKS",
+   "submissions": [
+    {
+     "class": "TYPE 3",
+     "date": "2025-02-11",
+     "number": "1",
+     "priority": "PRIORITY",
+     "type": "ORIG"
+    }
+   ]
+  }
+ ],
  "halaven": [
   {
    "application_number": "NDA201532",
@@ -4679,6 +4719,7 @@
    ]
   }
  ],
+ "imlygic": [],
  "inlyta": [
   {
    "application_number": "NDA202324",
@@ -4915,6 +4956,24 @@
      "number": "4",
      "priority": "STANDARD",
      "type": "SUPPL"
+    }
+   ]
+  }
+ ],
+ "iwilfin": [
+  {
+   "application_number": "NDA215500",
+   "brand_names": [
+    "IWILFIN"
+   ],
+   "sponsor_name": "USWM",
+   "submissions": [
+    {
+     "class": "TYPE 5",
+     "date": "2023-12-13",
+     "number": "1",
+     "priority": "PRIORITY",
+     "type": "ORIG"
     }
    ]
   }
@@ -6234,6 +6293,61 @@
    ]
   }
  ],
+ "koselugo": [
+  {
+   "application_number": "NDA213756",
+   "brand_names": [
+    "KOSELUGO"
+   ],
+   "sponsor_name": "ASTRAZENECA",
+   "submissions": [
+    {
+     "class": "TYPE 1",
+     "date": "2020-04-10",
+     "number": "1",
+     "priority": "PRIORITY",
+     "type": "ORIG"
+    },
+    {
+     "class": "EFFICACY",
+     "date": "2024-01-24",
+     "number": "4",
+     "priority": "STANDARD",
+     "type": "SUPPL"
+    },
+    {
+     "class": "EFFICACY",
+     "date": "2025-09-10",
+     "number": "5",
+     "priority": "PRIORITY",
+     "type": "SUPPL"
+    },
+    {
+     "class": "EFFICACY",
+     "date": "2025-11-19",
+     "number": "6",
+     "priority": "STANDARD",
+     "type": "SUPPL"
+    }
+   ]
+  },
+  {
+   "application_number": "NDA219943",
+   "brand_names": [
+    "KOSELUGO"
+   ],
+   "sponsor_name": "ASTRAZENECA",
+   "submissions": [
+    {
+     "class": "TYPE 3",
+     "date": "2025-09-10",
+     "number": "1",
+     "priority": "PRIORITY",
+     "type": "ORIG"
+    }
+   ]
+  }
+ ],
  "krazati": [
   {
    "application_number": "NDA216340",
@@ -6259,6 +6373,7 @@
    ]
   }
  ],
+ "kymriah": [],
  "kyprolis": [
   {
    "application_number": "NDA202714",
@@ -7790,6 +7905,54 @@
    ]
   }
  ],
+ "ojemda": [
+  {
+   "application_number": "NDA217700",
+   "brand_names": [
+    "OJEMDA"
+   ],
+   "sponsor_name": "DAY ONE BIOPHARMS",
+   "submissions": [
+    {
+     "class": "TYPE 1",
+     "date": "2024-04-23",
+     "number": "1",
+     "priority": "PRIORITY",
+     "type": "ORIG"
+    },
+    {
+     "class": "EFFICACY",
+     "date": "2025-08-27",
+     "number": "2",
+     "priority": "STANDARD",
+     "type": "SUPPL"
+    }
+   ]
+  },
+  {
+   "application_number": "NDA218033",
+   "brand_names": [
+    "OJEMDA"
+   ],
+   "sponsor_name": "DAY ONE BIOPHARMS",
+   "submissions": [
+    {
+     "class": "TYPE 3",
+     "date": "2024-04-23",
+     "number": "1",
+     "priority": "PRIORITY",
+     "type": "ORIG"
+    },
+    {
+     "class": "EFFICACY",
+     "date": "2025-08-27",
+     "number": "2",
+     "priority": "STANDARD",
+     "type": "SUPPL"
+    }
+   ]
+  }
+ ],
  "ojjaara": [
   {
    "application_number": "NDA216873",
@@ -8931,6 +9094,7 @@
    ]
   }
  ],
+ "provenge": [],
  "purinethol": [
   {
    "application_number": "NDA009053",
@@ -10798,6 +10962,8 @@
    ]
   }
  ],
+ "tecartus": [],
+ "tecelra": [],
  "tecentriq": [
   {
    "application_number": "BLA761041",
@@ -13098,6 +13264,7 @@
    ]
   }
  ],
+ "yescarta": [],
  "yondelis": [
   {
    "application_number": "NDA207953",

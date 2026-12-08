@@ -11,6 +11,6 @@ jobs:
       - name: Build (validates seed data)
         run: python3 scripts/build.py
       - name: Generated files are up to date
-        run: git diff --exit-code -- data/caboodle sql/tsql/02_load.sql
+        run: git diff --exit-code -- data/caboodle sql
       - name: Tests
         run: python3 -m unittest discover -s tests -v

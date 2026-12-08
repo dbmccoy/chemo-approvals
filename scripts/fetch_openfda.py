@@ -1,4 +1,4 @@
-"""Fetch Drugs@FDA application history for every drug in data/seed/drug.csv.
+"""Fetch Drugs@FDA application history for every drug in data/seed/drug.tsv.
 
 Writes data/reference/openfda_applications.json, a cache keyed by drug_id that
 holds each matching NDA/BLA with its original approval and every approved
@@ -18,7 +18,7 @@ import urllib.request
 from pathlib import Path
 
 ROOT = Path(__file__).resolve().parent.parent
-SEED = ROOT / "data" / "seed" / "drug.csv"
+SEED = ROOT / "data" / "seed" / "drug.tsv"
 CACHE = ROOT / "data" / "reference" / "openfda_applications.json"
 ENDPOINT = "https://api.fda.gov/drug/drugsfda.json"
 
@@ -89,11 +89,12 @@ def brand_matches(product_brand, brand):
 def main(only):
     cache = json.loads(CACHE.read_text()) if CACHE.exists() else {}
     with SEED.open() as f:
-        drugs = list(csv.DictReader(f))
+        drugs = list(csv.DictReader(f, delimiter="\t"))
     for d in drugs:
         if only and d["drug_id"] not in only:
             continue
-        if not d["brand_name"]:
+        # CBER-regulated products (cell and gene therapies) are not in Drugs@FDA.
+        if not d["brand_name"] or d["regulatory_center"] == "CBER":
             cache[d["drug_id"]] = []
             continue
         cache[d["drug_id"]] = fetch(d["brand_name"])

@@ -1,0 +1,274 @@
+drug_id	generic_name	brand_name	pharmaceutical_class	pharmaceutical_subclass	route	is_cytotoxic	molecule_type	regulatory_center
+mustargen	mechlorethamine	Mustargen	Alkylating agent	Nitrogen mustard	IV	1	Small molecule	CDER
+cytoxan	cyclophosphamide	Cytoxan	Alkylating agent	Nitrogen mustard	IV/PO	1	Small molecule	CDER
+ifex	ifosfamide	Ifex	Alkylating agent	Nitrogen mustard	IV	1	Small molecule	CDER
+alkeran	melphalan	Alkeran	Alkylating agent	Nitrogen mustard	IV/PO	1	Small molecule	CDER
+pepaxto	melphalan flufenamide	Pepaxto	Alkylating agent	Peptide-drug conjugate	IV	1	Small molecule	CDER
+treanda	bendamustine	Treanda	Alkylating agent	Nitrogen mustard	IV	1	Small molecule	CDER
+leukeran	chlorambucil	Leukeran	Alkylating agent	Nitrogen mustard	PO	1	Small molecule	CDER
+myleran	busulfan	Myleran	Alkylating agent	Alkyl sulfonate	PO	1	Small molecule	CDER
+busulfex	busulfan	Busulfex	Alkylating agent	Alkyl sulfonate	IV	1	Small molecule	CDER
+bicnu	carmustine	BiCNU	Alkylating agent	Nitrosourea	IV	1	Small molecule	CDER
+gliadel	carmustine	Gliadel	Alkylating agent	Nitrosourea	Intracavitary implant	1	Small molecule	CDER
+gleostine	lomustine	Gleostine	Alkylating agent	Nitrosourea	PO	1	Small molecule	CDER
+zanosar	streptozocin	Zanosar	Alkylating agent	Nitrosourea	IV	1	Small molecule	CDER
+tepadina	thiotepa	Tepadina	Alkylating agent	Ethylenimine	IV/Intravesical	1	Small molecule	CDER
+dtic	dacarbazine	DTIC-Dome	Alkylating agent	Triazene	IV	1	Small molecule	CDER
+temodar	temozolomide	Temodar	Alkylating agent	Triazene	PO/IV	1	Small molecule	CDER
+matulane	procarbazine	Matulane	Alkylating agent	Methylhydrazine	PO	1	Small molecule	CDER
+hexalen	altretamine	Hexalen	Alkylating agent	Triazine	PO	1	Small molecule	CDER
+yondelis	trabectedin	Yondelis	Alkylating agent	Tetrahydroisoquinoline alkaloid	IV	1	Small molecule	CDER
+zepzelca	lurbinectedin	Zepzelca	Alkylating agent	Tetrahydroisoquinoline alkaloid	IV	1	Small molecule	CDER
+platinol	cisplatin	Platinol	Platinum compound	Platinum	IV	1	Small molecule	CDER
+paraplatin	carboplatin	Paraplatin	Platinum compound	Platinum	IV	1	Small molecule	CDER
+eloxatin	oxaliplatin	Eloxatin	Platinum compound	Platinum	IV	1	Small molecule	CDER
+methotrexate	methotrexate		Antimetabolite	Folate antagonist	IV/IM/IT/PO	1	Small molecule	CDER
+alimta	pemetrexed	Alimta	Antimetabolite	Folate antagonist	IV	1	Small molecule	CDER
+folotyn	pralatrexate	Folotyn	Antimetabolite	Folate antagonist	IV	1	Small molecule	CDER
+adrucil	fluorouracil	Adrucil	Antimetabolite	Pyrimidine analog	IV	1	Small molecule	CDER
+xeloda	capecitabine	Xeloda	Antimetabolite	Pyrimidine analog	PO	1	Small molecule	CDER
+fudr	floxuridine	FUDR	Antimetabolite	Pyrimidine analog	Intra-arterial	1	Small molecule	CDER
+lonsurf	trifluridine and tipiracil	Lonsurf	Antimetabolite	Pyrimidine analog	PO	1	Small molecule	CDER
+cytosar	cytarabine	Cytosar-U	Antimetabolite	Pyrimidine analog	IV/SC/IT	1	Small molecule	CDER
+depocyt	cytarabine liposome	DepoCyt	Antimetabolite	Pyrimidine analog	IT	1	Small molecule	CDER
+gemzar	gemcitabine	Gemzar	Antimetabolite	Pyrimidine analog	IV	1	Small molecule	CDER
+vidaza	azacitidine	Vidaza	Antimetabolite	Hypomethylating agent	IV/SC	1	Small molecule	CDER
+onureg	azacitidine	Onureg	Antimetabolite	Hypomethylating agent	PO	1	Small molecule	CDER
+dacogen	decitabine	Dacogen	Antimetabolite	Hypomethylating agent	IV	1	Small molecule	CDER
+inqovi	decitabine and cedazuridine	Inqovi	Antimetabolite	Hypomethylating agent	PO	1	Small molecule	CDER
+fludara	fludarabine	Fludara	Antimetabolite	Purine analog	IV	1	Small molecule	CDER
+leustatin	cladribine	Leustatin	Antimetabolite	Purine analog	IV	1	Small molecule	CDER
+clolar	clofarabine	Clolar	Antimetabolite	Purine analog	IV	1	Small molecule	CDER
+arranon	nelarabine	Arranon	Antimetabolite	Purine analog	IV	1	Small molecule	CDER
+nipent	pentostatin	Nipent	Antimetabolite	Purine analog	IV	1	Small molecule	CDER
+purinethol	mercaptopurine	Purinethol	Antimetabolite	Purine analog	PO	1	Small molecule	CDER
+tabloid	thioguanine	Tabloid	Antimetabolite	Purine analog	PO	1	Small molecule	CDER
+hydrea	hydroxyurea	Hydrea	Antimetabolite	Ribonucleotide reductase inhibitor	PO	1	Small molecule	CDER
+adriamycin	doxorubicin	Adriamycin	Antitumor antibiotic	Anthracycline	IV	1	Small molecule	CDER
+doxil	doxorubicin liposomal	Doxil	Antitumor antibiotic	Anthracycline	IV	1	Small molecule	CDER
+cerubidine	daunorubicin	Cerubidine	Antitumor antibiotic	Anthracycline	IV	1	Small molecule	CDER
+vyxeos	daunorubicin and cytarabine liposome	Vyxeos	Antitumor antibiotic	Anthracycline + pyrimidine analog	IV	1	Small molecule	CDER
+ellence	epirubicin	Ellence	Antitumor antibiotic	Anthracycline	IV	1	Small molecule	CDER
+idamycin	idarubicin	Idamycin	Antitumor antibiotic	Anthracycline	IV	1	Small molecule	CDER
+novantrone	mitoxantrone	Novantrone	Antitumor antibiotic	Anthracenedione	IV	1	Small molecule	CDER
+valstar	valrubicin	Valstar	Antitumor antibiotic	Anthracycline	Intravesical	1	Small molecule	CDER
+blenoxane	bleomycin	Blenoxane	Antitumor antibiotic	Glycopeptide	IV/IM/SC	1	Small molecule	CDER
+cosmegen	dactinomycin	Cosmegen	Antitumor antibiotic	Actinomycin	IV	1	Small molecule	CDER
+mutamycin	mitomycin	Mutamycin	Antitumor antibiotic	Mitomycin	IV	1	Small molecule	CDER
+jelmyto	mitomycin	Jelmyto	Antitumor antibiotic	Mitomycin	Pyelocalyceal	1	Small molecule	CDER
+camptosar	irinotecan	Camptosar	Topoisomerase inhibitor	Topoisomerase I	IV	1	Small molecule	CDER
+onivyde	irinotecan liposome	Onivyde	Topoisomerase inhibitor	Topoisomerase I	IV	1	Small molecule	CDER
+hycamtin	topotecan	Hycamtin	Topoisomerase inhibitor	Topoisomerase I	IV/PO	1	Small molecule	CDER
+vepesid	etoposide	VePesid	Topoisomerase inhibitor	Topoisomerase II	IV/PO	1	Small molecule	CDER
+etopophos	etoposide phosphate	Etopophos	Topoisomerase inhibitor	Topoisomerase II	IV	1	Small molecule	CDER
+taxol	paclitaxel	Taxol	Microtubule inhibitor	Taxane	IV	1	Small molecule	CDER
+abraxane	paclitaxel protein-bound	Abraxane	Microtubule inhibitor	Taxane	IV	1	Small molecule	CDER
+taxotere	docetaxel	Taxotere	Microtubule inhibitor	Taxane	IV	1	Small molecule	CDER
+jevtana	cabazitaxel	Jevtana	Microtubule inhibitor	Taxane	IV	1	Small molecule	CDER
+oncovin	vincristine	Oncovin	Microtubule inhibitor	Vinca alkaloid	IV	1	Small molecule	CDER
+marqibo	vincristine sulfate liposome	Marqibo	Microtubule inhibitor	Vinca alkaloid	IV	1	Small molecule	CDER
+velban	vinblastine	Velban	Microtubule inhibitor	Vinca alkaloid	IV	1	Small molecule	CDER
+navelbine	vinorelbine	Navelbine	Microtubule inhibitor	Vinca alkaloid	IV	1	Small molecule	CDER
+halaven	eribulin	Halaven	Microtubule inhibitor	Halichondrin	IV	1	Small molecule	CDER
+ixempra	ixabepilone	Ixempra	Microtubule inhibitor	Epothilone	IV	1	Small molecule	CDER
+emcyt	estramustine	Emcyt	Microtubule inhibitor	Estrogen-nitrogen mustard	PO	1	Small molecule	CDER
+trisenox	arsenic trioxide	Trisenox	Differentiating agent	Arsenical	IV	1	Small molecule	CDER
+vesanoid	tretinoin	Vesanoid	Differentiating agent	Retinoid	PO	0	Small molecule	CDER
+erwinaze	asparaginase Erwinia chrysanthemi	Erwinaze	Enzyme	Asparaginase	IM/IV	1	Biologic	CDER
+rylaze	asparaginase Erwinia chrysanthemi (recombinant)-rywn	Rylaze	Enzyme	Asparaginase	IM	1	Biologic	CDER
+oncaspar	pegaspargase	Oncaspar	Enzyme	Asparaginase	IM/IV	1	Biologic	CDER
+asparlas	calaspargase pegol-mknl	Asparlas	Enzyme	Asparaginase	IV	1	Biologic	CDER
+synribo	omacetaxine mepesuccinate	Synribo	Protein synthesis inhibitor	Cephalotaxine	SC	1	Small molecule	CDER
+lysodren	mitotane	Lysodren	Adrenolytic	Adrenal cytotoxic	PO	1	Small molecule	CDER
+targretin	bexarotene	Targretin	Retinoid	RXR agonist	PO	0	Small molecule	CDER
+istodax	romidepsin	Istodax	Epigenetic modifier	HDAC inhibitor	IV	0	Small molecule	CDER
+zolinza	vorinostat	Zolinza	Epigenetic modifier	HDAC inhibitor	PO	0	Small molecule	CDER
+beleodaq	belinostat	Beleodaq	Epigenetic modifier	HDAC inhibitor	IV	0	Small molecule	CDER
+farydak	panobinostat	Farydak	Epigenetic modifier	HDAC inhibitor	PO	0	Small molecule	CDER
+tazverik	tazemetostat	Tazverik	Epigenetic modifier	EZH2 inhibitor	PO	0	Small molecule	CDER
+revuforj	revumenib	Revuforj	Epigenetic modifier	Menin inhibitor	PO	0	Small molecule	CDER
+xpovio	selinexor	Xpovio	Nuclear export inhibitor	XPO1 inhibitor	PO	0	Small molecule	CDER
+venclexta	venetoclax	Venclexta	Apoptosis modulator	BCL-2 inhibitor	PO	0	Small molecule	CDER
+velcade	bortezomib	Velcade	Proteasome inhibitor	Proteasome inhibitor	IV/SC	0	Small molecule	CDER
+kyprolis	carfilzomib	Kyprolis	Proteasome inhibitor	Proteasome inhibitor	IV	0	Small molecule	CDER
+ninlaro	ixazomib	Ninlaro	Proteasome inhibitor	Proteasome inhibitor	PO	0	Small molecule	CDER
+thalomid	thalidomide	Thalomid	Immunomodulator	Thalidomide analog	PO	0	Small molecule	CDER
+revlimid	lenalidomide	Revlimid	Immunomodulator	Thalidomide analog	PO	0	Small molecule	CDER
+pomalyst	pomalidomide	Pomalyst	Immunomodulator	Thalidomide analog	PO	0	Small molecule	CDER
+proleukin	aldesleukin	Proleukin	Cytokine	Interleukin-2	IV	0	Biologic	CDER
+intron_a	interferon alfa-2b	Intron A	Cytokine	Interferon	IM/SC/IV	0	Biologic	CDER
+kimmtrak	tebentafusp-tebn	Kimmtrak	Bispecific T-cell engager	gp100 x CD3	IV	0	Biologic	CDER
+gleevec	imatinib	Gleevec	Kinase inhibitor	BCR-ABL / KIT / PDGFR	PO	0	Small molecule	CDER
+sprycel	dasatinib	Sprycel	Kinase inhibitor	BCR-ABL	PO	0	Small molecule	CDER
+tasigna	nilotinib	Tasigna	Kinase inhibitor	BCR-ABL	PO	0	Small molecule	CDER
+bosulif	bosutinib	Bosulif	Kinase inhibitor	BCR-ABL	PO	0	Small molecule	CDER
+iclusig	ponatinib	Iclusig	Kinase inhibitor	BCR-ABL	PO	0	Small molecule	CDER
+scemblix	asciminib	Scemblix	Kinase inhibitor	BCR-ABL (STAMP)	PO	0	Small molecule	CDER
+iressa	gefitinib	Iressa	Kinase inhibitor	EGFR	PO	0	Small molecule	CDER
+tarceva	erlotinib	Tarceva	Kinase inhibitor	EGFR	PO	0	Small molecule	CDER
+gilotrif	afatinib	Gilotrif	Kinase inhibitor	EGFR/HER2	PO	0	Small molecule	CDER
+tagrisso	osimertinib	Tagrisso	Kinase inhibitor	EGFR	PO	0	Small molecule	CDER
+vizimpro	dacomitinib	Vizimpro	Kinase inhibitor	EGFR	PO	0	Small molecule	CDER
+exkivity	mobocertinib	Exkivity	Kinase inhibitor	EGFR exon 20	PO	0	Small molecule	CDER
+lazcluze	lazertinib	Lazcluze	Kinase inhibitor	EGFR	PO	0	Small molecule	CDER
+tykerb	lapatinib	Tykerb	Kinase inhibitor	EGFR/HER2	PO	0	Small molecule	CDER
+nerlynx	neratinib	Nerlynx	Kinase inhibitor	HER2	PO	0	Small molecule	CDER
+tukysa	tucatinib	Tukysa	Kinase inhibitor	HER2	PO	0	Small molecule	CDER
+xalkori	crizotinib	Xalkori	Kinase inhibitor	ALK/ROS1/MET	PO	0	Small molecule	CDER
+zykadia	ceritinib	Zykadia	Kinase inhibitor	ALK	PO	0	Small molecule	CDER
+alecensa	alectinib	Alecensa	Kinase inhibitor	ALK	PO	0	Small molecule	CDER
+alunbrig	brigatinib	Alunbrig	Kinase inhibitor	ALK	PO	0	Small molecule	CDER
+lorbrena	lorlatinib	Lorbrena	Kinase inhibitor	ALK/ROS1	PO	0	Small molecule	CDER
+rozlytrek	entrectinib	Rozlytrek	Kinase inhibitor	TRK/ROS1	PO	0	Small molecule	CDER
+vitrakvi	larotrectinib	Vitrakvi	Kinase inhibitor	TRK	PO	0	Small molecule	CDER
+augtyro	repotrectinib	Augtyro	Kinase inhibitor	ROS1/TRK	PO	0	Small molecule	CDER
+tabrecta	capmatinib	Tabrecta	Kinase inhibitor	MET	PO	0	Small molecule	CDER
+tepmetko	tepotinib	Tepmetko	Kinase inhibitor	MET	PO	0	Small molecule	CDER
+retevmo	selpercatinib	Retevmo	Kinase inhibitor	RET	PO	0	Small molecule	CDER
+gavreto	pralsetinib	Gavreto	Kinase inhibitor	RET	PO	0	Small molecule	CDER
+lumakras	sotorasib	Lumakras	KRAS inhibitor	KRAS G12C	PO	0	Small molecule	CDER
+krazati	adagrasib	Krazati	KRAS inhibitor	KRAS G12C	PO	0	Small molecule	CDER
+zelboraf	vemurafenib	Zelboraf	Kinase inhibitor	BRAF	PO	0	Small molecule	CDER
+tafinlar	dabrafenib	Tafinlar	Kinase inhibitor	BRAF	PO	0	Small molecule	CDER
+mekinist	trametinib	Mekinist	Kinase inhibitor	MEK	PO	0	Small molecule	CDER
+braftovi	encorafenib	Braftovi	Kinase inhibitor	BRAF	PO	0	Small molecule	CDER
+mektovi	binimetinib	Mektovi	Kinase inhibitor	MEK	PO	0	Small molecule	CDER
+cotellic	cobimetinib	Cotellic	Kinase inhibitor	MEK	PO	0	Small molecule	CDER
+nexavar	sorafenib	Nexavar	Kinase inhibitor	Multikinase (VEGFR/RAF)	PO	0	Small molecule	CDER
+sutent	sunitinib	Sutent	Kinase inhibitor	Multikinase (VEGFR/KIT)	PO	0	Small molecule	CDER
+votrient	pazopanib	Votrient	Kinase inhibitor	Multikinase (VEGFR)	PO	0	Small molecule	CDER
+inlyta	axitinib	Inlyta	Kinase inhibitor	VEGFR	PO	0	Small molecule	CDER
+cabometyx	cabozantinib	Cabometyx	Kinase inhibitor	Multikinase (MET/VEGFR/AXL)	PO	0	Small molecule	CDER
+cometriq	cabozantinib	Cometriq	Kinase inhibitor	Multikinase (MET/VEGFR/RET)	PO	0	Small molecule	CDER
+lenvima	lenvatinib	Lenvima	Kinase inhibitor	Multikinase (VEGFR)	PO	0	Small molecule	CDER
+stivarga	regorafenib	Stivarga	Kinase inhibitor	Multikinase (VEGFR)	PO	0	Small molecule	CDER
+caprelsa	vandetanib	Caprelsa	Kinase inhibitor	Multikinase (RET/VEGFR/EGFR)	PO	0	Small molecule	CDER
+fotivda	tivozanib	Fotivda	Kinase inhibitor	VEGFR	PO	0	Small molecule	CDER
+fruzaqla	fruquintinib	Fruzaqla	Kinase inhibitor	VEGFR	PO	0	Small molecule	CDER
+qinlock	ripretinib	Qinlock	Kinase inhibitor	KIT/PDGFRA	PO	0	Small molecule	CDER
+ayvakit	avapritinib	Ayvakit	Kinase inhibitor	KIT/PDGFRA	PO	0	Small molecule	CDER
+afinitor	everolimus	Afinitor	Kinase inhibitor	mTOR	PO	0	Small molecule	CDER
+torisel	temsirolimus	Torisel	Kinase inhibitor	mTOR	IV	0	Small molecule	CDER
+ibrance	palbociclib	Ibrance	Kinase inhibitor	CDK4/6	PO	0	Small molecule	CDER
+kisqali	ribociclib	Kisqali	Kinase inhibitor	CDK4/6	PO	0	Small molecule	CDER
+verzenio	abemaciclib	Verzenio	Kinase inhibitor	CDK4/6	PO	0	Small molecule	CDER
+piqray	alpelisib	Piqray	Kinase inhibitor	PI3K-alpha	PO	0	Small molecule	CDER
+truqap	capivasertib	Truqap	Kinase inhibitor	AKT	PO	0	Small molecule	CDER
+itovebi	inavolisib	Itovebi	Kinase inhibitor	PI3K-alpha	PO	0	Small molecule	CDER
+zydelig	idelalisib	Zydelig	Kinase inhibitor	PI3K-delta	PO	0	Small molecule	CDER
+aliqopa	copanlisib	Aliqopa	Kinase inhibitor	PI3K	IV	0	Small molecule	CDER
+copiktra	duvelisib	Copiktra	Kinase inhibitor	PI3K-delta/gamma	PO	0	Small molecule	CDER
+ukoniq	umbralisib	Ukoniq	Kinase inhibitor	PI3K-delta/CK1-epsilon	PO	0	Small molecule	CDER
+imbruvica	ibrutinib	Imbruvica	Kinase inhibitor	BTK	PO	0	Small molecule	CDER
+calquence	acalabrutinib	Calquence	Kinase inhibitor	BTK	PO	0	Small molecule	CDER
+brukinsa	zanubrutinib	Brukinsa	Kinase inhibitor	BTK	PO	0	Small molecule	CDER
+jaypirca	pirtobrutinib	Jaypirca	Kinase inhibitor	BTK (non-covalent)	PO	0	Small molecule	CDER
+jakafi	ruxolitinib	Jakafi	Kinase inhibitor	JAK1/2	PO	0	Small molecule	CDER
+inrebic	fedratinib	Inrebic	Kinase inhibitor	JAK2	PO	0	Small molecule	CDER
+vonjo	pacritinib	Vonjo	Kinase inhibitor	JAK2/FLT3	PO	0	Small molecule	CDER
+ojjaara	momelotinib	Ojjaara	Kinase inhibitor	JAK1/2/ACVR1	PO	0	Small molecule	CDER
+rydapt	midostaurin	Rydapt	Kinase inhibitor	FLT3/KIT	PO	0	Small molecule	CDER
+xospata	gilteritinib	Xospata	Kinase inhibitor	FLT3	PO	0	Small molecule	CDER
+vanflyta	quizartinib	Vanflyta	Kinase inhibitor	FLT3	PO	0	Small molecule	CDER
+tibsovo	ivosidenib	Tibsovo	IDH inhibitor	IDH1	PO	0	Small molecule	CDER
+idhifa	enasidenib	Idhifa	IDH inhibitor	IDH2	PO	0	Small molecule	CDER
+rezlidhia	olutasidenib	Rezlidhia	IDH inhibitor	IDH1	PO	0	Small molecule	CDER
+voranigo	vorasidenib	Voranigo	IDH inhibitor	IDH1/2	PO	0	Small molecule	CDER
+daurismo	glasdegib	Daurismo	Hedgehog pathway inhibitor	SMO	PO	0	Small molecule	CDER
+erivedge	vismodegib	Erivedge	Hedgehog pathway inhibitor	SMO	PO	0	Small molecule	CDER
+odomzo	sonidegib	Odomzo	Hedgehog pathway inhibitor	SMO	PO	0	Small molecule	CDER
+lynparza	olaparib	Lynparza	PARP inhibitor	PARP	PO	0	Small molecule	CDER
+rubraca	rucaparib	Rubraca	PARP inhibitor	PARP	PO	0	Small molecule	CDER
+zejula	niraparib	Zejula	PARP inhibitor	PARP	PO	0	Small molecule	CDER
+talzenna	talazoparib	Talzenna	PARP inhibitor	PARP	PO	0	Small molecule	CDER
+balversa	erdafitinib	Balversa	Kinase inhibitor	FGFR	PO	0	Small molecule	CDER
+pemazyre	pemigatinib	Pemazyre	Kinase inhibitor	FGFR	PO	0	Small molecule	CDER
+truseltiq	infigratinib	Truseltiq	Kinase inhibitor	FGFR	PO	0	Small molecule	CDER
+lytgobi	futibatinib	Lytgobi	Kinase inhibitor	FGFR	PO	0	Small molecule	CDER
+nolvadex	tamoxifen	Nolvadex	Hormonal agent	Selective estrogen receptor modulator	PO	0	Small molecule	CDER
+arimidex	anastrozole	Arimidex	Hormonal agent	Aromatase inhibitor	PO	0	Small molecule	CDER
+femara	letrozole	Femara	Hormonal agent	Aromatase inhibitor	PO	0	Small molecule	CDER
+aromasin	exemestane	Aromasin	Hormonal agent	Aromatase inhibitor	PO	0	Small molecule	CDER
+faslodex	fulvestrant	Faslodex	Hormonal agent	Selective estrogen receptor degrader	IM	0	Small molecule	CDER
+orserdu	elacestrant	Orserdu	Hormonal agent	Selective estrogen receptor degrader	PO	0	Small molecule	CDER
+zytiga	abiraterone acetate	Zytiga	Hormonal agent	CYP17 inhibitor	PO	0	Small molecule	CDER
+xtandi	enzalutamide	Xtandi	Hormonal agent	Androgen receptor inhibitor	PO	0	Small molecule	CDER
+erleada	apalutamide	Erleada	Hormonal agent	Androgen receptor inhibitor	PO	0	Small molecule	CDER
+nubeqa	darolutamide	Nubeqa	Hormonal agent	Androgen receptor inhibitor	PO	0	Small molecule	CDER
+casodex	bicalutamide	Casodex	Hormonal agent	Androgen receptor inhibitor	PO	0	Small molecule	CDER
+lupron_depot	leuprolide acetate	Lupron Depot	Hormonal agent	GnRH agonist	IM	0	Small molecule	CDER
+firmagon	degarelix	Firmagon	Hormonal agent	GnRH antagonist	SC	0	Small molecule	CDER
+orgovyx	relugolix	Orgovyx	Hormonal agent	GnRH antagonist	PO	0	Small molecule	CDER
+rituxan	rituximab	Rituxan	Monoclonal antibody	Anti-CD20	IV	0	Biologic	CDER
+gazyva	obinutuzumab	Gazyva	Monoclonal antibody	Anti-CD20	IV	0	Biologic	CDER
+arzerra	ofatumumab	Arzerra	Monoclonal antibody	Anti-CD20	IV	0	Biologic	CDER
+herceptin	trastuzumab	Herceptin	Monoclonal antibody	Anti-HER2	IV	0	Biologic	CDER
+perjeta	pertuzumab	Perjeta	Monoclonal antibody	Anti-HER2	IV	0	Biologic	CDER
+margenza	margetuximab-cmkb	Margenza	Monoclonal antibody	Anti-HER2	IV	0	Biologic	CDER
+kadcyla	ado-trastuzumab emtansine	Kadcyla	Antibody-drug conjugate	Anti-HER2 ADC	IV	1	Biologic	CDER
+enhertu	fam-trastuzumab deruxtecan-nxki	Enhertu	Antibody-drug conjugate	Anti-HER2 ADC	IV	1	Biologic	CDER
+avastin	bevacizumab	Avastin	Monoclonal antibody	Anti-VEGF-A	IV	0	Biologic	CDER
+cyramza	ramucirumab	Cyramza	Monoclonal antibody	Anti-VEGFR2	IV	0	Biologic	CDER
+zaltrap	ziv-aflibercept	Zaltrap	Fusion protein	VEGF trap	IV	0	Biologic	CDER
+erbitux	cetuximab	Erbitux	Monoclonal antibody	Anti-EGFR	IV	0	Biologic	CDER
+vectibix	panitumumab	Vectibix	Monoclonal antibody	Anti-EGFR	IV	0	Biologic	CDER
+portrazza	necitumumab	Portrazza	Monoclonal antibody	Anti-EGFR	IV	0	Biologic	CDER
+rybrevant	amivantamab-vmjw	Rybrevant	Bispecific antibody	EGFR x MET	IV	0	Biologic	CDER
+darzalex	daratumumab	Darzalex	Monoclonal antibody	Anti-CD38	IV	0	Biologic	CDER
+sarclisa	isatuximab-irfc	Sarclisa	Monoclonal antibody	Anti-CD38	IV	0	Biologic	CDER
+empliciti	elotuzumab	Empliciti	Monoclonal antibody	Anti-SLAMF7	IV	0	Biologic	CDER
+campath	alemtuzumab	Campath	Monoclonal antibody	Anti-CD52	IV	0	Biologic	CDER
+adcetris	brentuximab vedotin	Adcetris	Antibody-drug conjugate	Anti-CD30 ADC	IV	1	Biologic	CDER
+polivy	polatuzumab vedotin-piiq	Polivy	Antibody-drug conjugate	Anti-CD79b ADC	IV	1	Biologic	CDER
+mylotarg	gemtuzumab ozogamicin	Mylotarg	Antibody-drug conjugate	Anti-CD33 ADC	IV	1	Biologic	CDER
+besponsa	inotuzumab ozogamicin	Besponsa	Antibody-drug conjugate	Anti-CD22 ADC	IV	1	Biologic	CDER
+padcev	enfortumab vedotin-ejfv	Padcev	Antibody-drug conjugate	Anti-Nectin-4 ADC	IV	1	Biologic	CDER
+trodelvy	sacituzumab govitecan-hziy	Trodelvy	Antibody-drug conjugate	Anti-Trop-2 ADC	IV	1	Biologic	CDER
+tivdak	tisotumab vedotin-tftv	Tivdak	Antibody-drug conjugate	Anti-tissue factor ADC	IV	1	Biologic	CDER
+elahere	mirvetuximab soravtansine-gynx	Elahere	Antibody-drug conjugate	Anti-FRalpha ADC	IV	1	Biologic	CDER
+zynlonta	loncastuximab tesirine-lpyl	Zynlonta	Antibody-drug conjugate	Anti-CD19 ADC	IV	1	Biologic	CDER
+blenrep	belantamab mafodotin-blmf	Blenrep	Antibody-drug conjugate	Anti-BCMA ADC	IV	1	Biologic	CDER
+lumoxiti	moxetumomab pasudotox-tdfk	Lumoxiti	Immunotoxin	Anti-CD22 immunotoxin	IV	1	Biologic	CDER
+lartruvo	olaratumab	Lartruvo	Monoclonal antibody	Anti-PDGFRalpha	IV	0	Biologic	CDER
+unituxin	dinutuximab	Unituxin	Monoclonal antibody	Anti-GD2	IV	0	Biologic	CDER
+danyelza	naxitamab-gqgk	Danyelza	Monoclonal antibody	Anti-GD2	IV	0	Biologic	CDER
+poteligeo	mogamulizumab-kpkc	Poteligeo	Monoclonal antibody	Anti-CCR4	IV	0	Biologic	CDER
+monjuvi	tafasitamab-cxix	Monjuvi	Monoclonal antibody	Anti-CD19	IV	0	Biologic	CDER
+vyloy	zolbetuximab-clzb	Vyloy	Monoclonal antibody	Anti-claudin 18.2	IV	0	Biologic	CDER
+blincyto	blinatumomab	Blincyto	Bispecific T-cell engager	CD19 x CD3	IV	0	Biologic	CDER
+tecvayli	teclistamab-cqyv	Tecvayli	Bispecific T-cell engager	BCMA x CD3	SC	0	Biologic	CDER
+talvey	talquetamab-tgvs	Talvey	Bispecific T-cell engager	GPRC5D x CD3	SC	0	Biologic	CDER
+elrexfio	elranatamab-bcmm	Elrexfio	Bispecific T-cell engager	BCMA x CD3	SC	0	Biologic	CDER
+epkinly	epcoritamab-bysp	Epkinly	Bispecific T-cell engager	CD20 x CD3	SC	0	Biologic	CDER
+columvi	glofitamab-gxbm	Columvi	Bispecific T-cell engager	CD20 x CD3	IV	0	Biologic	CDER
+lunsumio	mosunetuzumab-axgb	Lunsumio	Bispecific T-cell engager	CD20 x CD3	IV	0	Biologic	CDER
+imdelltra	tarlatamab-dlle	Imdelltra	Bispecific T-cell engager	DLL3 x CD3	IV	0	Biologic	CDER
+yervoy	ipilimumab	Yervoy	Immune checkpoint inhibitor	Anti-CTLA-4	IV	0	Biologic	CDER
+imjudo	tremelimumab-actl	Imjudo	Immune checkpoint inhibitor	Anti-CTLA-4	IV	0	Biologic	CDER
+opdivo	nivolumab	Opdivo	Immune checkpoint inhibitor	Anti-PD-1	IV	0	Biologic	CDER
+opdualag	nivolumab and relatlimab-rmbw	Opdualag	Immune checkpoint inhibitor	Anti-PD-1 + anti-LAG-3	IV	0	Biologic	CDER
+keytruda	pembrolizumab	Keytruda	Immune checkpoint inhibitor	Anti-PD-1	IV	0	Biologic	CDER
+libtayo	cemiplimab-rwlc	Libtayo	Immune checkpoint inhibitor	Anti-PD-1	IV	0	Biologic	CDER
+jemperli	dostarlimab-gxly	Jemperli	Immune checkpoint inhibitor	Anti-PD-1	IV	0	Biologic	CDER
+zynyz	retifanlimab-dlwr	Zynyz	Immune checkpoint inhibitor	Anti-PD-1	IV	0	Biologic	CDER
+loqtorzi	toripalimab-tpzi	Loqtorzi	Immune checkpoint inhibitor	Anti-PD-1	IV	0	Biologic	CDER
+tevimbra	tislelizumab-jsgr	Tevimbra	Immune checkpoint inhibitor	Anti-PD-1	IV	0	Biologic	CDER
+tecentriq	atezolizumab	Tecentriq	Immune checkpoint inhibitor	Anti-PD-L1	IV	0	Biologic	CDER
+imfinzi	durvalumab	Imfinzi	Immune checkpoint inhibitor	Anti-PD-L1	IV	0	Biologic	CDER
+bavencio	avelumab	Bavencio	Immune checkpoint inhibitor	Anti-PD-L1	IV	0	Biologic	CDER
+koselugo	selumetinib	Koselugo	Kinase inhibitor	MEK	PO	0	Small molecule	CDER
+gomekli	mirdametinib	Gomekli	Kinase inhibitor	MEK	PO	0	Small molecule	CDER
+ojemda	tovorafenib	Ojemda	Kinase inhibitor	RAF (type II)	PO	0	Small molecule	CDER
+iwilfin	eflornithine	Iwilfin	Ornithine decarboxylase inhibitor	ODC inhibitor	PO	0	Small molecule	CDER
+kymriah	tisagenlecleucel	Kymriah	Cellular therapy	CD19 CAR-T	IV	0	Autologous CAR-T cell therapy	CBER
+yescarta	axicabtagene ciloleucel	Yescarta	Cellular therapy	CD19 CAR-T	IV	0	Autologous CAR-T cell therapy	CBER
+tecartus	brexucabtagene autoleucel	Tecartus	Cellular therapy	CD19 CAR-T	IV	0	Autologous CAR-T cell therapy	CBER
+breyanzi	lisocabtagene maraleucel	Breyanzi	Cellular therapy	CD19 CAR-T	IV	0	Autologous CAR-T cell therapy	CBER
+aucatzyl	obecabtagene autoleucel	Aucatzyl	Cellular therapy	CD19 CAR-T	IV	0	Autologous CAR-T cell therapy	CBER
+abecma	idecabtagene vicleucel	Abecma	Cellular therapy	BCMA CAR-T	IV	0	Autologous CAR-T cell therapy	CBER
+carvykti	ciltacabtagene autoleucel	Carvykti	Cellular therapy	BCMA CAR-T	IV	0	Autologous CAR-T cell therapy	CBER
+tecelra	afamitresgene autoleucel	Tecelra	Cellular therapy	MAGE-A4 TCR-T	IV	0	Autologous TCR-T cell therapy	CBER
+amtagvi	lifileucel	Amtagvi	Cellular therapy	Tumor-infiltrating lymphocytes	IV	0	Autologous TIL cell therapy	CBER
+provenge	sipuleucel-T	Provenge	Cellular therapy	Autologous cellular immunotherapy (PAP-GM-CSF)	IV	0	Autologous cellular immunotherapy	CBER
+imlygic	talimogene laherparepvec	Imlygic	Gene therapy	Oncolytic HSV-1	Intralesional	0	Oncolytic viral therapy	CBER
+adstiladrin	nadofaragene firadenovec-vncg	Adstiladrin	Gene therapy	Non-replicating adenoviral IFN alfa-2b vector	Intravesical	0	Gene therapy	CBER

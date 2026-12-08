@@ -1,6 +1,0 @@
-ApprovalLevelKey,ApprovalLevelId,Agency,AgencyName,Name,Description,IsFullApproval,RequiresConfirmatoryTrial,_CreationInstant,_LastUpdatedInstant,_IsInferred,_IsDeleted
--1,*Unspecified,*Unspecified,*Unspecified,*Unspecified,*Unspecified,0,0,2026-12-08T00:00:00,2026-12-08T00:00:00,0,0
--2,*Not Applicable,*Not Applicable,*Not Applicable,*Not Applicable,*Not Applicable,0,0,2026-12-08T00:00:00,2026-12-08T00:00:00,0,0
--3,*Deleted,*Deleted,*Deleted,*Deleted,*Deleted,0,0,2026-12-08T00:00:00,2026-12-08T00:00:00,0,1
-1,REG,FDA,U.S. Food and Drug Administration,Regular approval,Traditional approval based on demonstrated clinical benefit (21 CFR 314.105 / 601.4). Pre-1992 approvals are recorded at this level.,1,0,2026-12-08T00:00:00,2026-12-08T00:00:00,0,0
-2,ACC,FDA,U.S. Food and Drug Administration,Accelerated approval,Approval based on a surrogate or intermediate endpoint reasonably likely to predict clinical benefit (21 CFR 314 Subpart H / 601 Subpart E); continued approval is contingent on a confirmatory trial.,0,1,2026-12-08T00:00:00,2026-12-08T00:00:00,0,0

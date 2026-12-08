@@ -1,6 +1,6 @@
 """Check approval-fact dates against the cached Drugs@FDA submission history.
 
-Every regulatory event in drug_approval.csv -- an approval (start_date) or a
+Every regulatory event in drug_approval.tsv -- an approval (start_date) or a
 conversion/label change (end_date with reason CONVERTED, RESTRICTED or
 SUPERSEDED) -- should coincide with an approved ORIG or EFFICACY submission on
 the drug's NDA/BLA. This prints each date that does not, with the nearest
@@ -19,7 +19,7 @@ from pathlib import Path
 
 ROOT = Path(__file__).resolve().parent.parent
 CACHE = ROOT / "data" / "reference" / "openfda_applications.json"
-FACTS = ROOT / "data" / "seed" / "drug_approval.csv"
+FACTS = ROOT / "data" / "seed" / "drug_approval.tsv"
 CHECKED_END_REASONS = {"CONVERTED", "RESTRICTED", "SUPERSEDED"}
 
 
@@ -36,7 +36,7 @@ def nearest(dates, d, n=3):
 def main(show_all):
     cache = json.loads(CACHE.read_text())
     with FACTS.open() as f:
-        facts = list(csv.DictReader(f))
+        facts = list(csv.DictReader(f, delimiter="\t"))
     misses = 0
     for line, r in enumerate(facts, start=2):
         dates = event_dates(cache.get(r["drug_id"], []))

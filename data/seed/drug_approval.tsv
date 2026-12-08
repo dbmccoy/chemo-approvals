@@ -1,0 +1,825 @@
+drug_id	disease_id	approval_level	start_date	end_date	end_reason	patient_age_group	line_of_therapy	therapy_setting	population	regimen	date_precision	notes
+mustargen	HL	REG	ORIG			Not specified	Any	Palliative			D	
+mustargen	NHL	REG	ORIG			Not specified	Any	Palliative	Lymphosarcoma		D	
+mustargen	CLL	REG	ORIG			Not specified	Any	Palliative			D	
+mustargen	CML	REG	ORIG			Not specified	Any	Palliative			D	
+mustargen	CTCL	REG	ORIG			Not specified	Any	Palliative	Mycosis fungoides		D	
+mustargen	PV	REG	ORIG			Not specified	Any	Palliative			D	
+cytoxan	HL	REG	ORIG			Not specified	Any	Advanced			D	
+cytoxan	NHL	REG	ORIG			Not specified	Any	Advanced			D	
+cytoxan	MM	REG	ORIG			Not specified	Any	Advanced			D	
+cytoxan	CLL	REG	ORIG			Not specified	Any	Advanced			D	
+cytoxan	CML	REG	ORIG			Not specified	Any	Advanced			D	
+cytoxan	AML	REG	ORIG			Not specified	Any	Advanced			D	
+cytoxan	ALL	REG	ORIG			Pediatric	Any	Advanced	Pediatric		D	
+cytoxan	CTCL	REG	ORIG			Not specified	Any	Advanced	Mycosis fungoides		D	
+cytoxan	NEUROBLASTOMA	REG	ORIG			Not specified	Any	Disseminated			D	
+cytoxan	OVARIAN	REG	ORIG			Not specified	Any	Advanced			D	
+cytoxan	BREAST	REG	ORIG			Not specified	Any	Advanced			D	
+ifex	TESTIS	REG	ORIG			Not specified	3L+	Relapsed/Refractory	Germ cell	With other agents and mesna	D	
+alkeran	MM	REG	ORIG			Not specified	Any	Palliative			D	
+alkeran	OVARIAN	REG	ORIG			Not specified	Any	Palliative	Non-resectable epithelial		D	Tablets
+pepaxto	MM	ACC	2021-02-26	2024-02-23	WITHDRAWN	Adult	5L+	Relapsed/Refractory	Triple-class refractory	With dexamethasone	D	Sponsor withdrew US marketing Oct 2021 after OCEAN trial; FDA final withdrawal date unverified
+treanda	CLL	REG	2008-03-20			Adult	Any	Advanced			D	
+treanda	NHL	REG	2008-10-31			Adult	2L+	Relapsed/Refractory	Indolent B-cell NHL progressed within 6 months of rituximab		D	
+leukeran	CLL	REG	ORIG			Not specified	Any	Palliative			D	
+leukeran	HL	REG	ORIG			Not specified	Any	Palliative			D	
+leukeran	NHL	REG	ORIG			Not specified	Any	Palliative	Malignant lymphomas incl. lymphosarcoma and giant follicular lymphoma		D	
+myleran	CML	REG	ORIG			Not specified	Any	Palliative			D	
+busulfex	CML	REG	ORIG			Adult	N/A	Conditioning	Prior to allogeneic HSCT	With cyclophosphamide	D	
+bicnu	BRAIN_TUMOR	REG	ORIG			Not specified	Any	Palliative	Glioblastoma; brainstem glioma; medulloblastoma; astrocytoma; ependymoma; metastatic brain tumors		D	
+bicnu	MM	REG	ORIG			Not specified	Any	Palliative		With prednisone	D	
+bicnu	HL	REG	ORIG			Not specified	2L+	Relapsed/Refractory			D	
+bicnu	NHL	REG	ORIG			Not specified	2L+	Relapsed/Refractory			D	
+gliadel	GBM	REG	ORIG			Adult	2L	Recurrent	Adjunct to surgery		D	
+gliadel	GBM	REG	2003-02-25			Adult	1L	Newly diagnosed	High-grade malignant glioma; adjunct to surgery and radiation		D	
+gleostine	BRAIN_TUMOR	REG	ORIG			Not specified	Any	Advanced	Primary and metastatic brain tumors after surgery/radiation		D	Originally marketed as CeeNU
+gleostine	HL	REG	ORIG			Not specified	2L+	Relapsed/Refractory		Combination	D	
+zanosar	PNET	REG	ORIG			Not specified	Any	Metastatic	Pancreatic islet cell carcinoma		D	
+tepadina	BREAST	REG	ORIG			Adult	Any	Advanced	Adenocarcinoma		D	Thiotepa first approved 1959; date reflects Tepadina NDA
+tepadina	OVARIAN	REG	ORIG			Adult	Any	Advanced	Adenocarcinoma		D	Thiotepa first approved 1959; date reflects Tepadina NDA
+tepadina	UROTHELIAL	REG	ORIG			Adult	Any	Non-muscle invasive	Superficial papillary carcinoma of the urinary bladder	Intravesical	D	Thiotepa first approved 1959; date reflects Tepadina NDA
+dtic	MELANOMA	REG	ORIG			Not specified	Any	Metastatic			D	
+dtic	HL	REG	ORIG			Not specified	2L+	Advanced		Combination	D	
+temodar	AA	ACC	1999-08-11	2023-09-14	CONVERTED	Adult	2L+	Refractory	Progressed on nitrosourea and procarbazine		D	
+temodar	AA	REG	2023-09-14			Adult	2L+	Refractory			D	Project Renewal labeling update
+temodar	AA	REG	2023-09-14			Adult	1L	Adjuvant	Newly diagnosed		D	Project Renewal labeling update
+temodar	GBM	REG	2005-03-15			Adult	1L	Newly diagnosed		Concomitant with radiotherapy then maintenance	D	
+matulane	HL	REG	ORIG			Not specified	Any	Advanced	Stage III/IV	MOPP	D	
+hexalen	OVARIAN	REG	ORIG			Adult	2L+	Recurrent	Persistent or recurrent after cisplatin/alkylator first-line		D	
+yondelis	LPS	REG	2015-10-23			Adult	2L+	Metastatic	Prior anthracycline		D	
+yondelis	LMS	REG	2015-10-23			Adult	2L+	Metastatic	Prior anthracycline		D	
+zepzelca	SCLC	ACC	2020-06-15			Adult	2L	Metastatic	Progressed on or after platinum		D	
+zepzelca	SCLC	REG	2025-10-02			Adult	1L	Maintenance	Extensive-stage without progression after induction	With atezolizumab	D	
+platinol	TESTIS	REG	ORIG			Not specified	Any	Metastatic		Combination	D	
+platinol	OVARIAN	REG	ORIG			Not specified	Any	Metastatic		Combination	D	
+platinol	UROTHELIAL	REG	ORIG			Not specified	Any	Advanced	Bladder cancer no longer amenable to surgery/radiation		D	
+paraplatin	OVARIAN	REG	ORIG			Not specified	2L	Recurrent			D	
+paraplatin	OVARIAN	REG	1991-07-05			Not specified	1L	Advanced		With cyclophosphamide	D	
+eloxatin	CRC	ACC	2002-08-09	2004-01-09	CONVERTED	Adult	2L	Metastatic	Progressed after irinotecan + 5-FU/LV	With infusional 5-FU/LV	D	
+eloxatin	CRC	REG	2004-01-09			Adult	2L	Metastatic		With infusional 5-FU/LV	D	
+eloxatin	CRC	REG	2004-01-09			Adult	1L	Metastatic		With infusional 5-FU/LV	D	
+eloxatin	CRC	REG	2004-11-04			Adult	1L	Adjuvant	Stage III colon cancer after complete resection	With infusional 5-FU/LV	D	
+methotrexate	ALL	REG	1953-01-01			Not specified	Any	Any			Y	Generic; no current innovator NDA in Drugs@FDA
+methotrexate	GTN	REG	1953-01-01			Not specified	Any	Any			Y	
+methotrexate	BREAST	REG	1953-01-01			Not specified	Any	Any			Y	
+methotrexate	HNSCC	REG	1953-01-01			Not specified	Any	Any	Epidermoid cancers of head and neck		Y	
+methotrexate	CTCL	REG	1953-01-01			Not specified	Any	Advanced	Mycosis fungoides		Y	
+methotrexate	NHL	REG	1953-01-01			Not specified	Any	Advanced			Y	
+methotrexate	OSTEOSARC	REG	1953-01-01			Not specified	1L	Adjuvant	Non-metastatic	High-dose with leucovorin rescue	Y	
+alimta	MESO	REG	2004-02-04			Adult	1L	Unresectable		With cisplatin	D	
+alimta	NSCLC	REG	2004-08-19			Adult	2L	Metastatic	Non-squamous		D	
+alimta	NSCLC	REG	2008-09-26			Adult	1L	Metastatic	Non-squamous	With cisplatin	D	
+alimta	NSCLC	REG	2009-07-02			Adult	1L	Maintenance	Non-squamous without progression after 4 cycles platinum doublet		D	
+folotyn	PTCL	ACC	2009-09-24			Adult	2L+	Relapsed/Refractory			D	
+adrucil	CRC	REG	1962-01-01			Not specified	Any	Adjuvant/Metastatic			Y	Fluorouracil first approved 1962; no submission history in Drugs@FDA
+adrucil	BREAST	REG	1962-01-01			Not specified	Any	Adjuvant/Metastatic			Y	Fluorouracil first approved 1962; no submission history in Drugs@FDA
+adrucil	GASTRIC	REG	1962-01-01			Not specified	Any	Metastatic			Y	Fluorouracil first approved 1962; no submission history in Drugs@FDA
+adrucil	PANC	REG	1962-01-01			Not specified	Any	Metastatic			Y	Fluorouracil first approved 1962; no submission history in Drugs@FDA
+xeloda	BREAST	ACC	1998-04-30	2001-09-07	CONVERTED	Adult	3L+	Metastatic	Resistant to paclitaxel and anthracycline		D	Conversion date unverified
+xeloda	BREAST	REG	2001-09-07			Adult	2L+	Metastatic	After anthracycline	With docetaxel	D	
+xeloda	CRC	REG	2001-04-30			Adult	1L	Metastatic	When fluoropyrimidine monotherapy preferred		D	
+xeloda	CRC	REG	2005-06-15			Adult	1L	Adjuvant	Dukes C colon cancer		D	
+xeloda	GASTRIC	REG	2022-12-14			Adult	1L	Advanced	Gastric/GEJ/esophageal adenocarcinoma	Platinum-containing regimen	D	Project Renewal labeling update
+xeloda	PANC	REG	2022-12-14			Adult	1L	Adjuvant		With gemcitabine	D	Project Renewal labeling update
+fudr	CRC	REG	ORIG			Not specified	Any	Metastatic	GI adenocarcinoma metastatic to liver	Hepatic arterial infusion	D	
+lonsurf	CRC	REG	2015-09-22			Adult	3L+	Metastatic	Prior fluoropyrimidine/oxaliplatin/irinotecan/anti-VEGF (+/- anti-EGFR)		D	
+lonsurf	GASTRIC	REG	2019-02-22			Adult	3L+	Metastatic			D	
+lonsurf	CRC	REG	2023-08-02			Adult	3L+	Metastatic		With bevacizumab	D	
+cytosar	AML	REG	1969-06-17			Not specified	1L	Induction/Consolidation			D	Innovator NDA not in Drugs@FDA; date unverified
+cytosar	ALL	REG	1969-06-17			Not specified	Any	Any			D	Innovator NDA not in Drugs@FDA; date unverified
+depocyt	NHL	ACC	ORIG	2017-06-30	DISCONTINUED	Adult	Any	Lymphomatous meningitis	Intrathecal		D	Manufacturing discontinued 2017; end date approximate
+gemzar	PANC	REG	ORIG			Adult	1L	Locally advanced/Metastatic			D	
+gemzar	NSCLC	REG	1998-08-25			Adult	1L	Locally advanced/Metastatic		With cisplatin	D	
+gemzar	BREAST	REG	2004-05-19			Adult	1L	Metastatic	After anthracycline-containing adjuvant	With paclitaxel	D	
+gemzar	OVARIAN	REG	2006-07-14			Adult	2L	Recurrent	Relapsed >=6 months after platinum	With carboplatin	D	
+vidaza	MDS	REG	ORIG			Adult	Any	Any	All FAB subtypes		D	
+onureg	AML	REG	ORIG			Adult	1L	Maintenance	First CR/CRi after intensive induction; not able to complete intensive curative therapy		D	
+dacogen	MDS	REG	ORIG			Adult	Any	Any			D	
+inqovi	MDS	REG	ORIG			Adult	Any	Any			D	
+inqovi	CMML	REG	ORIG			Adult	Any	Any			D	
+fludara	CLL	REG	ORIG			Adult	2L	Relapsed/Refractory	B-cell CLL not responding to alkylator regimen		D	
+leustatin	HCL	REG	ORIG			Adult	Any	Active disease			D	
+clolar	ALL	ACC	ORIG			Pediatric	3L+	Relapsed/Refractory	Pediatric (1-21 years)		D	
+arranon	TALL	ACC	ORIG			Adult and pediatric	3L+	Relapsed/Refractory	T-ALL and T-cell lymphoblastic lymphoma		D	
+nipent	HCL	REG	ORIG			Adult	Any	Any	Alpha-interferon-refractory (later broadened)		D	
+purinethol	ALL	REG	ORIG			Not specified	1L	Maintenance		Combination	D	
+tabloid	AML	REG	1966-01-01			Not specified	Any	Remission induction/consolidation			Y	Innovator NDA not in Drugs@FDA; year approximate
+hydrea	CML	REG	ORIG			Not specified	Any	Resistant			D	
+hydrea	HNSCC	REG	ORIG			Not specified	Any	Locally advanced	Squamous cell carcinomas of head and neck excluding lip	With chemoradiation	D	
+adriamycin	ALL	REG	1974-08-07			Not specified	Any	Any			D	Innovator NDA not in Drugs@FDA; date unverified
+adriamycin	AML	REG	1974-08-07			Not specified	Any	Any			D	
+adriamycin	WILMS	REG	1974-08-07			Not specified	Any	Any			D	
+adriamycin	NEUROBLASTOMA	REG	1974-08-07			Not specified	Any	Any			D	
+adriamycin	STS	REG	1974-08-07			Not specified	Any	Any			D	
+adriamycin	OSTEOSARC	REG	1974-08-07			Not specified	Any	Any	Bone sarcoma		D	
+adriamycin	BREAST	REG	1974-08-07			Not specified	Any	Adjuvant/Metastatic			D	
+adriamycin	OVARIAN	REG	1974-08-07			Not specified	Any	Any			D	
+adriamycin	UROTHELIAL	REG	1974-08-07			Not specified	Any	Any	Transitional cell bladder carcinoma		D	
+adriamycin	DTC	REG	1974-08-07			Not specified	Any	Any	Thyroid carcinoma		D	
+adriamycin	GASTRIC	REG	1974-08-07			Not specified	Any	Any			D	
+adriamycin	HL	REG	1974-08-07			Not specified	Any	Any			D	
+adriamycin	NHL	REG	1974-08-07			Not specified	Any	Any			D	
+adriamycin	SCLC	REG	1974-08-07			Not specified	Any	Any	Bronchogenic carcinoma (small cell)		D	
+doxil	KAPOSI	ACC	ORIG			Adult	2L	Advanced	AIDS-related KS after prior combination chemotherapy		D	
+doxil	OVARIAN	ACC	1999-06-28	2005-01-28	CONVERTED	Adult	2L+	Recurrent	Refractory to paclitaxel and platinum		D	Conversion date unverified
+doxil	OVARIAN	REG	2005-01-28			Adult	2L	Recurrent	Progressed after platinum		D	
+doxil	MM	REG	2007-05-17			Adult	2L	Relapsed/Refractory	No prior bortezomib and >=1 prior therapy	With bortezomib	D	
+cerubidine	AML	REG	ORIG			Not specified	1L	Remission induction	Adults	Combination	D	
+cerubidine	ALL	REG	ORIG			Not specified	1L	Remission induction	Adults and children	Combination	D	
+vyxeos	AML	REG	ORIG			Adult	1L	Newly diagnosed	Therapy-related AML or AML with myelodysplasia-related changes		D	
+ellence	BREAST	REG	ORIG			Adult	1L	Adjuvant	Axillary node tumor involvement	Combination	D	
+idamycin	AML	REG	ORIG			Adult	1L	Remission induction	Adults	Combination	D	
+novantrone	AML	REG	ORIG			Not specified	1L	Remission induction	ANLL adults	Combination	D	
+novantrone	PROSTATE	REG	1996-11-13			Not specified	Any	Advanced	Pain related to hormone-refractory prostate cancer	With corticosteroids	D	
+valstar	UROTHELIAL	REG	ORIG			Adult	2L	Non-muscle invasive	BCG-refractory carcinoma in situ; cystectomy not feasible	Intravesical	D	
+blenoxane	HNSCC	REG	ORIG			Not specified	Any	Palliative	Squamous cell carcinoma		D	
+blenoxane	CERVIX	REG	ORIG			Not specified	Any	Palliative	Squamous cell carcinoma		D	
+blenoxane	TESTIS	REG	ORIG			Not specified	Any	Advanced	Embryonal cell; choriocarcinoma; teratocarcinoma	Combination	D	
+blenoxane	HL	REG	ORIG			Not specified	Any	Palliative			D	
+blenoxane	NHL	REG	ORIG			Not specified	Any	Palliative			D	
+cosmegen	WILMS	REG	ORIG			Pediatric	Any	Multi-phase	Pediatric	Combination	D	
+cosmegen	RHABDO	REG	ORIG			Pediatric	Any	Multi-phase	Pediatric	Combination	D	
+cosmegen	EWING	REG	ORIG			Not specified	Any	Multi-phase		Combination	D	
+cosmegen	TESTIS	REG	ORIG			Not specified	Any	Metastatic	Nonseminomatous	Combination	D	
+cosmegen	GTN	REG	ORIG			Not specified	Any	Any			D	
+mutamycin	GASTRIC	REG	1974-01-01			Not specified	Any	Disseminated	Adenocarcinoma	Combination	Y	Mitomycin first approved 1974; no submission history in Drugs@FDA
+mutamycin	PANC	REG	1974-01-01			Not specified	Any	Disseminated	Adenocarcinoma	Combination	Y	Mitomycin first approved 1974; no submission history in Drugs@FDA
+jelmyto	UTUC	REG	ORIG			Adult	Any	Low-grade	Low-grade upper tract urothelial cancer	Pyelocalyceal	D	
+camptosar	CRC	ACC	ORIG	1998-10-22	CONVERTED	Adult	2L	Metastatic	Recurred/progressed after 5-FU		D	
+camptosar	CRC	REG	1998-10-22			Adult	2L	Metastatic	Recurred/progressed after 5-FU		D	
+camptosar	CRC	REG	2000-04-20			Adult	1L	Metastatic		With 5-FU/LV	D	
+onivyde	PANC	REG	ORIG			Adult	2L	Metastatic	Progressed after gemcitabine	With 5-FU/LV	D	
+onivyde	PANC	REG	2024-02-13			Adult	1L	Metastatic		NALIRIFOX (with oxaliplatin/5-FU/LV)	D	
+hycamtin	OVARIAN	REG	ORIG			Adult	2L	Metastatic	After failure of initial or subsequent chemotherapy		D	
+hycamtin	SCLC	REG	1998-11-30			Adult	2L	Relapsed	Platinum-sensitive after first-line		D	
+hycamtin	CERVIX	REG	2006-06-14			Adult	Any	Stage IV-B/recurrent/persistent	Not amenable to surgery/radiation	With cisplatin	D	
+vepesid	TESTIS	REG	ORIG			Not specified	2L+	Refractory		Combination	D	
+vepesid	SCLC	REG	ORIG			Not specified	1L	Any		Combination	D	
+etopophos	TESTIS	REG	ORIG			Adult	2L+	Refractory		Combination	D	
+etopophos	SCLC	REG	ORIG			Adult	1L	Any		Combination	D	
+taxol	OVARIAN	REG	ORIG			Adult	2L	Metastatic	After failure of first-line or subsequent chemotherapy		D	
+taxol	BREAST	REG	1994-04-13			Adult	2L	Metastatic	Failure of combination chemo or relapse within 6 months of adjuvant		D	
+taxol	KAPOSI	REG	1997-08-04			Adult	2L	Advanced	AIDS-related		D	
+taxol	OVARIAN	REG	1998-04-09			Adult	1L	Advanced		With cisplatin	D	
+taxol	NSCLC	REG	1998-06-30			Adult	1L	Advanced	Not candidates for curative surgery/radiation	With cisplatin	D	
+taxol	BREAST	REG	1999-10-25			Adult	1L	Adjuvant	Node-positive	Sequential after doxorubicin-containing chemo	D	
+abraxane	BREAST	REG	ORIG			Adult	2L+	Metastatic	Failure of combination chemo or relapse within 6 months of adjuvant		D	
+abraxane	NSCLC	REG	2012-10-11			Adult	1L	Locally advanced/Metastatic	Not candidates for curative surgery/radiation	With carboplatin	D	
+abraxane	PANC	REG	2013-09-06			Adult	1L	Metastatic		With gemcitabine	D	
+taxotere	BREAST	ACC	ORIG	1998-06-22	CONVERTED	Adult	2L+	Locally advanced/Metastatic	Progressed on or relapsed after anthracycline		D	Conversion date unverified
+taxotere	BREAST	REG	1998-06-22			Adult	2L+	Locally advanced/Metastatic	After failure of prior chemotherapy		D	
+taxotere	NSCLC	REG	1999-12-23			Adult	2L	Locally advanced/Metastatic	After failure of platinum		D	
+taxotere	NSCLC	REG	2002-11-27			Adult	1L	Unresectable/Metastatic		With cisplatin	D	
+taxotere	PROSTATE	REG	2004-05-19			Adult	1L	Metastatic	Androgen-independent (hormone-refractory)	With prednisone	D	
+taxotere	BREAST	REG	2004-08-18			Adult	1L	Adjuvant	Operable node-positive	With doxorubicin and cyclophosphamide	D	
+taxotere	GASTRIC	REG	2006-03-22			Adult	1L	Advanced	Including GEJ adenocarcinoma	With cisplatin and 5-FU	D	
+taxotere	HNSCC	REG	2006-10-17			Adult	1L	Induction	Inoperable locally advanced	With cisplatin and 5-FU	D	
+taxotere	HNSCC	REG	2007-09-28			Adult	1L	Induction	Locally advanced (sequential therapy)	With cisplatin and 5-FU	D	
+jevtana	PROSTATE	REG	ORIG			Adult	2L	Metastatic	Castration-resistant previously treated with docetaxel	With prednisone	D	
+oncovin	ALL	REG	ORIG			Not specified	1L	Acute leukemia		Combination	D	
+oncovin	HL	REG	ORIG			Not specified	Any	Any		Combination	D	
+oncovin	NHL	REG	ORIG			Not specified	Any	Any		Combination	D	
+oncovin	RHABDO	REG	ORIG			Not specified	Any	Any		Combination	D	
+oncovin	NEUROBLASTOMA	REG	ORIG			Not specified	Any	Any		Combination	D	
+oncovin	WILMS	REG	ORIG			Not specified	Any	Any		Combination	D	
+marqibo	BALL	ACC	ORIG	2022-05-31	WITHDRAWN	Adult	3L+	Relapsed	Philadelphia chromosome-negative; second or greater relapse		M	Withdrawn after confirmatory trial; end date approximate
+velban	HL	REG	ORIG			Not specified	Any	Generalized			D	
+velban	NHL	REG	ORIG			Not specified	Any	Any	Lymphocytic lymphoma; histiocytic lymphoma		D	
+velban	CTCL	REG	ORIG			Not specified	Any	Advanced	Mycosis fungoides		D	
+velban	TESTIS	REG	ORIG			Not specified	Any	Advanced		Combination	D	
+velban	KAPOSI	REG	ORIG			Not specified	Any	Any			D	
+velban	GTN	REG	ORIG			Not specified	2L+	Resistant	Choriocarcinoma resistant to other agents		D	
+velban	BREAST	REG	ORIG			Not specified	2L+	Unresponsive	Unresponsive to endocrine surgery and hormonal therapy		D	
+navelbine	NSCLC	REG	ORIG			Adult	1L	Unresectable advanced		Single agent or with cisplatin	D	
+halaven	BREAST	REG	ORIG			Adult	3L+	Metastatic	>=2 prior regimens incl. anthracycline and taxane		D	
+halaven	LPS	REG	2016-01-28			Adult	2L+	Unresectable/Metastatic	Prior anthracycline		D	
+ixempra	BREAST	REG	ORIG			Adult	2L+	Metastatic/Locally advanced	Resistant to anthracycline and taxane	With capecitabine or as monotherapy	D	
+emcyt	PROSTATE	REG	ORIG			Not specified	Any	Metastatic	Progressive		D	
+trisenox	APL	REG	ORIG			Adult	2L	Relapsed/Refractory	After retinoid and anthracycline		D	
+trisenox	APL	REG	2018-01-12			Adult	1L	Newly diagnosed	Low-risk	With tretinoin	D	
+vesanoid	APL	REG	ORIG			Adult	1L	Remission induction			D	
+erwinaze	ALL	REG	2011-11-18			Adult and pediatric	Any	Any	Hypersensitivity to E. coli-derived asparaginase	Multi-agent regimen	D	Innovator BLA not in Drugs@FDA; product discontinued (date not captured)
+rylaze	ALL	REG	ORIG			Adult and pediatric	Any	Any	Hypersensitivity to E. coli-derived asparaginase; includes lymphoblastic lymphoma	Multi-agent regimen	D	
+oncaspar	ALL	REG	ORIG			Adult and pediatric	Any	Any	Hypersensitivity to native asparaginase	Multi-agent regimen	D	
+oncaspar	ALL	REG	2006-07-24			Adult and pediatric	1L	Newly diagnosed		Multi-agent regimen	D	
+asparlas	ALL	REG	ORIG			Pediatric	1L	Any	Pediatric and young adult 1 month to 21 years	Multi-agent regimen	D	
+synribo	CML	ACC	ORIG			Adult	3L+	Chronic or accelerated phase	Resistance/intolerance to >=2 TKIs		D	
+lysodren	ACC	REG	ORIG			Not specified	Any	Inoperable	Functional or nonfunctional		D	
+targretin	CTCL	REG	ORIG			Adult	2L+	Refractory	Cutaneous manifestations refractory to >=1 systemic therapy		D	
+istodax	CTCL	REG	ORIG			Adult	2L+	Any	>=1 prior systemic therapy		D	
+istodax	PTCL	ACC	2011-06-16	2021-08-01	WITHDRAWN	Adult	2L+	Relapsed/Refractory	>=1 prior therapy		M	Indication withdrawn after confirmatory trial; end date approximate
+zolinza	CTCL	REG	ORIG			Adult	2L+	Progressive/persistent/recurrent	On or after two systemic therapies		D	
+beleodaq	PTCL	ACC	ORIG			Adult	2L+	Relapsed/Refractory			D	
+farydak	MM	ACC	ORIG	2022-03-01	WITHDRAWN	Adult	3L+	Relapsed/Refractory	>=2 prior regimens incl. bortezomib and an IMiD	With bortezomib and dexamethasone	M	NDA withdrawn; end date approximate
+tazverik	EPITHELIOID_SARC	ACC	ORIG			Adult and pediatric	Any	Metastatic/Locally advanced	Age >=16 not eligible for complete resection		D	
+tazverik	FL	ACC	2020-06-18			Adult	3L+	Relapsed/Refractory	EZH2 mutation-positive with >=2 prior systemic therapies		D	
+tazverik	FL	ACC	2020-06-18			Adult	2L+	Relapsed/Refractory	No satisfactory alternative treatment options		D	
+revuforj	AML	REG	ORIG			Adult and pediatric	2L+	Relapsed/Refractory	KMT2A translocation		D	Also acute leukemia of other lineages with KMT2A
+revuforj	AML	REG	2025-10-24			Adult and pediatric	2L+	Relapsed/Refractory	NPM1 mutation		D	
+xpovio	MM	ACC	ORIG			Adult	5L+	Relapsed/Refractory	Penta-refractory	With dexamethasone	D	
+xpovio	MM	REG	2020-12-18			Adult	2L	Relapsed/Refractory	>=1 prior therapy	With bortezomib and dexamethasone	D	
+xpovio	DLBCL	ACC	2020-06-22			Adult	3L+	Relapsed/Refractory	Including DLBCL arising from FL		D	
+venclexta	CLL	ACC	ORIG	2018-06-08	CONVERTED	Adult	2L+	Relapsed/Refractory	17p deletion		D	
+venclexta	CLL	REG	2018-06-08			Adult	2L+	Relapsed/Refractory	With or without 17p deletion	With rituximab or monotherapy	D	
+venclexta	CLL	REG	2019-05-15			Adult	1L	Newly diagnosed		With obinutuzumab	D	
+venclexta	AML	ACC	2018-11-21	2020-10-16	CONVERTED	Adult	1L	Newly diagnosed	Age >=75 or comorbidities precluding intensive induction	With azacitidine/decitabine/LDAC	D	
+venclexta	AML	REG	2020-10-16			Adult	1L	Newly diagnosed	Age >=75 or comorbidities precluding intensive induction	With azacitidine/decitabine/LDAC	D	
+velcade	MM	ACC	ORIG	2005-03-25	CONVERTED	Adult	3L+	Relapsed/Refractory	>=2 prior therapies and progression on last		D	
+velcade	MM	REG	2005-03-25			Adult	2L+	Relapsed/Refractory	>=1 prior therapy		D	
+velcade	MM	REG	2008-06-20			Adult	1L	Newly diagnosed		With melphalan and prednisone	D	
+velcade	MCL	REG	2006-12-08			Adult	2L+	Relapsed/Refractory	>=1 prior therapy		D	
+velcade	MCL	REG	2014-10-08			Adult	1L	Newly diagnosed		VR-CAP	D	
+kyprolis	MM	ACC	ORIG	2015-07-24	CONVERTED	Adult	3L+	Relapsed/Refractory	>=2 prior therapies incl. bortezomib and an IMiD		D	
+kyprolis	MM	REG	2015-07-24			Adult	2L+	Relapsed/Refractory	1-3 prior lines	With lenalidomide and dexamethasone	D	
+kyprolis	MM	REG	2016-01-21			Adult	2L+	Relapsed/Refractory	1-3 prior lines	With dexamethasone or monotherapy	D	
+kyprolis	MM	REG	2020-08-20			Adult	2L+	Relapsed/Refractory	1-3 prior lines	With daratumumab and dexamethasone	D	
+ninlaro	MM	REG	ORIG			Adult	2L+	Relapsed/Refractory	>=1 prior therapy	With lenalidomide and dexamethasone	D	
+thalomid	MM	REG	2006-05-25			Adult	1L	Newly diagnosed		With dexamethasone	D	Original 1998 approval was for erythema nodosum leprosum
+revlimid	MDS	REG	ORIG			Adult	Any	Transfusion-dependent anemia	Low/Int-1 risk with deletion 5q		D	
+revlimid	MM	REG	2006-06-29			Adult	2L+	Relapsed/Refractory	>=1 prior therapy	With dexamethasone	D	
+revlimid	MM	REG	2015-02-17			Adult	1L	Newly diagnosed		With dexamethasone	D	
+revlimid	MM	REG	2017-02-22			Adult	1L	Maintenance	Following autologous HSCT		D	
+revlimid	MCL	REG	2013-06-05			Adult	3L+	Relapsed/Refractory	Relapsed after two prior therapies incl. bortezomib		D	
+revlimid	FL	REG	2019-05-28			Adult	2L+	Previously treated		With rituximab	D	
+revlimid	MZL	REG	2019-05-28			Adult	2L+	Previously treated		With rituximab	D	
+pomalyst	MM	ACC	ORIG	2015-04-23	CONVERTED	Adult	3L+	Relapsed/Refractory	>=2 prior therapies incl. lenalidomide and bortezomib	With dexamethasone	D	Conversion date unverified
+pomalyst	MM	REG	2015-04-23			Adult	3L+	Relapsed/Refractory	>=2 prior therapies incl. lenalidomide and a proteasome inhibitor	With dexamethasone	D	
+pomalyst	KAPOSI	ACC	2020-05-14			Adult	Any	Any	AIDS-related after HAART failure or HIV-negative		D	
+proleukin	RCC	REG	ORIG			Adult	Any	Metastatic	Adults		D	
+proleukin	MELANOMA	REG	1998-01-09			Adult	Any	Metastatic	Adults		D	
+intron_a	HCL	REG	ORIG			Not specified	Any	Any			D	
+intron_a	KAPOSI	REG	1988-11-21			Not specified	Any	Any	AIDS-related		D	
+intron_a	MELANOMA	REG	1995-12-05			Not specified	1L	Adjuvant	High risk of recurrence after surgery		D	
+intron_a	FL	REG	1997-11-06			Not specified	1L	Clinically aggressive		With anthracycline-containing chemotherapy	D	
+kimmtrak	UVEAL	REG	ORIG			Adult and pediatric	Any	Unresectable/Metastatic	HLA-A*02:01-positive		D	
+gleevec	CML	ACC	ORIG	2003-12-08	CONVERTED	Adult	2L	Chronic/Accelerated/Blast phase	After failure of interferon-alpha		D	Conversion date unverified
+gleevec	CML	REG	2003-12-08			Adult	2L	Chronic/Accelerated/Blast phase	After failure of interferon-alpha		D	
+gleevec	CML	ACC	2002-12-20	2003-12-08	CONVERTED	Adult	1L	Newly diagnosed	Chronic phase		D	Conversion date unverified
+gleevec	CML	REG	2003-12-08			Adult	1L	Newly diagnosed	Chronic phase		D	
+gleevec	GIST	ACC	2002-02-01	2008-12-19	CONVERTED	Adult	Any	Unresectable/Metastatic	Kit (CD117) positive		D	Conversion date unverified
+gleevec	GIST	REG	2008-12-19			Adult	Any	Unresectable/Metastatic	Kit (CD117) positive		D	
+gleevec	GIST	ACC	2008-12-19	2012-01-31	CONVERTED	Adult	1L	Adjuvant	Following complete resection		D	
+gleevec	GIST	REG	2012-01-31			Adult	1L	Adjuvant	Following complete resection		D	
+gleevec	BALL	REG	2006-10-19			Adult	2L+	Relapsed/Refractory	Philadelphia chromosome-positive ALL		D	
+gleevec	MDS	REG	2006-10-19			Adult	Any	Any	MDS/MPD with PDGFR rearrangements		D	
+gleevec	SM	REG	2006-10-19			Adult	Any	Aggressive	Without D816V c-Kit mutation		D	
+gleevec	HES	REG	2006-10-19			Adult	Any	Any	HES/CEL incl. FIP1L1-PDGFRalpha		D	
+gleevec	STS	REG	2006-10-19			Adult	Any	Unresectable/Recurrent/Metastatic	Dermatofibrosarcoma protuberans		D	
+sprycel	CML	ACC	ORIG	2009-05-21	CONVERTED	Adult	2L	Chronic/Accelerated/Blast phase	Resistance or intolerance to prior therapy incl. imatinib		D	Conversion date unverified
+sprycel	CML	REG	2009-05-21			Adult	2L	Chronic/Accelerated/Blast phase	Resistance or intolerance to prior therapy incl. imatinib		D	
+sprycel	BALL	ACC	ORIG	2009-05-21	CONVERTED	Adult	2L	Relapsed/Refractory	Philadelphia chromosome-positive ALL		D	Conversion date unverified
+sprycel	BALL	REG	2009-05-21			Adult	2L	Relapsed/Refractory	Philadelphia chromosome-positive ALL		D	
+sprycel	CML	ACC	2010-10-28	2015-08-12	CONVERTED	Adult	1L	Newly diagnosed	Chronic phase		D	Conversion date unverified
+sprycel	CML	REG	2015-08-12			Adult	1L	Newly diagnosed	Chronic phase		D	
+sprycel	BALL	REG	2018-12-21			Pediatric	1L	Newly diagnosed	Pediatric Ph+ ALL	With chemotherapy	D	
+tasigna	CML	ACC	ORIG	2010-06-17	CONVERTED	Adult	2L	Chronic/Accelerated phase	Resistant or intolerant to prior imatinib		D	Conversion date unverified
+tasigna	CML	REG	2010-06-17			Adult	2L	Chronic/Accelerated phase	Resistant or intolerant to prior imatinib		D	
+tasigna	CML	ACC	2010-06-17	2017-12-22	CONVERTED	Adult	1L	Newly diagnosed	Chronic phase		D	Conversion date unverified
+tasigna	CML	REG	2017-12-22			Adult	1L	Newly diagnosed	Chronic phase		D	
+bosulif	CML	REG	ORIG			Adult	2L	Chronic/Accelerated/Blast phase	Resistance or intolerance to prior therapy		D	
+bosulif	CML	ACC	2017-12-19			Adult	1L	Newly diagnosed	Chronic phase		D	Later converted to regular approval; conversion date not captured
+iclusig	CML	ACC	ORIG	2020-12-18	CONVERTED	Adult	3L+	Chronic/Accelerated/Blast phase	T315I or no other TKI indicated		D	US marketing suspended 2013-10-31 to 2013-12-20
+iclusig	CML	REG	2020-12-18			Adult	3L+	Chronic phase	Resistance or intolerance to >=2 prior TKIs		D	
+iclusig	CML	REG	2020-12-18			Adult	Any	Chronic/Accelerated/Blast phase	T315I mutation		D	
+iclusig	BALL	ACC	2024-03-19			Adult	1L	Newly diagnosed	Philadelphia chromosome-positive ALL	With chemotherapy	D	
+scemblix	CML	ACC	ORIG			Adult	3L+	Chronic phase	Previously treated with >=2 TKIs		D	
+scemblix	CML	REG	ORIG			Adult	Any	Chronic phase	T315I mutation		D	
+scemblix	CML	ACC	2024-10-29			Adult	1L	Newly diagnosed	Chronic phase		D	
+iressa	NSCLC	ACC	ORIG	2012-04-25	WITHDRAWN	Adult	3L	Locally advanced/Metastatic	After failure of platinum and docetaxel		D	Restricted to existing responders in 2005; end date unverified
+iressa	NSCLC	REG	2015-07-13			Adult	1L	Metastatic	EGFR exon 19 deletion or exon 21 L858R		D	
+tarceva	NSCLC	REG	ORIG	2016-10-18	RESTRICTED	Adult	2L+	Locally advanced/Metastatic	All-comers after failure of >=1 chemo regimen		D	Restricted to EGFR-mutant tumors
+tarceva	PANC	REG	2005-11-02			Adult	1L	Locally advanced/Metastatic		With gemcitabine	D	
+tarceva	NSCLC	REG	2010-04-16	2016-10-18	RESTRICTED	Adult	1L	Maintenance	All-comers without progression after 4 cycles platinum		D	Restricted to EGFR-mutant tumors
+tarceva	NSCLC	REG	2013-05-14			Adult	1L	Metastatic	EGFR exon 19 deletion or exon 21 L858R		D	
+gilotrif	NSCLC	REG	ORIG			Adult	1L	Metastatic	EGFR exon 19 deletion or exon 21 L858R		D	
+gilotrif	NSCLC	REG	2016-04-15			Adult	2L	Metastatic	Squamous histology progressing after platinum		D	
+gilotrif	NSCLC	REG	2018-01-12			Adult	1L	Metastatic	Non-resistant EGFR mutations (L861Q/G719X/S768I)		D	
+tagrisso	NSCLC	ACC	ORIG	2017-03-30	CONVERTED	Adult	2L	Metastatic	EGFR T790M after EGFR TKI		D	
+tagrisso	NSCLC	REG	2017-03-30			Adult	2L	Metastatic	EGFR T790M after EGFR TKI		D	
+tagrisso	NSCLC	REG	2018-04-18			Adult	1L	Metastatic	EGFR exon 19 deletion or exon 21 L858R		D	
+tagrisso	NSCLC	REG	2020-12-18			Adult	1L	Adjuvant	EGFR-mutant after tumor resection		D	
+tagrisso	NSCLC	REG	2024-02-16			Adult	1L	Locally advanced/Metastatic	EGFR exon 19 deletion or exon 21 L858R	With pemetrexed and platinum	D	
+tagrisso	NSCLC	REG	2024-09-25			Adult	1L	Consolidation	Unresectable stage III EGFR-mutant without progression after chemoradiation		D	
+vizimpro	NSCLC	REG	ORIG			Adult	1L	Metastatic	EGFR exon 19 deletion or exon 21 L858R		D	
+exkivity	NSCLC	ACC	ORIG	2023-10-02	WITHDRAWN	Adult	2L	Locally advanced/Metastatic	EGFR exon 20 insertion after platinum		D	Voluntary withdrawal after EXCLAIM-2; end date reflects announcement
+lazcluze	NSCLC	REG	ORIG			Adult	1L	Locally advanced/Metastatic	EGFR exon 19 deletion or exon 21 L858R	With amivantamab	D	
+tykerb	BREAST	REG	ORIG			Adult	2L+	Advanced/Metastatic	HER2-positive after anthracycline/taxane/trastuzumab	With capecitabine	D	
+tykerb	BREAST	REG	2010-01-29			Adult	1L	Metastatic	Postmenopausal HR+ HER2+ for whom hormonal therapy indicated	With letrozole	D	
+nerlynx	BREAST	REG	ORIG			Adult	1L	Extended adjuvant	Early-stage HER2-positive after adjuvant trastuzumab		D	
+nerlynx	BREAST	REG	2020-02-25			Adult	3L+	Advanced/Metastatic	HER2-positive with >=2 prior anti-HER2 regimens	With capecitabine	D	
+tukysa	BREAST	REG	ORIG			Adult	2L+	Advanced/Metastatic	HER2-positive incl. brain metastases with >=1 prior anti-HER2 regimen	With trastuzumab and capecitabine	D	
+tukysa	CRC	ACC	2023-01-19			Adult	2L+	Unresectable/Metastatic	RAS wild-type HER2-positive after fluoropyrimidine/oxaliplatin/irinotecan	With trastuzumab	D	
+xalkori	NSCLC	ACC	ORIG	2013-11-20	CONVERTED	Adult	Any	Locally advanced/Metastatic	ALK-positive		D	
+xalkori	NSCLC	REG	2013-11-20			Adult	Any	Metastatic	ALK-positive		D	
+xalkori	NSCLC	REG	2016-03-11			Adult	Any	Metastatic	ROS1-positive		D	
+xalkori	SALCL	REG	2021-01-14			Pediatric	2L+	Relapsed/Refractory	Pediatric and young adult ALK-positive		D	
+zykadia	NSCLC	ACC	ORIG	2017-05-26	CONVERTED	Adult	2L	Metastatic	ALK-positive progressed on or intolerant to crizotinib		D	
+zykadia	NSCLC	REG	2017-05-26			Adult	Any	Metastatic	ALK-positive		D	
+alecensa	NSCLC	ACC	ORIG	2017-11-06	CONVERTED	Adult	2L	Metastatic	ALK-positive progressed on or intolerant to crizotinib		D	
+alecensa	NSCLC	REG	2017-11-06			Adult	Any	Metastatic	ALK-positive		D	
+alecensa	NSCLC	REG	2024-04-18			Adult	1L	Adjuvant	ALK-positive after resection (tumors >=4 cm or node-positive)		D	
+alunbrig	NSCLC	ACC	ORIG	2020-05-22	CONVERTED	Adult	2L	Metastatic	ALK-positive progressed on or intolerant to crizotinib		D	
+alunbrig	NSCLC	REG	2020-05-22			Adult	Any	Metastatic	ALK-positive		D	
+lorbrena	NSCLC	ACC	ORIG	2021-03-03	CONVERTED	Adult	2L+	Metastatic	ALK-positive progressed after crizotinib + another ALK inhibitor or after alectinib/ceritinib		D	
+lorbrena	NSCLC	REG	2021-03-03			Adult	Any	Metastatic	ALK-positive		D	
+rozlytrek	NSCLC	REG	ORIG			Adult and pediatric	Any	Metastatic	ROS1-positive		D	
+rozlytrek	SOLID_AGNOSTIC	ACC	ORIG			Adult and pediatric	2L+	Metastatic/Unresectable	NTRK gene fusion without known acquired resistance mutation		D	
+vitrakvi	SOLID_AGNOSTIC	ACC	ORIG			Adult and pediatric	2L+	Metastatic/Unresectable	NTRK gene fusion without known acquired resistance mutation		D	
+augtyro	NSCLC	REG	ORIG			Adult	Any	Locally advanced/Metastatic	ROS1-positive		D	
+augtyro	SOLID_AGNOSTIC	ACC	2024-06-13			Adult and pediatric	2L+	Metastatic/Unresectable	NTRK gene fusion		D	
+tabrecta	NSCLC	ACC	ORIG	2022-08-10	CONVERTED	Adult	Any	Metastatic	MET exon 14 skipping		D	
+tabrecta	NSCLC	REG	2022-08-10			Adult	Any	Metastatic	MET exon 14 skipping		D	
+tepmetko	NSCLC	ACC	ORIG	2024-02-15	CONVERTED	Adult	Any	Metastatic	MET exon 14 skipping		D	
+tepmetko	NSCLC	REG	2024-02-15			Adult	Any	Metastatic	MET exon 14 skipping		D	
+retevmo	NSCLC	ACC	ORIG	2022-09-21	CONVERTED	Adult	Any	Metastatic	RET fusion-positive		D	
+retevmo	NSCLC	REG	2022-09-21			Adult	Any	Locally advanced/Metastatic	RET fusion-positive		D	
+retevmo	MTC	ACC	ORIG	2024-06-12	CONVERTED	Adult and pediatric	Any	Advanced/Metastatic	RET-mutant requiring systemic therapy		D	
+retevmo	MTC	REG	2024-06-12			Adult and pediatric	Any	Advanced/Metastatic	RET-mutant requiring systemic therapy		D	
+retevmo	DTC	ACC	ORIG	2024-06-12	CONVERTED	Adult and pediatric	Any	Advanced/Metastatic	RET fusion-positive radioactive iodine-refractory		D	
+retevmo	DTC	REG	2024-06-12			Adult and pediatric	Any	Advanced/Metastatic	RET fusion-positive radioactive iodine-refractory		D	
+retevmo	SOLID_AGNOSTIC	ACC	2022-09-21			Adult and pediatric	2L+	Locally advanced/Metastatic	RET fusion-positive		D	
+gavreto	NSCLC	ACC	ORIG	2023-08-09	CONVERTED	Adult	Any	Metastatic	RET fusion-positive		D	
+gavreto	NSCLC	REG	2023-08-09			Adult	Any	Metastatic	RET fusion-positive		D	
+gavreto	MTC	ACC	2020-12-01	2023-07-31	WITHDRAWN	Adult	Any	Advanced/Metastatic	RET-mutant		M	Indication voluntarily withdrawn; end date approximate
+gavreto	DTC	ACC	2020-12-01			Adult	Any	Advanced/Metastatic	RET fusion-positive radioactive iodine-refractory		D	
+lumakras	NSCLC	ACC	ORIG			Adult	2L+	Locally advanced/Metastatic	KRAS G12C after >=1 systemic therapy		D	
+lumakras	CRC	REG	2025-01-16			Adult	3L+	Metastatic	KRAS G12C after fluoropyrimidine/oxaliplatin/irinotecan	With panitumumab	D	
+krazati	NSCLC	ACC	ORIG			Adult	2L+	Locally advanced/Metastatic	KRAS G12C after >=1 systemic therapy		D	
+krazati	CRC	ACC	2024-06-21			Adult	3L+	Locally advanced/Metastatic	KRAS G12C after fluoropyrimidine/oxaliplatin/irinotecan	With cetuximab	D	
+zelboraf	MELANOMA	REG	ORIG			Adult	Any	Unresectable/Metastatic	BRAF V600E		D	
+tafinlar	MELANOMA	REG	ORIG			Adult	Any	Unresectable/Metastatic	BRAF V600E		D	
+tafinlar	MELANOMA	ACC	2014-01-09	2015-11-20	CONVERTED	Adult	Any	Unresectable/Metastatic	BRAF V600E or V600K	With trametinib	D	
+tafinlar	MELANOMA	REG	2015-11-20			Adult	Any	Unresectable/Metastatic	BRAF V600E or V600K	With trametinib	D	
+tafinlar	MELANOMA	REG	2018-04-30			Adult	1L	Adjuvant	BRAF V600E/K with lymph node involvement after resection	With trametinib	D	
+tafinlar	NSCLC	REG	2017-06-22			Adult	Any	Metastatic	BRAF V600E	With trametinib	D	
+tafinlar	ATC	REG	2018-05-04			Adult	Any	Locally advanced/Metastatic	BRAF V600E with no satisfactory locoregional options	With trametinib	D	
+tafinlar	SOLID_AGNOSTIC	ACC	2022-06-22			Adult and pediatric	2L+	Unresectable/Metastatic	BRAF V600E (excluding colorectal)	With trametinib	D	
+mekinist	MELANOMA	REG	ORIG			Adult	Any	Unresectable/Metastatic	BRAF V600E or V600K		D	
+mekinist	MELANOMA	ACC	2014-01-08	2015-11-20	CONVERTED	Adult	Any	Unresectable/Metastatic	BRAF V600E or V600K	With dabrafenib	D	
+mekinist	MELANOMA	REG	2015-11-20			Adult	Any	Unresectable/Metastatic	BRAF V600E or V600K	With dabrafenib	D	
+mekinist	MELANOMA	REG	2018-04-30			Adult	1L	Adjuvant	BRAF V600E/K with lymph node involvement after resection	With dabrafenib	D	
+mekinist	NSCLC	REG	2017-06-22			Adult	Any	Metastatic	BRAF V600E	With dabrafenib	D	
+mekinist	ATC	REG	2018-05-04			Adult	Any	Locally advanced/Metastatic	BRAF V600E with no satisfactory locoregional options	With dabrafenib	D	
+mekinist	SOLID_AGNOSTIC	ACC	2022-06-22			Adult and pediatric	2L+	Unresectable/Metastatic	BRAF V600E (excluding colorectal)	With dabrafenib	D	
+braftovi	MELANOMA	REG	ORIG			Adult	Any	Unresectable/Metastatic	BRAF V600E or V600K	With binimetinib	D	
+braftovi	CRC	REG	2020-04-08			Adult	2L+	Metastatic	BRAF V600E after prior therapy	With cetuximab	D	
+braftovi	NSCLC	REG	2023-10-11			Adult	Any	Metastatic	BRAF V600E	With binimetinib	D	
+braftovi	CRC	ACC	2024-12-20			Adult	1L	Metastatic	BRAF V600E	With cetuximab and mFOLFOX6	D	
+mektovi	MELANOMA	REG	ORIG			Adult	Any	Unresectable/Metastatic	BRAF V600E or V600K	With encorafenib	D	
+mektovi	NSCLC	REG	2023-10-11			Adult	Any	Metastatic	BRAF V600E	With encorafenib	D	
+cotellic	MELANOMA	REG	ORIG			Adult	Any	Unresectable/Metastatic	BRAF V600E or V600K	With vemurafenib	D	
+nexavar	RCC	REG	ORIG			Adult	Any	Advanced			D	
+nexavar	HCC	REG	2007-11-16			Adult	Any	Unresectable			D	
+nexavar	DTC	REG	2013-11-22			Adult	Any	Locally recurrent/Metastatic	Progressive radioactive iodine-refractory		D	
+sutent	GIST	REG	ORIG			Adult	2L	Advanced	Progression on or intolerance to imatinib		D	
+sutent	RCC	ACC	ORIG	2007-02-02	CONVERTED	Adult	Any	Advanced			D	
+sutent	RCC	REG	2007-02-02			Adult	Any	Advanced			D	
+sutent	PNET	REG	2011-05-20			Adult	Any	Unresectable/Metastatic	Progressive well-differentiated		D	
+sutent	RCC	REG	2017-11-16			Adult	1L	Adjuvant	High risk of recurrence after nephrectomy		D	
+votrient	RCC	REG	ORIG			Adult	Any	Advanced			D	
+votrient	STS	REG	2012-04-26			Adult	2L+	Advanced	Prior chemotherapy (excluding adipocytic sarcoma and GIST)		D	
+inlyta	RCC	REG	ORIG			Adult	2L	Advanced	After failure of one prior systemic therapy		D	
+inlyta	RCC	REG	2019-04-19			Adult	1L	Advanced		With pembrolizumab	D	
+inlyta	RCC	REG	2019-05-14			Adult	1L	Advanced		With avelumab	D	
+cabometyx	RCC	REG	ORIG			Adult	2L	Advanced	After prior anti-angiogenic therapy		D	
+cabometyx	RCC	REG	2017-12-19			Adult	1L	Advanced			D	
+cabometyx	HCC	REG	2019-01-14			Adult	2L	Advanced	Previously treated with sorafenib		D	
+cabometyx	RCC	REG	2021-01-22			Adult	1L	Advanced		With nivolumab	D	
+cabometyx	DTC	REG	2021-09-17			Adult and pediatric	2L	Locally advanced/Metastatic	Progressed after VEGFR therapy; RAI-refractory		D	
+cabometyx	PNET	REG	2025-03-26			Adult	2L+	Unresectable/Metastatic	Well-differentiated previously treated		D	Also extra-pancreatic NET
+cometriq	MTC	REG	ORIG			Adult	Any	Metastatic	Progressive		D	
+lenvima	DTC	REG	ORIG			Adult	Any	Locally recurrent/Metastatic	Progressive radioactive iodine-refractory		D	
+lenvima	RCC	REG	2016-05-13			Adult	2L	Advanced	After one prior anti-angiogenic therapy	With everolimus	D	
+lenvima	HCC	REG	2018-08-15			Adult	1L	Unresectable			D	
+lenvima	ENDOMETRIAL	ACC	2019-09-17	2021-07-21	CONVERTED	Adult	2L	Advanced	Not MSI-H/dMMR after prior systemic therapy	With pembrolizumab	D	
+lenvima	ENDOMETRIAL	REG	2021-07-21			Adult	2L	Advanced	pMMR or not MSI-H after prior systemic therapy	With pembrolizumab	D	
+lenvima	RCC	REG	2021-08-10			Adult	1L	Advanced		With pembrolizumab	D	
+stivarga	CRC	REG	ORIG			Adult	3L+	Metastatic	Prior fluoropyrimidine/oxaliplatin/irinotecan/anti-VEGF (+/- anti-EGFR)		D	
+stivarga	GIST	REG	2013-02-25			Adult	3L	Locally advanced/Metastatic	Previously treated with imatinib and sunitinib		D	
+stivarga	HCC	REG	2017-04-27			Adult	2L	Advanced	Previously treated with sorafenib		D	
+caprelsa	MTC	REG	ORIG			Adult	Any	Unresectable/Metastatic	Symptomatic or progressive		D	
+fotivda	RCC	REG	ORIG			Adult	3L+	Relapsed/Refractory	After >=2 prior systemic therapies		D	
+fruzaqla	CRC	REG	ORIG			Adult	3L+	Metastatic	Prior fluoropyrimidine/oxaliplatin/irinotecan/anti-VEGF (+/- anti-EGFR)		D	
+qinlock	GIST	REG	ORIG			Adult	4L+	Advanced	Prior treatment with >=3 kinase inhibitors incl. imatinib		D	
+ayvakit	GIST	REG	ORIG			Adult	Any	Unresectable/Metastatic	PDGFRA exon 18 mutation incl. D842V		D	
+ayvakit	SM	REG	2021-06-16			Adult	Any	Advanced	ASM/SM-AHN/MCL		D	
+ayvakit	SM	REG	2023-05-22			Adult	Any	Indolent			D	
+afinitor	RCC	REG	ORIG			Adult	2L	Advanced	After failure of sunitinib or sorafenib		D	
+afinitor	PNET	REG	2011-05-05			Adult	Any	Unresectable/Metastatic	Progressive		D	
+afinitor	BREAST	REG	2012-07-20			Adult	2L	Advanced	Postmenopausal HR+ HER2- after letrozole or anastrozole	With exemestane	D	
+torisel	RCC	REG	ORIG			Adult	Any	Advanced			D	
+ibrance	BREAST	ACC	ORIG	2017-03-31	CONVERTED	Adult	1L	Advanced/Metastatic	Postmenopausal ER+ HER2-	With letrozole	D	
+ibrance	BREAST	REG	2017-03-31			Adult	1L	Advanced/Metastatic	HR+ HER2-	With an aromatase inhibitor	D	
+ibrance	BREAST	REG	2016-02-19			Adult	2L	Advanced/Metastatic	HR+ HER2- progressed after endocrine therapy	With fulvestrant	D	
+kisqali	BREAST	REG	ORIG			Adult	1L	Advanced/Metastatic	HR+ HER2-	With an aromatase inhibitor	D	
+kisqali	BREAST	REG	2018-07-18			Adult	1L/2L	Advanced/Metastatic	Postmenopausal HR+ HER2-	With fulvestrant	D	
+kisqali	BREAST	REG	2024-09-17			Adult	1L	Adjuvant	HR+ HER2- stage II/III at high risk of recurrence	With an aromatase inhibitor	D	
+verzenio	BREAST	REG	ORIG			Adult	2L+	Advanced/Metastatic	HR+ HER2- progressed after endocrine therapy	With fulvestrant or monotherapy	D	
+verzenio	BREAST	REG	2018-02-26			Adult	1L	Advanced/Metastatic	Postmenopausal HR+ HER2-	With an aromatase inhibitor	D	
+verzenio	BREAST	REG	2021-10-12	2023-03-03	SUPERSEDED	Adult	1L	Adjuvant	HR+ HER2- node-positive high risk with Ki-67 >=20%	With endocrine therapy	D	
+verzenio	BREAST	REG	2023-03-03			Adult	1L	Adjuvant	HR+ HER2- node-positive high risk (Ki-67 requirement removed)	With endocrine therapy	D	
+piqray	BREAST	REG	ORIG			Adult	2L	Advanced/Metastatic	HR+ HER2- PIK3CA-mutated after endocrine therapy	With fulvestrant	D	
+truqap	BREAST	REG	ORIG			Adult	2L	Advanced/Metastatic	HR+ HER2- PIK3CA/AKT1/PTEN-altered after endocrine therapy	With fulvestrant	D	
+itovebi	BREAST	REG	ORIG			Adult	1L	Advanced/Metastatic	HR+ HER2- PIK3CA-mutated endocrine-resistant	With palbociclib and fulvestrant	D	
+zydelig	CLL	REG	ORIG			Adult	2L	Relapsed	Rituximab alone appropriate due to comorbidities	With rituximab	D	
+zydelig	FL	ACC	ORIG	2022-01-31	WITHDRAWN	Adult	3L+	Relapsed	>=2 prior systemic therapies		M	Indication voluntarily withdrawn; end date approximate
+zydelig	CLL	ACC	ORIG	2022-01-31	WITHDRAWN	Adult	3L+	Relapsed	Small lymphocytic lymphoma with >=2 prior systemic therapies		M	Indication voluntarily withdrawn; end date approximate
+aliqopa	FL	ACC	ORIG	2023-11-13	WITHDRAWN	Adult	3L+	Relapsed	>=2 prior systemic therapies		M	Voluntary withdrawal after CHRONOS-4; end date approximate
+copiktra	CLL	REG	ORIG			Adult	3L+	Relapsed/Refractory	>=2 prior therapies		D	
+copiktra	FL	ACC	ORIG	2021-12-03	WITHDRAWN	Adult	3L+	Relapsed/Refractory	>=2 prior systemic therapies		M	Indication voluntarily withdrawn; end date approximate
+ukoniq	MZL	ACC	ORIG	2022-05-31	WITHDRAWN	Adult	2L+	Relapsed/Refractory	>=1 prior anti-CD20 regimen		D	Withdrawn for safety (UNITY-CLL)
+ukoniq	FL	ACC	ORIG	2022-05-31	WITHDRAWN	Adult	4L+	Relapsed/Refractory	>=3 prior systemic therapies		D	Withdrawn for safety (UNITY-CLL)
+imbruvica	MCL	ACC	ORIG	2023-04-06	WITHDRAWN	Adult	2L+	Relapsed/Refractory	>=1 prior therapy		M	Indication withdrawn after SHINE; end date approximate
+imbruvica	CLL	ACC	2014-02-12	2014-07-28	CONVERTED	Adult	2L+	Relapsed/Refractory	>=1 prior therapy		D	
+imbruvica	CLL	REG	2014-07-28			Adult	2L+	Relapsed/Refractory	>=1 prior therapy; incl. 17p deletion		D	
+imbruvica	CLL	REG	2016-03-04			Adult	1L	Newly diagnosed			D	
+imbruvica	WM	REG	2015-01-29			Adult	Any	Any			D	
+imbruvica	MZL	ACC	2017-01-18	2023-04-06	WITHDRAWN	Adult	2L+	Relapsed/Refractory	Requires systemic therapy with >=1 prior anti-CD20		M	Indication withdrawn; end date approximate
+calquence	MCL	ACC	ORIG	2025-01-16	CONVERTED	Adult	2L+	Relapsed/Refractory	>=1 prior therapy		D	
+calquence	MCL	REG	2025-01-16			Adult	2L+	Relapsed/Refractory	>=1 prior therapy		D	
+calquence	MCL	REG	2025-01-16			Adult	1L	Newly diagnosed	Ineligible for autologous HSCT	With bendamustine and rituximab	D	
+calquence	CLL	REG	2019-11-21			Adult	Any	Any		Monotherapy or with obinutuzumab	D	
+brukinsa	MCL	ACC	ORIG			Adult	2L+	Relapsed/Refractory	>=1 prior therapy		D	
+brukinsa	WM	REG	2021-08-31			Adult	Any	Any			D	
+brukinsa	MZL	ACC	2021-09-14			Adult	2L+	Relapsed/Refractory	>=1 prior anti-CD20 regimen		D	
+brukinsa	CLL	REG	2023-01-19			Adult	Any	Any			D	
+brukinsa	FL	ACC	2024-03-07			Adult	3L+	Relapsed/Refractory	>=2 prior lines	With obinutuzumab	D	
+jaypirca	MCL	ACC	ORIG			Adult	3L+	Relapsed/Refractory	>=2 prior lines incl. a BTK inhibitor		D	
+jaypirca	CLL	ACC	2023-12-01			Adult	3L+	Relapsed/Refractory	>=2 prior lines incl. BTK inhibitor and BCL-2 inhibitor		D	
+jakafi	MF	REG	ORIG			Adult	Any	Intermediate/High risk			D	
+jakafi	PV	REG	2014-12-04			Adult	2L	Any	Inadequate response to or intolerance of hydroxyurea		D	
+inrebic	MF	REG	ORIG			Adult	Any	Intermediate-2/High risk			D	
+vonjo	MF	ACC	ORIG			Adult	Any	Intermediate/High risk	Platelet count below 50 x 10^9/L		D	
+ojjaara	MF	REG	ORIG			Adult	Any	Intermediate/High risk	With anemia		D	
+rydapt	AML	REG	ORIG			Adult	1L	Newly diagnosed	FLT3 mutation-positive	With cytarabine/daunorubicin induction and consolidation	D	
+rydapt	SM	REG	ORIG			Adult	Any	Advanced	ASM/SM-AHN/MCL		D	
+xospata	AML	REG	ORIG			Adult	2L+	Relapsed/Refractory	FLT3 mutation		D	
+vanflyta	AML	REG	ORIG			Adult	1L	Newly diagnosed	FLT3-ITD positive	With induction/consolidation then maintenance	D	
+tibsovo	AML	REG	ORIG			Adult	2L+	Relapsed/Refractory	IDH1 mutation		D	
+tibsovo	AML	REG	2019-05-02			Adult	1L	Newly diagnosed	IDH1 mutation; age >=75 or comorbidities precluding intensive induction	Monotherapy	D	
+tibsovo	AML	REG	2022-05-25			Adult	1L	Newly diagnosed	IDH1 mutation; age >=75 or comorbidities precluding intensive induction	With azacitidine	D	
+tibsovo	BTC	REG	2021-08-25			Adult	2L	Locally advanced/Metastatic	IDH1 mutation previously treated		D	
+tibsovo	MDS	REG	2023-10-24			Adult	2L+	Relapsed/Refractory	IDH1 mutation		D	
+idhifa	AML	REG	ORIG			Adult	2L+	Relapsed/Refractory	IDH2 mutation		D	
+rezlidhia	AML	REG	ORIG			Adult	2L+	Relapsed/Refractory	IDH1 mutation		D	
+voranigo	GLIOMA_IDH	REG	ORIG			Adult and pediatric	1L	Post-surgery	Grade 2 astrocytoma or oligodendroglioma with IDH1/IDH2 mutation; age >=12		D	
+daurismo	AML	REG	ORIG			Adult	1L	Newly diagnosed	Age >=75 or comorbidities precluding intensive induction	With low-dose cytarabine	D	
+erivedge	BCC	REG	ORIG			Adult	Any	Metastatic/Locally advanced	Not candidates for surgery or radiation		D	
+odomzo	BCC	REG	ORIG			Adult	Any	Locally advanced	Recurred after surgery/radiation or not candidates		D	
+lynparza	OVARIAN	ACC	ORIG	2022-08-26	WITHDRAWN	Adult	4L+	Advanced	Deleterious germline BRCA with >=3 prior lines		D	Indication withdrawn (overall survival concern)
+lynparza	OVARIAN	REG	2017-08-17			Adult	2L	Maintenance	Recurrent; complete or partial response to platinum		D	
+lynparza	BREAST	REG	2018-01-12			Adult	2L+	Metastatic	Germline BRCA HER2- previously treated with chemotherapy		D	
+lynparza	OVARIAN	REG	2018-12-19			Adult	1L	Maintenance	Germline or somatic BRCA after response to first-line platinum		D	
+lynparza	PANC	REG	2019-12-27			Adult	1L	Maintenance	Germline BRCA without progression on >=16 weeks platinum		D	
+lynparza	OVARIAN	REG	2020-05-08			Adult	1L	Maintenance	HRD-positive after response to first-line platinum	With bevacizumab	D	
+lynparza	PROSTATE	REG	2020-05-19			Adult	2L	Metastatic castration-resistant	HRR gene-mutated after enzalutamide or abiraterone		D	
+lynparza	BREAST	REG	2022-03-11			Adult	1L	Adjuvant	Germline BRCA HER2- high-risk early breast cancer after chemotherapy		D	
+lynparza	PROSTATE	REG	2023-05-31			Adult	1L	Metastatic castration-resistant	BRCA-mutated	With abiraterone and prednisone	D	
+rubraca	OVARIAN	ACC	ORIG	2022-06-10	WITHDRAWN	Adult	3L+	Advanced	Deleterious BRCA with >=2 prior chemotherapies		M	Indication withdrawn (ARIEL4); end date approximate
+rubraca	OVARIAN	REG	2018-04-06			Adult	2L	Maintenance	Recurrent; complete or partial response to platinum		D	
+rubraca	PROSTATE	ACC	2020-05-15			Adult	2L+	Metastatic castration-resistant	BRCA-mutated after AR-directed therapy and taxane		D	
+zejula	OVARIAN	REG	ORIG	2022-12-08	RESTRICTED	Adult	2L	Maintenance	Recurrent all-comers; response to platinum		D	Restricted to germline BRCA-mutated (NOVA OS)
+zejula	OVARIAN	REG	2022-12-08			Adult	2L	Maintenance	Recurrent germline BRCA-mutated; response to platinum		D	
+zejula	OVARIAN	REG	2019-10-23	2022-09-08	WITHDRAWN	Adult	4L+	Advanced	HRD-positive with >=3 prior chemotherapies		M	Indication withdrawn; end date approximate
+zejula	OVARIAN	REG	2020-04-29			Adult	1L	Maintenance	Response to first-line platinum		D	
+talzenna	BREAST	REG	ORIG			Adult	Any	Locally advanced/Metastatic	Germline BRCA HER2-		D	
+talzenna	PROSTATE	REG	2023-06-20			Adult	1L	Metastatic castration-resistant	HRR gene-mutated	With enzalutamide	D	
+balversa	UROTHELIAL	ACC	ORIG	2024-01-19	CONVERTED	Adult	2L+	Locally advanced/Metastatic	FGFR2/3 alteration after platinum		D	
+balversa	UROTHELIAL	REG	2024-01-19			Adult	2L+	Locally advanced/Metastatic	FGFR3 alteration after >=1 prior systemic therapy		D	
+pemazyre	BTC	ACC	ORIG			Adult	2L+	Unresectable/Metastatic	FGFR2 fusion or rearrangement previously treated		D	
+truseltiq	BTC	ACC	ORIG			Adult	2L+	Unresectable/Metastatic	FGFR2 fusion or rearrangement previously treated		D	Product withdrawn by sponsor; withdrawal date not captured
+lytgobi	BTC	ACC	ORIG			Adult	2L+	Unresectable/Metastatic	FGFR2 fusion or rearrangement previously treated		D	
+nolvadex	BREAST	REG	ORIG			Not specified	Any	Metastatic			D	Later adjuvant/DCIS/risk-reduction indications not captured
+arimidex	BREAST	REG	ORIG			Adult	2L	Advanced	Postmenopausal with progression after tamoxifen		D	
+arimidex	BREAST	REG	2000-09-01			Adult	1L	Advanced/Metastatic	Postmenopausal HR+ or unknown		D	
+arimidex	BREAST	REG	2002-09-05			Adult	1L	Adjuvant	Postmenopausal HR+ early breast cancer		D	
+femara	BREAST	REG	ORIG			Adult	2L	Advanced	Postmenopausal with progression after antiestrogen therapy		D	
+femara	BREAST	REG	2001-01-10			Adult	1L	Advanced/Metastatic	Postmenopausal HR+ or unknown		D	
+femara	BREAST	REG	2004-10-29			Adult	1L	Extended adjuvant	Early breast cancer after 5 years adjuvant tamoxifen		D	
+femara	BREAST	REG	2005-12-28			Adult	1L	Adjuvant	Postmenopausal HR+ early breast cancer		D	
+aromasin	BREAST	REG	ORIG			Adult	2L	Advanced	Postmenopausal with progression after tamoxifen		D	
+aromasin	BREAST	REG	2005-10-05			Adult	1L	Adjuvant	Postmenopausal ER+ after 2-3 years tamoxifen		D	
+faslodex	BREAST	REG	ORIG			Adult	2L	Advanced	Postmenopausal HR+ progressed after antiestrogen therapy		D	
+faslodex	BREAST	REG	2017-08-25			Adult	1L	Advanced	Postmenopausal HR+ HER2- not previously treated with endocrine therapy		D	
+orserdu	BREAST	REG	ORIG			Adult	2L+	Advanced/Metastatic	Postmenopausal ER+ HER2- ESR1-mutated after endocrine therapy		D	
+zytiga	PROSTATE	REG	ORIG			Adult	2L	Metastatic castration-resistant	Received prior docetaxel	With prednisone	D	
+zytiga	PROSTATE	REG	2012-12-10			Adult	1L	Metastatic castration-resistant		With prednisone	D	
+zytiga	PROSTATE	REG	2018-02-07			Adult	1L	Metastatic castration-sensitive	High-risk	With prednisone	D	
+xtandi	PROSTATE	REG	ORIG			Adult	2L	Metastatic castration-resistant	Received prior docetaxel		D	
+xtandi	PROSTATE	REG	2014-09-10			Adult	1L	Metastatic castration-resistant			D	
+xtandi	PROSTATE	REG	2018-07-13			Adult	1L	Non-metastatic castration-resistant			D	
+xtandi	PROSTATE	REG	2019-12-16			Adult	1L	Metastatic castration-sensitive			D	
+xtandi	PROSTATE	REG	2023-11-16			Adult	1L	Non-metastatic castration-sensitive	Biochemical recurrence at high risk of metastasis		D	
+erleada	PROSTATE	REG	ORIG			Adult	1L	Non-metastatic castration-resistant			D	
+erleada	PROSTATE	REG	2019-09-17			Adult	1L	Metastatic castration-sensitive			D	
+nubeqa	PROSTATE	REG	ORIG			Adult	1L	Non-metastatic castration-resistant			D	
+nubeqa	PROSTATE	REG	2022-08-05			Adult	1L	Metastatic hormone-sensitive		With docetaxel	D	
+nubeqa	PROSTATE	REG	2025-06-03			Adult	1L	Metastatic castration-sensitive		Without docetaxel	D	
+casodex	PROSTATE	REG	ORIG			Adult	1L	Metastatic (stage D2)		With LHRH analog	D	
+lupron_depot	PROSTATE	REG	ORIG			Not specified	Any	Advanced	Palliative		D	
+firmagon	PROSTATE	REG	ORIG			Adult	Any	Advanced			D	
+orgovyx	PROSTATE	REG	ORIG			Adult	Any	Advanced			D	
+rituxan	NHL	REG	ORIG			Adult	2L+	Relapsed/Refractory	Low-grade or follicular CD20-positive B-cell NHL		D	
+rituxan	DLBCL	REG	2006-02-10			Adult	1L	Previously untreated	CD20-positive	With CHOP or other anthracycline-based chemotherapy	D	
+rituxan	FL	REG	2006-09-29			Adult	1L	Previously untreated	CD20-positive	With first-line chemotherapy	D	
+rituxan	FL	REG	2011-01-28			Adult	1L	Maintenance	Responders to rituximab plus chemotherapy		D	
+rituxan	CLL	REG	2010-02-18			Adult	Any	Any	CD20-positive	With fludarabine and cyclophosphamide	D	
+gazyva	CLL	REG	ORIG			Adult	1L	Previously untreated		With chlorambucil	D	
+gazyva	FL	REG	2016-02-26			Adult	2L+	Relapsed/Refractory	Relapsed after or refractory to rituximab-containing regimen	With bendamustine then maintenance	D	
+gazyva	FL	REG	2017-11-16			Adult	1L	Previously untreated	Stage II bulky/III/IV	With chemotherapy then maintenance	D	
+arzerra	CLL	ACC	ORIG	2014-04-17	CONVERTED	Adult	3L+	Refractory	Refractory to fludarabine and alemtuzumab		D	Conversion date unverified
+arzerra	CLL	REG	2014-04-17			Adult	3L+	Refractory	Refractory to fludarabine and alemtuzumab		D	
+arzerra	CLL	REG	2014-04-17			Adult	1L	Previously untreated	Inappropriate for fludarabine-based therapy	With chlorambucil	D	
+herceptin	BREAST	REG	ORIG			Adult	Any	Metastatic	HER2-overexpressing	With paclitaxel or as monotherapy	D	
+herceptin	BREAST	REG	2006-11-16			Adult	1L	Adjuvant	HER2-overexpressing node-positive or high-risk node-negative		D	
+herceptin	GASTRIC	REG	2010-10-20			Adult	1L	Metastatic	HER2-overexpressing gastric or GEJ adenocarcinoma	With cisplatin and capecitabine or 5-FU	D	
+perjeta	BREAST	REG	ORIG			Adult	1L	Metastatic	HER2-positive without prior anti-HER2 or chemo for metastatic disease	With trastuzumab and docetaxel	D	
+perjeta	BREAST	ACC	2013-09-30	2017-12-20	CONVERTED	Adult	1L	Neoadjuvant	HER2-positive locally advanced/inflammatory/early (>2 cm or node-positive)	With trastuzumab and chemotherapy	D	
+perjeta	BREAST	REG	2017-12-20			Adult	1L	Neoadjuvant	HER2-positive locally advanced/inflammatory/early	With trastuzumab and chemotherapy	D	
+perjeta	BREAST	REG	2017-12-20			Adult	1L	Adjuvant	HER2-positive early breast cancer at high risk of recurrence	With trastuzumab and chemotherapy	D	
+margenza	BREAST	REG	ORIG			Adult	3L+	Metastatic	HER2-positive with >=2 prior anti-HER2 regimens	With chemotherapy	D	
+kadcyla	BREAST	REG	ORIG			Adult	2L	Metastatic	HER2-positive previously treated with trastuzumab and a taxane		D	
+kadcyla	BREAST	REG	2019-05-03			Adult	1L	Adjuvant	HER2-positive early breast cancer with residual invasive disease after neoadjuvant therapy		D	
+enhertu	BREAST	ACC	ORIG	2022-05-04	CONVERTED	Adult	3L+	Unresectable/Metastatic	HER2-positive with >=2 prior anti-HER2 regimens		D	
+enhertu	BREAST	REG	2022-05-04			Adult	2L	Unresectable/Metastatic	HER2-positive with prior anti-HER2 regimen		D	
+enhertu	GASTRIC	REG	2021-01-15			Adult	2L	Locally advanced/Metastatic	HER2-positive after trastuzumab-based regimen		D	
+enhertu	BREAST	REG	2022-08-05			Adult	2L+	Unresectable/Metastatic	HER2-low after prior chemotherapy		D	
+enhertu	NSCLC	ACC	2022-08-11			Adult	2L	Unresectable/Metastatic	HER2 (ERBB2) activating mutation after prior systemic therapy		D	
+enhertu	SOLID_AGNOSTIC	ACC	2024-04-05			Adult and pediatric	2L+	Unresectable/Metastatic	HER2-positive (IHC 3+) after prior systemic treatment		D	
+enhertu	BREAST	REG	2025-01-27			Adult	2L+	Unresectable/Metastatic	HR+ HER2-low or HER2-ultralow after endocrine therapy		D	
+avastin	CRC	REG	ORIG			Adult	1L	Metastatic		With intravenous 5-FU-based chemotherapy	D	
+avastin	CRC	REG	2006-06-20			Adult	2L	Metastatic		With 5-FU-based chemotherapy	D	
+avastin	NSCLC	REG	2006-10-11			Adult	1L	Unresectable/Metastatic	Non-squamous	With carboplatin and paclitaxel	D	
+avastin	BREAST	ACC	2008-02-22	2011-11-18	WITHDRAWN	Adult	1L	Metastatic	HER2-negative	With paclitaxel	D	Approval revoked by FDA Commissioner
+avastin	GBM	ACC	2009-05-05	2017-12-05	CONVERTED	Adult	2L	Recurrent	Progressive disease after prior therapy		D	
+avastin	GBM	REG	2017-12-05			Adult	2L	Recurrent			D	
+avastin	RCC	REG	2009-07-31			Adult	1L	Metastatic		With interferon alfa	D	
+avastin	CERVIX	REG	2014-08-14			Adult	Any	Persistent/Recurrent/Metastatic		With paclitaxel and cisplatin or topotecan	D	
+avastin	OVARIAN	REG	2014-11-14			Adult	2L	Recurrent	Platinum-resistant (<=2 prior regimens)	With paclitaxel/PLD/topotecan	D	
+avastin	OVARIAN	REG	2016-12-06			Adult	2L	Recurrent	Platinum-sensitive	With carboplatin-based chemotherapy then maintenance	D	
+avastin	OVARIAN	REG	2018-06-13			Adult	1L	Advanced	Stage III/IV after initial surgical resection	With carboplatin and paclitaxel then maintenance	D	
+avastin	HCC	REG	2020-05-29			Adult	1L	Unresectable		With atezolizumab	D	
+cyramza	GASTRIC	REG	ORIG			Adult	2L	Advanced/Metastatic	After fluoropyrimidine- or platinum-containing chemotherapy	Monotherapy	D	
+cyramza	GASTRIC	REG	2014-11-05			Adult	2L	Advanced/Metastatic	After fluoropyrimidine- or platinum-containing chemotherapy	With paclitaxel	D	
+cyramza	NSCLC	REG	2014-12-12			Adult	2L	Metastatic	Progression on or after platinum	With docetaxel	D	
+cyramza	CRC	REG	2015-04-24			Adult	2L	Metastatic	Progression on or after bevacizumab/oxaliplatin/fluoropyrimidine	With FOLFIRI	D	
+cyramza	HCC	REG	2019-05-10			Adult	2L	Advanced	AFP >=400 ng/mL previously treated with sorafenib		D	
+cyramza	NSCLC	REG	2020-05-29			Adult	1L	Metastatic	EGFR exon 19 deletion or exon 21 L858R	With erlotinib	D	
+zaltrap	CRC	REG	ORIG			Adult	2L	Metastatic	Resistant to or progressed after oxaliplatin-containing regimen	With FOLFIRI	D	
+erbitux	CRC	ACC	ORIG	2007-10-02	CONVERTED	Adult	2L+	Metastatic	EGFR-expressing refractory to irinotecan	With irinotecan or monotherapy	D	Conversion date unverified
+erbitux	CRC	REG	2007-10-02			Adult	3L+	Metastatic	EGFR-expressing after failure of irinotecan and oxaliplatin	Monotherapy	D	
+erbitux	HNSCC	REG	2006-03-01			Adult	1L	Locally/regionally advanced		With radiation therapy	D	
+erbitux	HNSCC	REG	2006-03-01			Adult	2L	Recurrent/Metastatic	Progressed after platinum	Monotherapy	D	
+erbitux	HNSCC	REG	2011-11-07			Adult	1L	Recurrent/Metastatic		With platinum and 5-FU	D	
+erbitux	CRC	REG	2012-07-06			Adult	1L	Metastatic	K-Ras wild-type EGFR-expressing	With FOLFIRI	D	
+erbitux	CRC	REG	2021-09-24			Adult	2L+	Metastatic	BRAF V600E after prior therapy	With encorafenib	D	Labeled on Erbitux after Braftovi approval; date unverified
+vectibix	CRC	ACC	ORIG	2014-05-23	CONVERTED	Adult	3L+	Metastatic	EGFR-expressing after fluoropyrimidine/oxaliplatin/irinotecan		D	
+vectibix	CRC	REG	2014-05-23			Adult	3L+	Metastatic	RAS wild-type after fluoropyrimidine/oxaliplatin/irinotecan	Monotherapy	D	
+vectibix	CRC	REG	2014-05-23			Adult	1L	Metastatic	RAS wild-type	With FOLFOX	D	
+portrazza	NSCLC	REG	ORIG			Adult	1L	Metastatic	Squamous	With gemcitabine and cisplatin	D	
+rybrevant	NSCLC	ACC	ORIG	2024-03-01	CONVERTED	Adult	2L	Locally advanced/Metastatic	EGFR exon 20 insertion after platinum		D	
+rybrevant	NSCLC	REG	2024-03-01			Adult	2L	Locally advanced/Metastatic	EGFR exon 20 insertion after platinum		D	
+rybrevant	NSCLC	REG	2024-03-01			Adult	1L	Locally advanced/Metastatic	EGFR exon 20 insertion	With carboplatin and pemetrexed	D	
+rybrevant	NSCLC	REG	2024-08-19			Adult	1L	Locally advanced/Metastatic	EGFR exon 19 deletion or exon 21 L858R	With lazertinib	D	
+rybrevant	NSCLC	REG	2024-09-19			Adult	2L	Locally advanced/Metastatic	EGFR exon 19 deletion or exon 21 L858R progressed on EGFR TKI	With carboplatin and pemetrexed	D	
+darzalex	MM	ACC	ORIG	2016-11-21	CONVERTED	Adult	4L+	Relapsed/Refractory	>=3 prior lines incl. PI and IMiD or double-refractory	Monotherapy	D	
+darzalex	MM	REG	2016-11-21			Adult	4L+	Relapsed/Refractory	>=3 prior lines incl. PI and IMiD or double-refractory	Monotherapy	D	
+darzalex	MM	REG	2016-11-21			Adult	2L+	Relapsed/Refractory	>=1 prior therapy	With lenalidomide or bortezomib and dexamethasone	D	
+darzalex	MM	REG	2017-06-16			Adult	3L+	Relapsed/Refractory	>=2 prior therapies incl. lenalidomide and a PI	With pomalidomide and dexamethasone	D	
+darzalex	MM	REG	2018-05-07			Adult	1L	Newly diagnosed	Transplant-ineligible	With bortezomib/melphalan/prednisone	D	
+darzalex	MM	REG	2019-06-27			Adult	1L	Newly diagnosed	Transplant-ineligible	With lenalidomide and dexamethasone	D	
+darzalex	MM	REG	2019-09-26			Adult	1L	Newly diagnosed	Transplant-eligible	With bortezomib/thalidomide/dexamethasone	D	
+darzalex	MM	REG	2020-08-20			Adult	2L+	Relapsed/Refractory	1-3 prior lines	With carfilzomib and dexamethasone	D	
+sarclisa	MM	REG	ORIG			Adult	3L+	Relapsed/Refractory	>=2 prior therapies incl. lenalidomide and a PI	With pomalidomide and dexamethasone	D	
+sarclisa	MM	REG	2021-03-31			Adult	2L+	Relapsed/Refractory	1-3 prior lines	With carfilzomib and dexamethasone	D	
+sarclisa	MM	REG	2024-09-20			Adult	1L	Newly diagnosed	Transplant-ineligible	With bortezomib/lenalidomide/dexamethasone	D	
+empliciti	MM	REG	ORIG			Adult	2L+	Relapsed/Refractory	1-3 prior therapies	With lenalidomide and dexamethasone	D	
+empliciti	MM	REG	2018-11-06			Adult	3L+	Relapsed/Refractory	>=2 prior therapies incl. lenalidomide and a PI	With pomalidomide and dexamethasone	D	
+campath	CLL	ACC	ORIG	2007-09-19	CONVERTED	Adult	3L+	Refractory	Treated with alkylating agents and failed fludarabine		D	
+campath	CLL	REG	2007-09-19			Adult	Any	Any	B-cell CLL	Monotherapy	D	
+adcetris	HL	ACC	ORIG	2015-08-17	CONVERTED	Adult	2L+	Relapsed	After failure of ASCT or >=2 prior regimens in non-ASCT candidates		D	Conversion date unverified
+adcetris	HL	REG	2015-08-17			Adult	2L	Consolidation	High risk of relapse or progression post-ASCT		D	
+adcetris	HL	REG	2015-08-17			Adult	2L+	Relapsed	After failure of ASCT or >=2 prior regimens in non-ASCT candidates		D	
+adcetris	HL	REG	2018-03-20			Adult	1L	Previously untreated	Stage III/IV	With doxorubicin/vinblastine/dacarbazine	D	
+adcetris	SALCL	ACC	ORIG	2018-11-16	CONVERTED	Adult	2L+	Relapsed	After failure of >=1 multi-agent regimen		D	
+adcetris	SALCL	REG	2018-11-16			Adult	2L+	Relapsed	After failure of >=1 multi-agent regimen		D	
+adcetris	PTCL	REG	2018-11-16			Adult	1L	Previously untreated	CD30-expressing PTCL incl. sALCL	With cyclophosphamide/doxorubicin/prednisone	D	
+adcetris	CTCL	REG	2017-11-09			Adult	2L+	Previously treated	Primary cutaneous ALCL or CD30-expressing mycosis fungoides		D	
+adcetris	DLBCL	REG	2025-02-11			Adult	3L+	Relapsed/Refractory	After >=2 lines; ineligible for auto-HSCT or CAR-T	With lenalidomide and rituximab	D	
+polivy	DLBCL	ACC	ORIG	2023-04-19	CONVERTED	Adult	3L+	Relapsed/Refractory	After >=2 prior therapies	With bendamustine and rituximab	D	
+polivy	DLBCL	REG	2023-04-19			Adult	3L+	Relapsed/Refractory	After >=2 prior therapies	With bendamustine and rituximab	D	
+polivy	DLBCL	REG	2023-04-19			Adult	1L	Previously untreated	IPI >=2	With R-CHP	D	
+mylotarg	AML	ACC	2000-05-17	2010-06-21	WITHDRAWN	Adult	2L	First relapse	CD33-positive age >=60 not candidates for cytotoxic chemotherapy		D	Voluntary withdrawal after SWOG S0106
+mylotarg	AML	REG	2017-09-01			Adult	1L	Newly diagnosed	CD33-positive adults	With daunorubicin and cytarabine	D	
+mylotarg	AML	REG	2017-09-01			Adult and pediatric	2L+	Relapsed/Refractory	CD33-positive age >=2	Monotherapy	D	
+besponsa	BALL	REG	ORIG			Adult	2L+	Relapsed/Refractory	CD22-positive B-cell precursor ALL		D	
+padcev	UROTHELIAL	ACC	ORIG	2021-07-09	CONVERTED	Adult	3L	Locally advanced/Metastatic	Previously received PD-1/PD-L1 inhibitor and platinum		D	
+padcev	UROTHELIAL	REG	2021-07-09			Adult	3L	Locally advanced/Metastatic	Previously received PD-1/PD-L1 inhibitor and platinum		D	
+padcev	UROTHELIAL	REG	2021-07-09			Adult	2L	Locally advanced/Metastatic	Cisplatin-ineligible after PD-1/PD-L1 inhibitor		D	
+padcev	UROTHELIAL	ACC	2023-04-03	2023-12-15	CONVERTED	Adult	1L	Locally advanced/Metastatic	Cisplatin-ineligible	With pembrolizumab	D	
+padcev	UROTHELIAL	REG	2023-12-15			Adult	1L	Locally advanced/Metastatic		With pembrolizumab	D	
+trodelvy	BREAST	ACC	ORIG	2021-04-07	CONVERTED	Adult	3L+	Metastatic	Triple-negative with >=2 prior therapies		D	
+trodelvy	BREAST	REG	2021-04-07			Adult	2L+	Unresectable/Metastatic	Triple-negative with >=2 prior systemic therapies (>=1 for metastatic)		D	
+trodelvy	UROTHELIAL	ACC	2021-04-13	2024-11-22	WITHDRAWN	Adult	3L	Locally advanced/Metastatic	After platinum and PD-1/PD-L1 inhibitor		M	Indication voluntarily withdrawn after TROPiCS-04; end date approximate
+trodelvy	BREAST	REG	2023-02-03			Adult	3L+	Unresectable/Metastatic	HR+ HER2- after endocrine therapy and >=2 systemic therapies		D	
+tivdak	CERVIX	ACC	ORIG	2024-04-29	CONVERTED	Adult	2L	Recurrent/Metastatic	Progression on or after chemotherapy		D	
+tivdak	CERVIX	REG	2024-04-29			Adult	2L	Recurrent/Metastatic	Progression on or after chemotherapy		D	
+elahere	OVARIAN	ACC	ORIG	2024-03-22	CONVERTED	Adult	2L+	Platinum-resistant	FRalpha-positive with 1-3 prior regimens		D	
+elahere	OVARIAN	REG	2024-03-22			Adult	2L+	Platinum-resistant	FRalpha-positive with 1-3 prior regimens		D	
+zynlonta	DLBCL	ACC	ORIG			Adult	3L+	Relapsed/Refractory	After >=2 lines of systemic therapy		D	
+blenrep	MM	ACC	2020-08-05	2022-11-22	WITHDRAWN	Adult	5L+	Relapsed/Refractory	>=4 prior therapies incl. anti-CD38/PI/IMiD		D	Withdrawn after DREAMM-3
+blenrep	MM	REG	2025-10-23			Adult	3L+	Relapsed/Refractory	>=2 prior lines incl. a PI and an IMiD	With bortezomib and dexamethasone	D	Re-approved under new BLA 761440; original BLA not in Drugs@FDA
+lumoxiti	HCL	REG	ORIG	2023-07-15	DISCONTINUED	Adult	3L+	Relapsed/Refractory	>=2 prior systemic therapies incl. a purine analog		M	Product discontinued by sponsor; end date approximate
+lartruvo	STS	ACC	ORIG	2019-04-25	WITHDRAWN	Adult	1L	Advanced	Histologic subtype for which anthracycline appropriate and not amenable to curative therapy	With doxorubicin	M	Withdrawn after ANNOUNCE trial; end date approximate
+unituxin	NEUROBLASTOMA	REG	ORIG			Pediatric	1L	Maintenance	High-risk pediatric with response to multimodality therapy	With GM-CSF/IL-2/isotretinoin	D	
+danyelza	NEUROBLASTOMA	ACC	ORIG			Adult and pediatric	2L+	Relapsed/Refractory	High-risk in bone or bone marrow	With GM-CSF	D	
+poteligeo	CTCL	REG	ORIG			Adult	2L+	Relapsed/Refractory	Mycosis fungoides or Sezary syndrome after >=1 prior systemic therapy		D	
+monjuvi	DLBCL	ACC	ORIG			Adult	2L+	Relapsed/Refractory	Not eligible for autologous stem cell transplant	With lenalidomide	D	
+monjuvi	FL	REG	2025-06-18			Adult	2L+	Relapsed/Refractory		With lenalidomide and rituximab	D	
+vyloy	GASTRIC	REG	ORIG			Adult	1L	Locally advanced/Metastatic	Claudin 18.2-positive HER2-negative	With fluoropyrimidine- and platinum-containing chemotherapy	D	
+blincyto	BALL	ACC	ORIG	2017-07-11	CONVERTED	Adult and pediatric	2L+	Relapsed/Refractory	Philadelphia chromosome-negative		D	
+blincyto	BALL	REG	2017-07-11			Adult and pediatric	2L+	Relapsed/Refractory	CD19-positive B-cell precursor ALL		D	
+blincyto	BALL	ACC	2018-03-29	2023-06-20	CONVERTED	Adult and pediatric	Any	MRD-positive	First or second complete remission with MRD >=0.1%		D	
+blincyto	BALL	REG	2023-06-20			Adult and pediatric	Any	MRD-positive	First or second complete remission with MRD >=0.1%		D	
+blincyto	BALL	REG	2024-06-14			Adult and pediatric	1L	Consolidation	Philadelphia chromosome-negative CD19-positive		D	
+tecvayli	MM	ACC	ORIG			Adult	5L+	Relapsed/Refractory	>=4 prior lines incl. PI/IMiD/anti-CD38		D	
+talvey	MM	ACC	ORIG			Adult	5L+	Relapsed/Refractory	>=4 prior lines incl. PI/IMiD/anti-CD38		D	
+elrexfio	MM	ACC	ORIG			Adult	5L+	Relapsed/Refractory	>=4 prior lines incl. PI/IMiD/anti-CD38		D	
+epkinly	DLBCL	ACC	ORIG			Adult	3L+	Relapsed/Refractory	After >=2 lines incl. DLBCL arising from indolent lymphoma and HGBL		D	
+epkinly	FL	ACC	2024-06-26			Adult	3L+	Relapsed/Refractory	After >=2 lines of systemic therapy		D	
+columvi	DLBCL	ACC	ORIG			Adult	3L+	Relapsed/Refractory	After >=2 lines incl. DLBCL arising from FL		D	
+lunsumio	FL	ACC	ORIG			Adult	3L+	Relapsed/Refractory	After >=2 lines of systemic therapy		D	
+imdelltra	SCLC	ACC	ORIG			Adult	2L+	Extensive-stage	Progression on or after platinum-based chemotherapy		D	
+yervoy	MELANOMA	REG	ORIG			Adult	Any	Unresectable/Metastatic			D	
+yervoy	MELANOMA	REG	2015-10-28			Adult	1L	Adjuvant	Cutaneous melanoma with regional lymph nodes >1 mm after complete resection		D	
+yervoy	RCC	REG	2018-04-16			Adult	1L	Advanced	Intermediate or poor risk	With nivolumab	D	
+yervoy	CRC	ACC	2018-07-10			Adult and pediatric	2L+	Metastatic	MSI-H/dMMR after fluoropyrimidine/oxaliplatin/irinotecan	With nivolumab	D	
+yervoy	HCC	ACC	2020-03-10	2025-04-11	CONVERTED	Adult	2L	Advanced	Previously treated with sorafenib	With nivolumab	D	
+yervoy	HCC	REG	2025-04-11			Adult	1L	Unresectable/Metastatic		With nivolumab	D	
+yervoy	NSCLC	REG	2020-05-15			Adult	1L	Metastatic	PD-L1 >=1% without EGFR/ALK aberrations	With nivolumab	D	
+yervoy	NSCLC	REG	2020-05-26			Adult	1L	Metastatic/Recurrent	Without EGFR/ALK aberrations	With nivolumab and 2 cycles platinum doublet	D	
+yervoy	MESO	REG	2020-10-02			Adult	1L	Unresectable		With nivolumab	D	
+yervoy	ESOPH_SCC	REG	2022-05-27			Adult	1L	Unresectable advanced/Metastatic		With nivolumab	D	
+imjudo	HCC	REG	ORIG			Adult	1L	Unresectable		With durvalumab	D	
+imjudo	NSCLC	REG	2022-11-10			Adult	1L	Metastatic	Without EGFR/ALK aberrations	With durvalumab and platinum chemotherapy	D	
+opdivo	MELANOMA	ACC	ORIG			Adult	2L	Unresectable/Metastatic	Progression after ipilimumab (and BRAF inhibitor if BRAF V600+)		D	Later converted to regular approval; conversion date not captured
+opdivo	NSCLC	REG	2015-03-04			Adult	2L	Metastatic	Squamous with progression on or after platinum		D	
+opdivo	NSCLC	REG	2015-10-09			Adult	2L	Metastatic	Non-squamous with progression on or after platinum		D	
+opdivo	MELANOMA	REG	2015-11-23			Adult	1L	Unresectable/Metastatic	BRAF V600 wild-type		D	
+opdivo	RCC	REG	2015-11-23			Adult	2L	Advanced	Received prior anti-angiogenic therapy		D	
+opdivo	HL	ACC	2016-05-17			Adult	3L+	Relapsed/Progressed	After ASCT and post-transplant brentuximab or >=3 lines incl. ASCT		D	
+opdivo	HNSCC	REG	2016-11-10			Adult	2L	Recurrent/Metastatic	Progression on or after platinum		D	
+opdivo	UROTHELIAL	ACC	2017-02-02			Adult	2L	Locally advanced/Metastatic	Progression during or after platinum		D	
+opdivo	CRC	ACC	2017-07-31			Adult and pediatric	2L+	Metastatic	MSI-H/dMMR after fluoropyrimidine/oxaliplatin/irinotecan		D	
+opdivo	HCC	ACC	2017-09-22	2021-07-23	WITHDRAWN	Adult	2L	Advanced	Previously treated with sorafenib (monotherapy)		D	Monotherapy indication voluntarily withdrawn
+opdivo	MELANOMA	REG	2017-12-20			Adult	1L	Adjuvant	Lymph node involvement or metastatic disease after complete resection		D	
+opdivo	RCC	REG	2018-04-16			Adult	1L	Advanced	Intermediate or poor risk	With ipilimumab	D	
+opdivo	SCLC	ACC	2018-08-16	2020-12-29	WITHDRAWN	Adult	3L+	Metastatic	Progression after platinum and >=1 other line		D	Indication voluntarily withdrawn
+opdivo	NSCLC	REG	2020-05-15			Adult	1L	Metastatic	PD-L1 >=1% without EGFR/ALK aberrations	With ipilimumab	D	
+opdivo	ESOPH_SCC	REG	2020-06-10			Adult	2L	Unresectable advanced/Recurrent/Metastatic	After fluoropyrimidine- and platinum-based chemotherapy		D	
+opdivo	MESO	REG	2020-10-02			Adult	1L	Unresectable		With ipilimumab	D	
+opdivo	RCC	REG	2021-01-22			Adult	1L	Advanced		With cabozantinib	D	
+opdivo	GASTRIC	REG	2021-04-16			Adult	1L	Advanced/Metastatic	Gastric/GEJ/esophageal adenocarcinoma	With fluoropyrimidine- and platinum-containing chemotherapy	D	
+opdivo	ESOPH_SCC	REG	2021-05-20			Adult	1L	Adjuvant	Completely resected esophageal/GEJ cancer with residual disease after neoadjuvant CRT		D	
+opdivo	UROTHELIAL	REG	2021-08-19			Adult	1L	Adjuvant	High risk of recurrence after radical resection		D	
+opdivo	NSCLC	REG	2022-03-04			Adult	1L	Neoadjuvant	Resectable (tumors >=4 cm or node-positive)	With platinum-doublet chemotherapy	D	
+opdivo	ESOPH_SCC	REG	2022-05-27			Adult	1L	Unresectable advanced/Metastatic		With fluoropyrimidine- and platinum-containing chemotherapy	D	
+opdivo	UROTHELIAL	REG	2024-03-06			Adult	1L	Unresectable/Metastatic		With cisplatin and gemcitabine	D	
+opdivo	NSCLC	REG	2024-10-03			Adult	1L	Perioperative	Resectable (tumors >=4 cm or node-positive)	Neoadjuvant with chemotherapy then adjuvant monotherapy	D	
+opdualag	MELANOMA	REG	ORIG			Adult and pediatric	1L	Unresectable/Metastatic	Age >=12		D	
+keytruda	MELANOMA	ACC	ORIG	2015-12-18	CONVERTED	Adult	2L	Unresectable/Metastatic	Progression after ipilimumab (and BRAF inhibitor if BRAF V600+)		D	
+keytruda	MELANOMA	REG	2015-12-18			Adult	Any	Unresectable/Metastatic			D	
+keytruda	NSCLC	ACC	2015-10-02	2016-10-24	CONVERTED	Adult	2L	Metastatic	PD-L1 positive with progression on or after platinum		D	
+keytruda	NSCLC	REG	2016-10-24			Adult	2L	Metastatic	PD-L1 TPS >=1% with progression on or after platinum		D	
+keytruda	NSCLC	REG	2016-10-24			Adult	1L	Metastatic	PD-L1 TPS >=50% without EGFR/ALK aberrations		D	
+keytruda	HNSCC	ACC	2016-08-05	2019-06-10	CONVERTED	Adult	2L	Recurrent/Metastatic	Progression on or after platinum		D	
+keytruda	HNSCC	REG	2019-06-10			Adult	2L	Recurrent/Metastatic	Progression on or after platinum		D	
+keytruda	HNSCC	REG	2019-06-10			Adult	1L	Recurrent/Metastatic	PD-L1 CPS >=1 (monotherapy) or all-comers with platinum/5-FU		D	
+keytruda	HL	ACC	2017-03-14	2020-10-14	CONVERTED	Adult and pediatric	4L+	Refractory/Relapsed	After >=3 prior lines		D	
+keytruda	HL	REG	2020-10-14			Adult and pediatric	2L+	Relapsed/Refractory	Adult cHL; pediatric after >=2 lines		D	
+keytruda	PMBCL	ACC	2018-06-13			Adult and pediatric	3L+	Refractory/Relapsed	After >=2 prior lines		D	
+keytruda	NSCLC	ACC	2017-05-10	2018-08-20	CONVERTED	Adult	1L	Metastatic	Non-squamous	With pemetrexed and carboplatin	D	
+keytruda	NSCLC	REG	2018-08-20			Adult	1L	Metastatic	Non-squamous without EGFR/ALK aberrations	With pemetrexed and platinum	D	
+keytruda	UROTHELIAL	REG	2017-05-18			Adult	2L	Locally advanced/Metastatic	Progression during or after platinum		D	
+keytruda	UROTHELIAL	ACC	2017-05-18			Adult	1L	Locally advanced/Metastatic	Not eligible for platinum-containing chemotherapy		D	Restricted 2018 to PD-L1 CPS >=10 cis-ineligible; 2021 to platinum-ineligible
+keytruda	SOLID_AGNOSTIC	ACC	2017-05-23	2023-03-28	CONVERTED	Adult and pediatric	2L+	Unresectable/Metastatic	MSI-H or dMMR progressed on prior treatment		D	Conversion date unverified
+keytruda	SOLID_AGNOSTIC	REG	2023-03-28			Adult and pediatric	2L+	Unresectable/Metastatic	MSI-H or dMMR progressed on prior treatment		D	
+keytruda	GASTRIC	ACC	2017-09-22	2021-07-01	WITHDRAWN	Adult	3L+	Recurrent locally advanced/Metastatic	PD-L1 CPS >=1 after >=2 prior lines		M	Indication voluntarily withdrawn; end date approximate
+keytruda	CERVIX	ACC	2018-06-12	2021-10-13	CONVERTED	Adult	2L	Recurrent/Metastatic	PD-L1 CPS >=1 progression on or after chemotherapy		D	
+keytruda	CERVIX	REG	2021-10-13			Adult	2L	Recurrent/Metastatic	PD-L1 CPS >=1 progression on or after chemotherapy		D	
+keytruda	CERVIX	REG	2021-10-13			Adult	1L	Persistent/Recurrent/Metastatic	PD-L1 CPS >=1	With chemotherapy +/- bevacizumab	D	
+keytruda	NSCLC	REG	2018-10-30			Adult	1L	Metastatic	Squamous	With carboplatin and paclitaxel or nab-paclitaxel	D	
+keytruda	HCC	ACC	2018-11-09			Adult	2L	Advanced	Previously treated with sorafenib		D	
+keytruda	MCC	ACC	2018-12-19			Adult and pediatric	Any	Recurrent locally advanced/Metastatic	Adult and pediatric		D	Later converted to regular approval; conversion date not captured
+keytruda	MELANOMA	REG	2019-02-15			Adult	1L	Adjuvant	Lymph node involvement after complete resection		D	
+keytruda	SCLC	ACC	2019-06-17	2021-03-01	WITHDRAWN	Adult	3L+	Metastatic	Progression on or after platinum and >=1 other line		M	Indication voluntarily withdrawn; end date approximate
+keytruda	ESOPH_SCC	REG	2019-07-30			Adult	2L	Recurrent locally advanced/Metastatic	PD-L1 CPS >=10 squamous after >=1 prior line		D	
+keytruda	ENDOMETRIAL	ACC	2019-09-17	2021-07-21	CONVERTED	Adult	2L	Advanced	Not MSI-H/dMMR after prior systemic therapy	With lenvatinib	D	
+keytruda	ENDOMETRIAL	REG	2021-07-21			Adult	2L	Advanced	pMMR or not MSI-H after prior systemic therapy	With lenvatinib	D	
+keytruda	UROTHELIAL	REG	2020-01-08			Adult	2L	Non-muscle invasive	BCG-unresponsive high-risk CIS ineligible for or declining cystectomy		D	
+keytruda	SOLID_AGNOSTIC	ACC	2020-06-16			Adult and pediatric	2L+	Unresectable/Metastatic	TMB-H (>=10 mut/Mb) progressed on prior treatment		D	
+keytruda	CSCC	REG	2020-06-24			Adult	Any	Recurrent/Metastatic	Not curable by surgery or radiation		D	
+keytruda	CRC	REG	2020-06-29			Adult	1L	Unresectable/Metastatic	MSI-H or dMMR		D	
+keytruda	BREAST	ACC	2020-11-13	2021-07-26	CONVERTED	Adult	1L	Locally recurrent unresectable/Metastatic	Triple-negative PD-L1 CPS >=10	With chemotherapy	D	
+keytruda	BREAST	REG	2021-07-26			Adult	1L	Locally recurrent unresectable/Metastatic	Triple-negative PD-L1 CPS >=10	With chemotherapy	D	
+keytruda	BREAST	REG	2021-07-26			Adult	1L	Neoadjuvant/Adjuvant	High-risk early-stage triple-negative	With chemotherapy then adjuvant monotherapy	D	
+keytruda	ESOPH_SCC	REG	2021-03-22			Adult	1L	Locally advanced/Metastatic	Esophageal or GEJ carcinoma not amenable to resection or definitive CRT	With platinum and fluoropyrimidine	D	
+keytruda	GASTRIC	ACC	2021-05-05			Adult	1L	Locally advanced unresectable/Metastatic	HER2-positive gastric or GEJ adenocarcinoma	With trastuzumab and chemotherapy	D	Restricted 2023 to PD-L1 CPS >=1
+keytruda	RCC	REG	2021-11-17			Adult	1L	Adjuvant	Intermediate-high or high risk after nephrectomy		D	
+keytruda	NSCLC	REG	2023-01-26			Adult	1L	Adjuvant	Stage IB-IIIA after resection and platinum chemotherapy		D	
+keytruda	NSCLC	REG	2023-10-16			Adult	1L	Perioperative	Resectable (tumors >=4 cm or node-positive)	With platinum chemotherapy neoadjuvant then adjuvant monotherapy	D	
+keytruda	BTC	REG	2023-10-31			Adult	1L	Locally advanced unresectable/Metastatic		With gemcitabine and cisplatin	D	
+keytruda	GASTRIC	REG	2023-11-16			Adult	1L	Locally advanced unresectable/Metastatic	HER2-negative gastric or GEJ adenocarcinoma	With fluoropyrimidine- and platinum-containing chemotherapy	D	
+keytruda	UROTHELIAL	REG	2023-12-15			Adult	1L	Locally advanced/Metastatic		With enfortumab vedotin	D	
+keytruda	CERVIX	REG	2024-01-12			Adult	1L	Locally advanced	FIGO 2014 stage III-IVA	With chemoradiotherapy	D	
+keytruda	ENDOMETRIAL	REG	2024-06-17			Adult	1L	Primary advanced/Recurrent		With carboplatin and paclitaxel then monotherapy	D	
+keytruda	MESO	REG	2024-09-17			Adult	1L	Unresectable advanced/Metastatic		With pemetrexed and platinum	D	
+keytruda	HNSCC	REG	2025-06-12			Adult	1L	Perioperative	Resectable locally advanced PD-L1 CPS >=1	Neoadjuvant then adjuvant with radiotherapy +/- cisplatin	D	
+libtayo	CSCC	REG	ORIG			Adult	Any	Metastatic/Locally advanced	Not candidates for curative surgery or radiation		D	
+libtayo	BCC	REG	2021-02-09			Adult	2L	Locally advanced	Previously treated with or inappropriate for hedgehog pathway inhibitor		D	
+libtayo	BCC	ACC	2021-02-09			Adult	2L	Metastatic	Previously treated with or inappropriate for hedgehog pathway inhibitor		D	
+libtayo	NSCLC	REG	2021-02-22			Adult	1L	Locally advanced/Metastatic	PD-L1 TPS >=50% without EGFR/ALK/ROS1 aberrations		D	
+libtayo	NSCLC	REG	2022-11-08			Adult	1L	Locally advanced/Metastatic	Without EGFR/ALK/ROS1 aberrations	With platinum-based chemotherapy	D	
+libtayo	CSCC	REG	2025-10-08			Adult	1L	Adjuvant	High risk of recurrence after surgery and radiation		D	
+jemperli	ENDOMETRIAL	ACC	ORIG	2023-02-09	CONVERTED	Adult	2L	Recurrent/Advanced	dMMR progressed on or after platinum		D	Conversion date unverified
+jemperli	ENDOMETRIAL	REG	2023-02-09			Adult	2L	Recurrent/Advanced	dMMR progressed on or after platinum		D	
+jemperli	SOLID_AGNOSTIC	ACC	2021-08-17			Adult and pediatric	2L+	Recurrent/Advanced	dMMR progressed on prior treatment		D	
+jemperli	ENDOMETRIAL	REG	2023-07-31			Adult	1L	Primary advanced/Recurrent	dMMR or MSI-H	With carboplatin and paclitaxel then monotherapy	D	
+jemperli	ENDOMETRIAL	REG	2024-08-01			Adult	1L	Primary advanced/Recurrent	All-comers	With carboplatin and paclitaxel then monotherapy	D	
+zynyz	MCC	ACC	ORIG			Adult and pediatric	Any	Metastatic/Recurrent locally advanced			D	
+loqtorzi	NPC	REG	ORIG			Adult	1L	Metastatic/Recurrent locally advanced		With cisplatin and gemcitabine	D	
+loqtorzi	NPC	REG	ORIG			Adult	2L	Recurrent unresectable/Metastatic	Progression on or after platinum		D	
+tevimbra	ESOPH_SCC	REG	ORIG			Adult	2L	Unresectable/Metastatic	After prior systemic chemotherapy not including PD-(L)1 inhibitor		D	
+tevimbra	GASTRIC	REG	2024-12-26			Adult	1L	Unresectable/Metastatic	HER2-negative PD-L1 >=1	With platinum and fluoropyrimidine	D	
+tevimbra	ESOPH_SCC	REG	2025-03-03			Adult	1L	Unresectable/Metastatic	PD-L1 >=1	With platinum chemotherapy	D	
+tecentriq	UROTHELIAL	ACC	ORIG	2021-03-08	WITHDRAWN	Adult	2L	Locally advanced/Metastatic	Progression during or after platinum		M	Indication voluntarily withdrawn; end date approximate
+tecentriq	NSCLC	REG	2016-10-18			Adult	2L	Metastatic	Progression during or after platinum		D	
+tecentriq	UROTHELIAL	ACC	2017-04-17	2022-11-28	WITHDRAWN	Adult	1L	Locally advanced/Metastatic	Cisplatin-ineligible		D	Indication voluntarily withdrawn
+tecentriq	NSCLC	REG	2018-12-06			Adult	1L	Metastatic	Non-squamous without EGFR/ALK aberrations	With bevacizumab/paclitaxel/carboplatin	D	
+tecentriq	BREAST	ACC	2019-03-08	2021-08-27	WITHDRAWN	Adult	1L	Unresectable locally advanced/Metastatic	Triple-negative PD-L1 >=1% (IC)	With nab-paclitaxel	D	Indication voluntarily withdrawn
+tecentriq	SCLC	REG	2019-03-18			Adult	1L	Extensive-stage		With carboplatin and etoposide	D	
+tecentriq	NSCLC	REG	2020-05-18			Adult	1L	Metastatic	PD-L1 high (TC >=50% or IC >=10%) without EGFR/ALK aberrations		D	
+tecentriq	HCC	REG	2020-05-29			Adult	1L	Unresectable/Metastatic		With bevacizumab	D	
+tecentriq	MELANOMA	REG	2020-07-30			Adult	1L	Unresectable/Metastatic	BRAF V600 mutation-positive	With cobimetinib and vemurafenib	D	
+tecentriq	NSCLC	REG	2021-10-15			Adult	1L	Adjuvant	Stage II-IIIA PD-L1 >=1% after resection and platinum chemotherapy		D	
+imfinzi	UROTHELIAL	ACC	ORIG	2021-02-22	WITHDRAWN	Adult	2L	Locally advanced/Metastatic	Progression during or after platinum		D	Indication voluntarily withdrawn
+imfinzi	NSCLC	REG	2018-02-16			Adult	1L	Consolidation	Unresectable stage III without progression after concurrent platinum chemoradiation		D	
+imfinzi	SCLC	REG	2020-03-27			Adult	1L	Extensive-stage		With etoposide and carboplatin or cisplatin	D	
+imfinzi	BTC	REG	2022-09-02			Adult	1L	Locally advanced/Metastatic		With gemcitabine and cisplatin	D	
+imfinzi	HCC	REG	2022-10-21			Adult	1L	Unresectable		With tremelimumab	D	
+imfinzi	NSCLC	REG	2022-11-10			Adult	1L	Metastatic	Without EGFR/ALK aberrations	With tremelimumab and platinum chemotherapy	D	
+imfinzi	ENDOMETRIAL	REG	2024-06-14			Adult	1L	Primary advanced/Recurrent	dMMR	With carboplatin and paclitaxel then monotherapy	D	
+imfinzi	NSCLC	REG	2024-08-15			Adult	1L	Perioperative	Resectable (tumors >=4 cm or node-positive) without EGFR/ALK aberrations	With platinum chemotherapy neoadjuvant then adjuvant monotherapy	D	
+imfinzi	SCLC	REG	2024-12-04			Adult	1L	Consolidation	Limited-stage without progression after concurrent platinum chemoradiation		D	
+imfinzi	UROTHELIAL	REG	2025-03-28			Adult	1L	Perioperative	Muscle-invasive bladder cancer	With gemcitabine and cisplatin neoadjuvant then adjuvant monotherapy	D	
+bavencio	MCC	ACC	ORIG			Adult and pediatric	Any	Metastatic	Age >=12		D	Later converted to regular approval; conversion date not captured
+bavencio	UROTHELIAL	ACC	2017-05-09	2020-06-30	CONVERTED	Adult	2L	Locally advanced/Metastatic	Progression during or after platinum		D	Conversion date unverified
+bavencio	UROTHELIAL	REG	2020-06-30			Adult	2L	Locally advanced/Metastatic	Progression during or after platinum		D	
+bavencio	UROTHELIAL	REG	2020-06-30			Adult	1L	Maintenance	Locally advanced/metastatic without progression after first-line platinum		D	
+bavencio	RCC	REG	2019-05-14			Adult	1L	Advanced		With axitinib	D	
+gleevec	CML	REG	2003-05-20			Pediatric	1L	Newly diagnosed	Ph+ CML in chronic phase		D	
+gleevec	BALL	REG	2013-01-25			Pediatric	1L	Newly diagnosed	Philadelphia chromosome-positive ALL	With chemotherapy	D	
+sprycel	CML	REG	2017-11-09			Pediatric	Any	Chronic phase	Ph+ CML; age >=1		D	
+tasigna	CML	REG	2018-03-22			Pediatric	Any	Chronic phase	Newly diagnosed or resistant/intolerant Ph+ CML; age >=1		D	
+bosulif	CML	REG	2023-09-26			Pediatric	Any	Chronic phase	Newly diagnosed or resistant/intolerant Ph+ CML; age >=1		D	
+blincyto	BALL	ACC	2016-08-30	2017-07-11	CONVERTED	Pediatric	2L+	Relapsed/Refractory	Philadelphia chromosome-negative		D	Pediatric extension of the 2014 adult accelerated approval
+besponsa	BALL	REG	2024-03-06			Pediatric	2L+	Relapsed/Refractory	CD22-positive B-cell precursor ALL; age >=1		D	
+mylotarg	AML	REG	2020-06-16			Pediatric	1L	Newly diagnosed	CD33-positive; age >=1 month	With chemotherapy	D	
+yervoy	MELANOMA	REG	2017-07-21			Pediatric	Any	Unresectable/Metastatic	Age >=12		D	
+adcetris	HL	REG	2022-11-10			Pediatric	1L	Previously untreated	High-risk cHL; age >=2	With doxorubicin/vincristine/etoposide/prednisone/cyclophosphamide	D	
+rituxan	BURKITT	REG	2021-12-02			Pediatric	1L	Previously untreated	Advanced-stage CD20-positive mature B-NHL/B-AL; age >=6 months	With chemotherapy	D	
+rituxan	DLBCL	REG	2021-12-02			Pediatric	1L	Previously untreated	Advanced-stage CD20-positive DLBCL; age >=6 months	With chemotherapy	D	
+tecentriq	ASPS	REG	2022-12-09			Adult and pediatric	Any	Unresectable/Metastatic	Age >=2		D	
+xalkori	IMT	REG	2022-07-14			Adult and pediatric	Any	Unresectable/Recurrent/Refractory	ALK-positive; age >=1		D	
+afinitor	SEGA	REG	2010-10-29			Adult and pediatric	Any	Not candidates for curative resection	Tuberous sclerosis complex		D	
+tafinlar	PEDS_LGG	REG	2023-03-16			Pediatric	1L	Requires systemic therapy	BRAF V600E; age >=1	With trametinib	D	
+mekinist	PEDS_LGG	REG	2023-03-16			Pediatric	1L	Requires systemic therapy	BRAF V600E; age >=1	With dabrafenib	D	
+retevmo	SOLID_AGNOSTIC	ACC	2024-05-29			Pediatric	2L+	Locally advanced/Metastatic	RET fusion-positive; age >=2		D	Pediatric extension to age 2
+ojemda	PEDS_LGG	ACC	ORIG			Pediatric	2L+	Relapsed/Refractory	BRAF fusion/rearrangement or V600 mutation; age >=6 months		D	
+koselugo	NF1_PN	REG	ORIG			Pediatric	Any	Symptomatic, inoperable	Age >=2		D	
+gomekli	NF1_PN	REG	ORIG			Adult and pediatric	Any	Symptomatic, not amenable to complete resection	Age >=2		D	
+iwilfin	NEUROBLASTOMA	REG	ORIG			Adult and pediatric	1L	Maintenance	High-risk with at least partial response to multiagent multimodality therapy incl. anti-GD2		D	
+kymriah	BALL	REG	2017-08-30			Adult and pediatric	3L+	Relapsed/Refractory	Patients up to age 25: refractory or in second or later relapse		D	CBER product; not in Drugs@FDA; date unverified
+kymriah	DLBCL	REG	2018-05-01			Adult	3L+	Relapsed/Refractory	Large B-cell lymphoma after >=2 lines incl. DLBCL NOS/HGBL/DLBCL from FL		D	CBER product; not in Drugs@FDA; date unverified
+kymriah	FL	ACC	2022-05-27			Adult	3L+	Relapsed/Refractory	After >=2 lines of systemic therapy		D	CBER product; not in Drugs@FDA; date unverified
+yescarta	DLBCL	REG	2017-10-18			Adult	3L+	Relapsed/Refractory	Large B-cell lymphoma after >=2 lines incl. PMBCL/HGBL/DLBCL from FL		D	CBER product; not in Drugs@FDA; date unverified
+yescarta	FL	ACC	2021-03-05			Adult	3L+	Relapsed/Refractory	After >=2 lines of systemic therapy		D	CBER product; not in Drugs@FDA; date unverified
+yescarta	DLBCL	REG	2022-04-01			Adult	2L	Relapsed/Refractory	Large B-cell lymphoma refractory to or relapsed within 12 months of first-line chemoimmunotherapy		D	CBER product; not in Drugs@FDA; date unverified
+tecartus	MCL	ACC	2020-07-24			Adult	2L+	Relapsed/Refractory			D	CBER product; not in Drugs@FDA; date unverified
+tecartus	BALL	REG	2021-10-01			Adult	2L+	Relapsed/Refractory	B-cell precursor ALL		D	CBER product; not in Drugs@FDA; date unverified
+breyanzi	DLBCL	REG	2021-02-05			Adult	3L+	Relapsed/Refractory	Large B-cell lymphoma after >=2 lines		D	CBER product; not in Drugs@FDA; date unverified
+breyanzi	DLBCL	REG	2022-06-24			Adult	2L	Relapsed/Refractory	Refractory to or relapsed within 12 months of first-line, or not transplant candidates		D	CBER product; not in Drugs@FDA; date unverified
+breyanzi	CLL	ACC	2024-03-14			Adult	3L+	Relapsed/Refractory	CLL/SLL after >=2 lines incl. BTK inhibitor and BCL-2 inhibitor		D	CBER product; not in Drugs@FDA; date unverified
+breyanzi	FL	ACC	2024-05-15			Adult	3L+	Relapsed/Refractory	After >=2 lines of systemic therapy		D	CBER product; not in Drugs@FDA; date unverified
+breyanzi	MCL	ACC	2024-05-30			Adult	3L+	Relapsed/Refractory	After >=2 lines incl. a BTK inhibitor		D	CBER product; not in Drugs@FDA; date unverified
+aucatzyl	BALL	REG	2024-11-08			Adult	2L+	Relapsed/Refractory	B-cell precursor ALL		D	CBER product; not in Drugs@FDA; date unverified
+abecma	MM	REG	2021-03-26	2024-04-04	SUPERSEDED	Adult	5L+	Relapsed/Refractory	After >=4 prior lines incl. IMiD/PI/anti-CD38		D	CBER product; not in Drugs@FDA; date unverified
+abecma	MM	REG	2024-04-04			Adult	3L+	Relapsed/Refractory	After >=2 prior lines incl. IMiD/PI/anti-CD38		D	CBER product; not in Drugs@FDA; date unverified
+carvykti	MM	REG	2022-02-28	2024-04-05	SUPERSEDED	Adult	5L+	Relapsed/Refractory	After >=4 prior lines incl. IMiD/PI/anti-CD38		D	CBER product; not in Drugs@FDA; date unverified
+carvykti	MM	REG	2024-04-05			Adult	2L+	Relapsed/Refractory	After >=1 prior line incl. PI and IMiD; lenalidomide-refractory		D	CBER product; not in Drugs@FDA; date unverified
+tecelra	SYNOVIAL	ACC	2024-08-01			Adult	2L+	Unresectable/Metastatic	HLA-A*02 positive; MAGE-A4 expressing; prior chemotherapy		D	CBER product; not in Drugs@FDA; date unverified
+amtagvi	MELANOMA	ACC	2024-02-16			Adult	2L+	Unresectable/Metastatic	Previously treated with anti-PD-1 (and BRAF inhibitor if V600+)		D	CBER product; not in Drugs@FDA; date unverified
+provenge	PROSTATE	REG	2010-04-29			Adult	1L	Metastatic castration-resistant	Asymptomatic or minimally symptomatic		D	CBER product; not in Drugs@FDA; date unverified
+imlygic	MELANOMA	REG	2015-10-27			Adult	Any	Unresectable recurrent after initial surgery	Local treatment of cutaneous/subcutaneous/nodal lesions		D	CBER product; not in Drugs@FDA; date unverified
+adstiladrin	UROTHELIAL	REG	2022-12-16			Adult	2L	Non-muscle invasive	BCG-unresponsive high-risk CIS +/- papillary tumors	Intravesical	D	CBER product; not in Drugs@FDA; date unverified

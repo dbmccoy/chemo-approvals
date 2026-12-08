@@ -1,148 +1,190 @@
 # chemo-approvals
 
-FDA-approved antineoplastic drugs and the history of what each one is approved
-for, built as an Epic Caboodle–style star schema.
+FDA-approved cancer drugs and cell/gene therapies, with the history of what
+each is approved for. The data is stored as TSV in an Epic Caboodle–style star
+schema. A T-SQL script loads it into a Caboodle database as global temp tables
+and links it to the hospital's own `MedicationDim` rows.
 
 ```
-                 ApprovalLevelDim
-                        │
 DrugDim ──── DrugApprovalFact ──── DiseaseDim
-                        │
-                     DateDim
+   │
+hospital MedicationDim (joined at load time)
 ```
 
 | Table | Grain | Rows |
 |---|---|---|
-| `DrugDim` | One FDA-approved product (brand + generic) | 257 |
-| `DiseaseDim` | One disease, coded in ICD-10-CM and ICD-O-3 | 74 |
-| `ApprovalLevelDim` | One regulatory level (FDA regular, FDA accelerated) | 2 |
-| `DrugApprovalFact` | One drug × disease × level × indication × period in effect | 780 |
-| `DateDim` | One day, 1940–2050 (generated in SQL) | — |
+| `DrugDim` | One FDA-approved product (brand + generic) | 273 |
+| `DiseaseDim` | One disease, coded in ICD-10-CM and ICD-O-3 | 80 |
+| `DrugApprovalFact` | One drug × disease × approval level × age group × indication × period in effect | 824 |
 
 ## What's in it
 
-**Drugs:** cytotoxic chemotherapy plus targeted agents, immunotherapy, ADCs,
-bispecifics and hormonal antineoplastics. `IsCytotoxic` separates classic
-chemotherapy from the rest. Each row is a product, so `doxorubicin`/Adriamycin
-and `doxorubicin liposomal`/Doxil are separate rows. They have different
-approvals.
+**Drugs:** 261 CDER products and 12 CBER products.
+- **CDER products:** cytotoxic chemotherapy, targeted agents, immunotherapy,
+  ADCs, bispecifics and hormonal drugs.
+- **CBER products:** CAR-T (Kymriah, Yescarta, Tecartus, Breyanzi, Aucatzyl,
+  Abecma, Carvykti), TCR-T (Tecelra), TIL (Amtagvi), Provenge, and the gene
+  therapies Imlygic and Adstiladrin.
+
+Columns include `GenericName`, `BrandName`, `PharmaceuticalClass`, `IsCytotoxic`,
+`MoleculeType` and `RegulatoryCenter`. Each row is a product, so Adriamycin and
+Doxil are separate rows.
 
 **Diseases:** each has an ICD-10-CM code and an ICD-O-3 topography + morphology
-pair (`C50.9` / `8500/3`). Biomarkers and subtypes such as HER2+, EGFR exon 19
-or MSI-H are not separate diseases. They go in the fact's `Population` column.
+pair (`C50.919` / `C50.9` / `8500/3`). Biomarkers such as HER2+ or EGFR exon 19
+go in the fact's `Population` column, not in the disease.
 
-**Approval facts:** every labeled indication has a `StartDate`/`EndDate`
-period. When an indication changes status, a new row starts:
+**Approval facts:**
+- `ApprovalLevel` is `Regular approval` or `Accelerated approval`, and `Agency`
+  is `FDA`.
+- `PatientAgeGroup` is `Adult`, `Pediatric`, `Adult and pediatric`, or
+  `Not specified`. `Not specified` is used for older labels that state no age
+  limit.
+- A pediatric extension is its own row starting on the date of the pediatric
+  approval. For example, Gleevec pediatric CML starts 2003-05-20 and Blincyto
+  pediatric ALL starts 2016-08-30.
+- When an indication changes status, its row ends and a new row starts:
 
-| Event | How it's recorded |
+| Event | Recorded as |
 |---|---|
-| Accelerated → regular conversion | ACC row ends with `EndReason = CONVERTED`; a REG row starts the same day |
-| Withdrawn (sponsor or FDA) | Row ends with `WITHDRAWN` |
-| Label narrowed (e.g. erlotinib restricted to EGFR-mutant) | Row ends with `RESTRICTED`; the narrower indication is a new row |
-| Product discontinued | Row ends with `DISCONTINUED` |
+| Accelerated → regular conversion | ACC row ends `CONVERTED`; a regular row starts the same day |
+| Withdrawn (sponsor or FDA) | `WITHDRAWN` |
+| Label narrowed (e.g. erlotinib limited to EGFR-mutant) | `RESTRICTED`, plus a new row for the narrower indication |
+| Label replaced by a broader one (e.g. Carvykti 5L+ → 2L+) | `SUPERSEDED`, plus a new row |
+| Product discontinued | `DISCONTINUED` |
 
-Periods are half-open: `StartDate <= d < EndDate`, and `EndDate IS NULL` means
-the approval is still in effect. So "what was approved for NSCLC on
-2015-06-30" is one predicate:
+Periods are half-open: `StartDate <= d < EndDate`. `EndDate` empty or NULL means
+the approval is still in effect, and `IsCurrent = 1`.
 
-```sql
-SELECT * FROM dbo.DrugApprovalsAsOf('2015-06-30') WHERE Icd10Code = 'C34.90';
-```
+## Caboodle conventions
 
-## Caboodle conventions followed
-
-- `<Table>Key` surrogate keys, plus `DurableKey` on dimensions. Facts carry both
-  (`DrugKey`, `DrugDurableKey`).
-- Type 2 columns on dimensions: `StartDate`, `EndDate`, `IsCurrent`.
-- Reserved rows `-1 *Unspecified`, `-2 *Not Applicable`, `-3 *Deleted` on every
-  dimension.
-- `DateDim` with `yyyymmdd` integer `DateKey`. An open-ended `EndDateKey` is `-2`.
+- `<Table>Key` and `DurableKey` on dimensions. The fact carries `DrugDurableKey`,
+  `DiseaseKey` and `DiseaseDurableKey`.
+- Type 2 columns: `StartDate`, `EndDate`, `IsCurrent`.
+- Reserved rows: `-1 *Unspecified`, `-2 *Not Applicable`, `-3 *Deleted`.
 - `Count = 1` on the fact, plus the `_CreationInstant`, `_LastUpdatedInstant`,
   `_IsInferred` and `_IsDeleted` audit columns.
 
+## Loading into Caboodle
+
+Run `sql/create_global_temp_tables.sql` in the Caboodle database. It is
+self-contained: the TSV data is embedded as `INSERT ... VALUES`, so no file
+access or `BULK INSERT` permission is needed. It creates:
+
+| Table | Contents |
+|---|---|
+| `##DrugDim` | One row per reference drug × matching `dbo.MedicationDim` row. Adds `MedicationKey`, `MedicationName`, `MedicationGenericName`, and `MedicationMatchedOn` (`GenericName`, `Name`, or `*No match`). Drugs with no match keep one row with `MedicationKey = -1`. |
+| `##DiseaseDim` | The disease dimension |
+| `##DrugApprovalFact` | The approval facts |
+
+A hospital medication matches a reference drug when:
+
+```sql
+   MedicationDim.Name        LIKE '%' + DrugDim.GenericName + '%'
+OR MedicationDim.GenericName LIKE '%' + DrugDim.GenericName + '%'
+```
+
+Join the fact to `##DrugDim` on `DurableKey`. One approval then fans out to
+every hospital medication matched to that drug:
+
+```sql
+SELECT d.MedicationKey, d.MedicationName, s.Name, f.ApprovalLevel,
+       f.PatientAgeGroup, f.LineOfTherapy, f.Population
+FROM ##DrugApprovalFact f
+JOIN ##DrugDim d    ON d.DurableKey = f.DrugDurableKey
+JOIN ##DiseaseDim s ON s.DiseaseKey = f.DiseaseKey
+WHERE f.IsCurrent = 1 AND s.Icd10Code LIKE 'C50%';
+```
+
+To count approvals rather than medications, count `DISTINCT f.DrugApprovalKey`.
+
+The script ends with two review queries. The first lists reference drugs with no
+hospital match. The second lists hospital medications that matched more than
+one reference drug. Matching on generic-name substrings will produce some of
+these:
+
+- **Products sharing a generic name match the same medications.** Vidaza and
+  Onureg are both `azacitidine`; Taxol's `paclitaxel` also matches Abraxane
+  orders.
+- **A name can appear inside a longer name.** `trastuzumab` also matches
+  ado-trastuzumab emtansine, fam-trastuzumab deruxtecan and biosimilars.
+  `nivolumab` also matches Opdualag.
+- **Unrelated uses.** `tretinoin` also matches topical creams, and `mitomycin`
+  also matches the ophthalmic product.
+- **Salts and multi-ingredient names can fail to match.** For example
+  `leuprolide acetate` or `daunorubicin and cytarabine liposome` may not match
+  how Epic names the drug.
+
+Text columns are created `COLLATE DATABASE_DEFAULT` to avoid tempdb collation
+conflicts. The script needs SQL Server 2017 or later (`STRING_AGG`,
+`DROP TABLE IF EXISTS`).
+
 ## How accurate is it
 
-The approval facts were curated by hand, then checked against FDA's own
-records:
+Approval facts were curated by hand and then checked against FDA records:
 
-- `scripts/fetch_openfda.py` downloads each product's NDA/BLA submission
-  history from the [openFDA Drugs@FDA API](https://open.fda.gov/apis/drug/drugsfda/)
-  into `data/reference/openfda_applications.json`.
-- Every approval date and conversion date is matched against an approved
-  original (ORIG) or efficacy-supplement (EFFICACY) submission on that
-  product's application. **743 of 780** start dates match exactly. The matched
-  submission is stored in `SourceSubmission`, and `VerificationStatus` is set to
-  `Date verified (openFDA)`.
-- In the seed file, `ORIG` as a start date means "this product's original FDA
-  approval date". The build fills in the actual date from FDA data.
+- `scripts/fetch_openfda.py` caches each CDER product's NDA/BLA submission
+  history from the [openFDA Drugs@FDA API](https://open.fda.gov/apis/drug/drugsfda/).
+- Approval and conversion dates are matched against approved original or
+  efficacy-supplement submissions on that application. **764 of 824** match
+  exactly. The matched submission is stored in `SourceSubmission`.
+- `ORIG` as a seed start date means "this product's original approval date".
+  The build fills in the date from FDA data.
 
-Limits you should know about:
+Limits:
 
-- **A verified date is not a verified indication.** It confirms that FDA
-  approved something on that application that day. It does not confirm that the
-  `Population` or `Regimen` text matches the label exactly.
-- **Withdrawal and discontinuation dates are not FDA approval actions**, so
-  they can't be checked this way. Approximate ones are marked
-  `DatePrecision = Month` and explained in `Notes`.
-- **37 rows are `Unverified`.** These are mostly pre-1980 generics whose
-  innovator application isn't in Drugs@FDA (methotrexate, cytarabine,
-  doxorubicin, fluorouracil, mitomycin), plus a few approvals recorded on a
-  different application.
-- **Coverage is broad but not exhaustive.** It includes the major labeled
-  indications. It does not include every pediatric extension, dosing change or
-  wording change. Products with dozens of indications (Keytruda, Opdivo) have
-  their main ones. CAR-T and other cell or gene therapies (CBER-regulated),
-  radiopharmaceuticals, biosimilars and supportive-care drugs are not included.
-- **One code per disease.** `Icd10Code` is a representative, usually
-  unspecified-site, ICD-10-CM code. To match real patient diagnoses, map by
-  category (for example `C50.%` → breast) or by ICD-O-3 morphology (for example
-  NSCLC vs. SCLC within `C34`).
-- **FDA only.** `ApprovalLevelDim` has an `Agency` column, so EMA or other
-  agencies can be added without changing the schema.
+- **A verified date is not a verified indication.** FDA approved something on
+  that application that day; the `Population` and `Regimen` wording is
+  curated, not taken from the label.
+- **23 CBER rows are `Unverified (CBER product)`.** Cell and gene therapies are
+  not in Drugs@FDA, so these dates are curated only.
+- **37 CDER rows are `Unverified`.** Mostly pre-1980 generics whose innovator
+  application isn't in Drugs@FDA.
+- **Withdrawal and discontinuation dates can't be checked** against FDA
+  records. Approximate ones are marked `DatePrecision = Month`.
+- **Coverage is broad but not exhaustive.** Major labeled indications and
+  pediatric extensions are included. Every dosing change and wording change is
+  not. Radiopharmaceuticals, biosimilars, supportive-care drugs and
+  transplant-graft products (e.g. Omisirge) are not included.
+- **One representative ICD-10-CM code per disease.** To match patient
+  diagnoses, use code ranges (`C50%`) or ICD-O-3 morphology (for example NSCLC
+  vs. SCLC within `C34`).
 
 This is a reference dataset for analytics, **not clinical decision support**.
-Use current FDA labeling for treatment decisions.
 
 ## Layout
 
 ```
-data/seed/                     hand-curated source of truth (edit these)
-  drug.csv                     products: generic, brand, class, route
-  disease.csv                  diseases: ICD-10-CM + ICD-O-3
-  approval_level.csv           FDA regular / accelerated
-  drug_approval.csv            indication periods
-  SNAPSHOT                     snapshot date stamped into audit columns
-data/reference/                cached openFDA application histories
-data/caboodle/                 GENERATED star-schema CSVs
-sql/tsql/01_schema.sql         SQL Server DDL + DateDim
-sql/tsql/02_load.sql           GENERATED inserts
-sql/tsql/03_views.sql          DrugApprovalDetail view, DrugApprovalsAsOf()
-scripts/                       fetch, reconcile, build
-tests/                         schema and data-integrity tests
+data/seed/                        hand-curated source of truth (edit these)
+  drug.tsv                        products
+  disease.tsv                     diseases: ICD-10-CM + ICD-O-3
+  drug_approval.tsv               indication periods
+  SNAPSHOT                        date stamped into audit columns
+data/reference/                   cached openFDA application histories
+data/caboodle/                    GENERATED DrugDim / DiseaseDim / DrugApprovalFact TSVs
+sql/create_global_temp_tables.sql GENERATED loader for Caboodle
+scripts/                          fetch, reconcile, build
+tests/
 ```
 
-## Usage
-
-Load into SQL Server:
+## Editing the data
 
 ```
-sqlcmd -d <db> -i sql/tsql/01_schema.sql -i sql/tsql/02_load.sql -i sql/tsql/03_views.sql
-```
-
-Or use the CSVs in `data/caboodle/` directly.
-
-To change the data, edit `data/seed/*.csv`, then:
-
-```
-python3 scripts/fetch_openfda.py <drug_id>   # only for a newly added drug
-python3 scripts/reconcile_openfda.py         # lists dates that don't match an FDA action
-python3 scripts/build.py                     # validates, regenerates data/caboodle and 02_load.sql
+python3 scripts/fetch_openfda.py <drug_id>   # only for a newly added CDER drug
+python3 scripts/reconcile_openfda.py         # dates that don't match an FDA action
+python3 scripts/build.py                     # validates; regenerates data/caboodle and the SQL
 python3 -m unittest discover -s tests
 ```
 
-`build.py` stops with an error on: unknown ids, malformed ICD codes, overlapping
-periods for the same indication, a `CONVERTED` row with no regular approval
-starting that day, or an end date without an end reason. Surrogate keys follow
-row order in the seed files, so add new rows at the end.
+`build.py` stops with an error on any of these:
+
+- unknown ids
+- malformed ICD codes
+- an invalid approval level or age group
+- overlapping periods for the same indication
+- a `CONVERTED` row with no regular approval starting that day
+- an end date without an end reason
+
+Surrogate keys follow row order, so add new rows at the end of the seed files.
 
 No dependencies beyond Python 3.9+.
