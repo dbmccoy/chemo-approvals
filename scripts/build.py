@@ -82,6 +82,9 @@ def build_drug_dim(drugs, cache, cber, errors):
             )
         generic = d["generic_name"]
         brand = d["brand_name"] or None
+        match = d["medication_match"].strip()
+        check(match, f"drug {d['drug_id']}: medication_match is required", errors)
+        check(not re.search(r"[%_\[\]]", match), f"drug {d['drug_id']}: medication_match must not contain LIKE wildcards", errors)
         rows.append(
             {
                 "DrugKey": key,
@@ -90,6 +93,7 @@ def build_drug_dim(drugs, cache, cber, errors):
                 "Name": f"{brand} ({generic})" if brand else generic,
                 "GenericName": generic,
                 "BrandName": brand or "*Not Applicable",
+                "MedicationMatchName": match,
                 "PharmaceuticalClass": d["pharmaceutical_class"],
                 "PharmaceuticalSubclass": d["pharmaceutical_subclass"],
                 "Route": d["route"],
@@ -360,8 +364,10 @@ SQL_HEADER = """\
                         TherapeuticClass for the drug (first non-placeholder value)
 
   A hospital medication matches a reference drug when
-      MedicationDim.Name        LIKE '%' + DrugDim.GenericName + '%'
-   OR MedicationDim.GenericName LIKE '%' + DrugDim.GenericName + '%'
+      MedicationDim.Name        LIKE '%' + DrugDim.MedicationMatchName + '%'
+   OR MedicationDim.GenericName LIKE '%' + DrugDim.MedicationMatchName + '%'
+  MedicationMatchName is the drug's first generic ingredient (Rylaze ->
+  'asparaginase', Lonsurf -> 'trifluridine'); see data/seed/drug.tsv.
 
   Join the fact to drugs on DurableKey, which fans out to every matched
   hospital medication:
@@ -396,7 +402,7 @@ SELECT
     MedicationGenericName = m.GenericName,
     MedicationMatchedOn   = CAST(CASE
                                 WHEN m.MedicationKey IS NULL THEN N'*No match'
-                                WHEN m.GenericName LIKE '%' + r.GenericName + '%' THEN N'GenericName'
+                                WHEN m.GenericName LIKE '%' + r.MedicationMatchName + '%' THEN N'GenericName'
                                 ELSE N'Name'
                             END AS nvarchar(20)),
     -- Epic names investigational (study) medications with an "INV" prefix.
@@ -411,8 +417,8 @@ INTO ##DrugDim
 FROM #ReferenceDrug r
 LEFT JOIN dbo.MedicationDim m
        ON m.MedicationKey > 0
-      AND (   m.Name        LIKE '%' + r.GenericName + '%'
-           OR m.GenericName LIKE '%' + r.GenericName + '%')
+      AND (   m.Name        LIKE '%' + r.MedicationMatchName + '%'
+           OR m.GenericName LIKE '%' + r.MedicationMatchName + '%')
 WHERE r.DurableKey > 0;
 
 -- Caboodle reserved rows keep their negative keys.

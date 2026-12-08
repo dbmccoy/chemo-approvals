@@ -75,6 +75,15 @@ class BuiltDataTest(unittest.TestCase):
         )
         self.assertEqual(no_facts, [])
 
+    def test_combination_and_salt_products_match_on_first_generic(self):
+        rows = dict(self.all("SELECT DrugId, MedicationMatchName FROM DrugDim WHERE CAST(DrugKey AS INT) > 0"))
+        self.assertEqual(rows["rylaze"], "asparaginase")
+        self.assertEqual(rows["lonsurf"], "trifluridine")
+        self.assertEqual(rows["vyxeos"], "daunorubicin")
+        self.assertEqual(rows["zytiga"], "abiraterone")
+        self.assertEqual(rows["kimmtrak"], "tebentafusp")
+        self.assertEqual(rows["keytruda"], "pembrolizumab")
+
     def test_every_disease_has_icd10_and_icdo3(self):
         missing = self.one(
             """SELECT COUNT(*) FROM DiseaseDim WHERE CAST(DiseaseKey AS INT) > 0 AND
@@ -149,8 +158,8 @@ class GeneratedSqlTest(unittest.TestCase):
 
     def test_medication_join_matches_name_or_generic_name(self):
         join = re.search(r"LEFT JOIN dbo\.MedicationDim m(.*?);", self.sql, re.S).group(1)
-        self.assertIn("m.Name        LIKE '%' + r.GenericName + '%'", join)
-        self.assertIn("OR m.GenericName LIKE '%' + r.GenericName + '%'", join)
+        self.assertIn("m.Name        LIKE '%' + r.MedicationMatchName + '%'", join)
+        self.assertIn("OR m.GenericName LIKE '%' + r.MedicationMatchName + '%'", join)
 
     def test_every_tsv_row_is_inserted(self):
         for table, tsv in (("#ReferenceDrug", "DrugDim"), ("##DiseaseDim", "DiseaseDim"), ("##DrugApprovalFact", "DrugApprovalFact")):

@@ -81,9 +81,22 @@ access or `BULK INSERT` permission is needed. It creates:
 A hospital medication matches a reference drug when:
 
 ```sql
-   MedicationDim.Name        LIKE '%' + DrugDim.GenericName + '%'
-OR MedicationDim.GenericName LIKE '%' + DrugDim.GenericName + '%'
+   MedicationDim.Name        LIKE '%' + DrugDim.MedicationMatchName + '%'
+OR MedicationDim.GenericName LIKE '%' + DrugDim.MedicationMatchName + '%'
 ```
+
+`MedicationMatchName` is the drug's first generic ingredient, from the
+`medication_match` column in `data/seed/drug.tsv`. It comes from the generic
+name as follows:
+- **First word, first ingredient:** Rylaze → `asparaginase`, Lonsurf →
+  `trifluridine`, Vyxeos → `daunorubicin`, Zytiga → `abiraterone`.
+- **FDA 4-letter biologic suffix removed:** Kimmtrak `tebentafusp-tebn` →
+  `tebentafusp`, so it matches with or without the suffix.
+- **Two manual overrides:** Intron A → `interferon alfa`, so it doesn't match
+  interferon beta; Tregzi → `tregzi`, because its generic name starts with the
+  generic word "allogeneic".
+
+Edit that column to change how any drug matches.
 
 `Investigational` is 1 when `MedicationDim.Name` starts with `INV`, Epic's
 usual prefix for study drugs. The check is case-sensitive, so a name that just
@@ -106,20 +119,16 @@ To count approvals rather than medications, count `DISTINCT f.DrugApprovalKey`.
 
 The script ends with two review queries. The first lists reference drugs with no
 hospital match. The second lists hospital medications that matched more than
-one reference drug. Matching on generic-name substrings will produce some of
+one reference drug. Matching on the first ingredient will produce some of
 these:
 
-- **Products sharing a generic name match the same medications.** Vidaza and
-  Onureg are both `azacitidine`; Taxol's `paclitaxel` also matches Abraxane
-  orders.
+- **Products sharing an ingredient match the same medications.** Taxol and
+  Abraxane both match `paclitaxel`, Opdivo and Opdualag both match `nivolumab`,
+  and Pepaxto also matches every melphalan order.
 - **A name can appear inside a longer name.** `trastuzumab` also matches
-  ado-trastuzumab emtansine, fam-trastuzumab deruxtecan and biosimilars.
-  `nivolumab` also matches Opdualag.
+  ado-/fam-trastuzumab, and `cytarabine` also matches Vyxeos orders.
 - **Unrelated uses.** `tretinoin` also matches topical creams, and `mitomycin`
   also matches the ophthalmic product.
-- **Salts and multi-ingredient names can fail to match.** For example
-  `leuprolide acetate` or `daunorubicin and cytarabine liposome` may not match
-  how Epic names the drug.
 
 Text columns are created `COLLATE DATABASE_DEFAULT` to avoid tempdb collation
 conflicts. The script needs SQL Server 2017 or later (`STRING_AGG`,
