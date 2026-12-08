@@ -161,13 +161,23 @@ class GeneratedSqlTest(unittest.TestCase):
         self.assertIn("m.Name        LIKE '%' + r.MedicationMatchName + '%'", join)
         self.assertIn("OR m.GenericName LIKE '%' + r.MedicationMatchName + '%'", join)
 
-    def test_every_tsv_row_is_inserted(self):
+    def test_every_tsv_row_is_inserted_one_row_per_statement(self):
         for table, tsv in (("#ReferenceDrug", "DrugDim"), ("##DiseaseDim", "DiseaseDim"), ("##DrugApprovalFact", "DrugApprovalFact")):
             with (OUT / f"{tsv}.tsv").open() as f:
                 expected = sum(1 for _ in f) - 1
-            block = re.findall(rf"INSERT INTO {re.escape(table)} \(.*?\) VALUES\n(.*?);\n", self.sql, re.S)
-            inserted = sum(len(b.split("\n")) for b in block)
-            self.assertEqual(inserted, expected, table)
+            inserts = re.findall(rf"^INSERT INTO {re.escape(table)} VALUES \((.*)\);$", self.sql, re.M)
+            self.assertEqual(len(inserts), expected, table)
+
+    def test_insert_value_counts_match_table_columns(self):
+        literal = re.compile(r"N'(?:[^']|'')*'|NULL|-?\d+")
+        for table in ("#ReferenceDrug", "##DiseaseDim", "##DrugApprovalFact"):
+            create = re.search(rf"CREATE TABLE {re.escape(table)} \((.*?)\n\);", self.sql, re.S).group(1)
+            columns = len(re.findall(r"^    \[", create, re.M))
+            for values in re.findall(rf"^INSERT INTO {re.escape(table)} VALUES \((.*)\);$", self.sql, re.M):
+                self.assertEqual(len(literal.findall(values)), columns, f"{table}: {values[:80]}")
+
+    def test_reports_progress_after_each_step(self):
+        self.assertEqual(self.sql.count("WITH NOWAIT;"), 5)
 
     def test_investigational_flags_inv_prefix_case_sensitively(self):
         self.assertIn("WHEN LEFT(m.Name, 3) COLLATE Latin1_General_CS_AS = N'INV' THEN 1", self.sql)

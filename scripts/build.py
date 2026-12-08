@@ -339,13 +339,23 @@ def create_and_insert(table, rows, primary_key, extra_columns=()):
     lines += [f"    [{c}] {sql_type(c, rows)}," for c in cols]
     lines += [f"    [{c}] {t}," for c, t in extra_columns]
     lines += [f"    PRIMARY KEY ([{primary_key}])", ");", ""]
-    collist = ", ".join(f"[{c}]" for c in cols)
-    for i in range(0, len(rows), 500):
-        chunk = rows[i : i + 500]
-        lines.append(f"INSERT INTO {table} ({collist}) VALUES")
-        lines += ["  (" + ", ".join(sql_literal(r[c]) for c in cols) + ")" + ("," if j < len(chunk) - 1 else ";") for j, r in enumerate(chunk)]
-        lines.append("")
+    # One row per INSERT: SQL Server compiles a multi-row VALUES list
+    # super-linearly in its row count (minutes for a few hundred rows of
+    # literals), while single-row inserts compile almost instantly. Column
+    # lists are omitted because the values follow the CREATE TABLE order;
+    # extra columns get NULL and are filled in later by the script.
+    extra_nulls = ", NULL" * len(extra_columns)
+    lines += [f"INSERT INTO {table} VALUES (" + ", ".join(sql_literal(r[c]) for c in cols) + extra_nulls + ");" for r in rows]
+    lines += ["", progress(f"Loaded {table} ({len(rows)} rows)"), ""]
     return lines
+
+
+def progress(message):
+    """Print elapsed seconds immediately (RAISERROR ... WITH NOWAIT is not buffered)."""
+    return (
+        "SET @Elapsed = DATEDIFF(second, @Started, SYSDATETIME());\n"
+        f"RAISERROR(N'%4d s  {message}', 0, 1, @Elapsed) WITH NOWAIT;"
+    )
 
 
 SQL_HEADER = """\
@@ -383,6 +393,7 @@ SQL_HEADER = """\
 */
 
 SET NOCOUNT ON;
+DECLARE @Started datetime2 = SYSDATETIME(), @Elapsed int;
 
 DROP TABLE IF EXISTS ##DrugApprovalFact;
 DROP TABLE IF EXISTS ##DrugDim;
@@ -436,6 +447,8 @@ CREATE INDEX IX_DrugDim_DurableKey    ON ##DrugDim (DurableKey);
 CREATE INDEX IX_DrugDim_MedicationKey ON ##DrugDim (MedicationKey);
 
 DROP TABLE #ReferenceDrug;
+
+{progress}
 
 """
 
@@ -503,13 +516,19 @@ def write_sql(drugs, diseases, fact):
     ref_cols = [c for c in ref[0] if c != "DurableKey"]
     lines = [SQL_HEADER.format(snapshot=SNAPSHOT)]
     lines += create_and_insert("#ReferenceDrug", ref, "DurableKey")
-    lines.append(DRUG_DIM_SQL.format(ref_columns=",\n    ".join(f"r.[{c}]" for c in ref_cols)))
+    lines.append(
+        DRUG_DIM_SQL.format(
+            ref_columns=",\n    ".join(f"r.[{c}]" for c in ref_cols),
+            progress=progress("Built ##DrugDim (MedicationDim match)"),
+        )
+    )
     lines += create_and_insert("##DiseaseDim", diseases, "DiseaseKey")
     class_type = "nvarchar(400) COLLATE DATABASE_DEFAULT NULL"
     lines += create_and_insert(
         "##DrugApprovalFact", fact, "DrugApprovalKey", [(c, class_type) for c, _ in MEDICATION_CLASS_COLUMNS]
     )
     lines.append(medication_class_sql())
+    lines += [progress("Stamped MedicationDim classes onto ##DrugApprovalFact"), ""]
     lines.append(SQL_FOOTER)
     SQL.parent.mkdir(parents=True, exist_ok=True)
     SQL.write_text("\n".join(lines))

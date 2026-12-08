@@ -130,6 +130,11 @@ these:
 - **Unrelated uses.** `tretinoin` also matches topical creams, and `mitomycin`
   also matches the ophthalmic product.
 
+The script prints elapsed seconds after each step (Messages tab in SSMS), so
+you can see where the time goes. Rows are inserted one per statement: SQL
+Server takes minutes to compile multi-row `VALUES` lists of a few hundred
+rows, but a single-row insert compiles almost instantly.
+
 Text columns are created `COLLATE DATABASE_DEFAULT` to avoid tempdb collation
 conflicts. The script needs SQL Server 2017 or later (`STRING_AGG`,
 `DROP TABLE IF EXISTS`).
