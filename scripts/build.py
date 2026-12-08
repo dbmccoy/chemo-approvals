@@ -399,12 +399,45 @@ DROP TABLE IF EXISTS ##DrugApprovalFact;
 DROP TABLE IF EXISTS ##DrugDim;
 DROP TABLE IF EXISTS ##DiseaseDim;
 DROP TABLE IF EXISTS #ReferenceDrug;
+DROP TABLE IF EXISTS #MatchPattern;
+DROP TABLE IF EXISTS #Medication;
+DROP TABLE IF EXISTS #DrugMedicationClass;
 
 -- Reference drugs (from DrugDim.tsv), staged before the MedicationDim join.
 """
 
 DRUG_DIM_SQL = """\
--- ##DrugDim: reference drug joined to the hospital's MedicationDim rows.
+-- Stage MedicationDim once. Name and GenericName are lowercased into a single
+-- search string in a binary collation, so matching is one cheap binary LIKE
+-- per drug/medication pair instead of two LIKEs under the database's
+-- (Unicode, case-insensitive) collation. Lowercasing both sides keeps the
+-- match case-insensitive.
+SELECT
+    m.MedicationKey,
+    m.Name,
+    m.GenericName,
+    m.PharmaceuticalClass,
+    m.PharmaceuticalSubclass,
+    m.TherapeuticClass,
+    SearchText  = CAST(LOWER(CONCAT(m.Name, N' | ', m.GenericName)) AS nvarchar(2000)) COLLATE Latin1_General_BIN2,
+    GenericText = CAST(LOWER(m.GenericName) AS nvarchar(2000)) COLLATE Latin1_General_BIN2
+INTO #Medication
+FROM dbo.MedicationDim m
+WHERE m.MedicationKey > 0;
+
+CREATE CLUSTERED INDEX IX_Medication_Key ON #Medication (MedicationKey);
+
+SELECT
+    r.DurableKey,
+    Pattern = CAST(N'%' + LOWER(r.MedicationMatchName) + N'%' AS nvarchar(200)) COLLATE Latin1_General_BIN2
+INTO #MatchPattern
+FROM #ReferenceDrug r
+WHERE r.DurableKey > 0;
+
+{staged_progress}
+
+-- ##DrugDim: reference drug joined to the hospital's MedicationDim rows where
+-- MedicationDim.Name or .GenericName contains the drug's MedicationMatchName.
 SELECT
     DrugKey               = CAST(ROW_NUMBER() OVER (ORDER BY r.DurableKey, m.MedicationKey) AS int),
     r.DurableKey,
@@ -413,7 +446,7 @@ SELECT
     MedicationGenericName = m.GenericName,
     MedicationMatchedOn   = CAST(CASE
                                 WHEN m.MedicationKey IS NULL THEN N'*No match'
-                                WHEN m.GenericName LIKE '%' + r.MedicationMatchName + '%' THEN N'GenericName'
+                                WHEN m.GenericText LIKE p.Pattern THEN N'GenericName'
                                 ELSE N'Name'
                             END AS nvarchar(20)),
     -- Epic names investigational (study) medications with an "INV" prefix,
@@ -428,11 +461,8 @@ SELECT
     {ref_columns}
 INTO ##DrugDim
 FROM #ReferenceDrug r
-LEFT JOIN dbo.MedicationDim m
-       ON m.MedicationKey > 0
-      AND (   m.Name        LIKE '%' + r.MedicationMatchName + '%'
-           OR m.GenericName LIKE '%' + r.MedicationMatchName + '%')
-WHERE r.DurableKey > 0;
+JOIN #MatchPattern p ON p.DurableKey = r.DurableKey
+LEFT JOIN #Medication m ON m.SearchText LIKE p.Pattern;
 
 -- Caboodle reserved rows keep their negative keys.
 INSERT INTO ##DrugDim
@@ -446,6 +476,7 @@ ALTER TABLE ##DrugDim ADD PRIMARY KEY (DrugKey);
 CREATE INDEX IX_DrugDim_DurableKey    ON ##DrugDim (DurableKey);
 CREATE INDEX IX_DrugDim_MedicationKey ON ##DrugDim (MedicationKey);
 
+DROP TABLE #MatchPattern;
 DROP TABLE #ReferenceDrug;
 
 {progress}
@@ -464,10 +495,21 @@ MEDICATION_CLASS_SQL = """\
 -- class column, the first value among the drug's matched MedicationDim rows
 -- that is not NULL, blank or a Caboodle placeholder (*Unspecified etc.).
 -- Non-investigational medications are preferred, then lowest MedicationKey.
+-- Resolved once per drug from the staged #Medication copy, then applied.
+SELECT
+    drug.DurableKey,
+{selects}
+INTO #DrugMedicationClass
+FROM (SELECT DISTINCT DurableKey FROM ##DrugDim WHERE MedicationKey > 0) drug
+{applies};
+
 UPDATE f SET
 {assignments}
 FROM ##DrugApprovalFact f
-{applies};
+JOIN #DrugMedicationClass c ON c.DurableKey = f.DrugDurableKey;
+
+DROP TABLE #DrugMedicationClass;
+DROP TABLE #Medication;
 
 """
 
@@ -493,22 +535,24 @@ ORDER BY d.MedicationName;
 
 
 def medication_class_sql():
-    assignments, applies = [], []
+    selects, assignments, applies = [], [], []
     for i, (fact_col, med_col) in enumerate(MEDICATION_CLASS_COLUMNS, start=1):
-        assignments.append(f"    {fact_col} = c{i}.Value")
+        selects.append(f"    {fact_col} = c{i}.Value")
+        assignments.append(f"    {fact_col} = c.{fact_col}")
         applies.append(
             f"""OUTER APPLY (
     SELECT TOP (1) m.{med_col} AS Value
     FROM ##DrugDim d
-    JOIN dbo.MedicationDim m ON m.MedicationKey = d.MedicationKey
-    WHERE d.DurableKey = f.DrugDurableKey
-      AND d.MedicationKey > 0
+    JOIN #Medication m ON m.MedicationKey = d.MedicationKey
+    WHERE d.DurableKey = drug.DurableKey
       AND NULLIF(LTRIM(RTRIM(m.{med_col})), N'') IS NOT NULL
       AND m.{med_col} NOT LIKE N'*%'
     ORDER BY d.Investigational, d.MedicationKey
 ) c{i}"""
         )
-    return MEDICATION_CLASS_SQL.format(assignments=",\n".join(assignments), applies="\n".join(applies))
+    return MEDICATION_CLASS_SQL.format(
+        selects=",\n".join(selects), assignments=",\n".join(assignments), applies="\n".join(applies)
+    )
 
 
 def write_sql(drugs, diseases, fact):
@@ -519,6 +563,7 @@ def write_sql(drugs, diseases, fact):
     lines.append(
         DRUG_DIM_SQL.format(
             ref_columns=",\n    ".join(f"r.[{c}]" for c in ref_cols),
+            staged_progress=progress("Staged MedicationDim"),
             progress=progress("Built ##DrugDim (MedicationDim match)"),
         )
     )

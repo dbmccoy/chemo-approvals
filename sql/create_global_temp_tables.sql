@@ -38,6 +38,9 @@ DROP TABLE IF EXISTS ##DrugApprovalFact;
 DROP TABLE IF EXISTS ##DrugDim;
 DROP TABLE IF EXISTS ##DiseaseDim;
 DROP TABLE IF EXISTS #ReferenceDrug;
+DROP TABLE IF EXISTS #MatchPattern;
+DROP TABLE IF EXISTS #Medication;
+DROP TABLE IF EXISTS #DrugMedicationClass;
 
 -- Reference drugs (from DrugDim.tsv), staged before the MedicationDim join.
 
@@ -349,7 +352,38 @@ INSERT INTO #ReferenceDrug VALUES (275, N'tregzi', N'Tregzi (allogeneic regulato
 SET @Elapsed = DATEDIFF(second, @Started, SYSDATETIME());
 RAISERROR(N'%4d s  Loaded #ReferenceDrug (278 rows)', 0, 1, @Elapsed) WITH NOWAIT;
 
--- ##DrugDim: reference drug joined to the hospital's MedicationDim rows.
+-- Stage MedicationDim once. Name and GenericName are lowercased into a single
+-- search string in a binary collation, so matching is one cheap binary LIKE
+-- per drug/medication pair instead of two LIKEs under the database's
+-- (Unicode, case-insensitive) collation. Lowercasing both sides keeps the
+-- match case-insensitive.
+SELECT
+    m.MedicationKey,
+    m.Name,
+    m.GenericName,
+    m.PharmaceuticalClass,
+    m.PharmaceuticalSubclass,
+    m.TherapeuticClass,
+    SearchText  = CAST(LOWER(CONCAT(m.Name, N' | ', m.GenericName)) AS nvarchar(2000)) COLLATE Latin1_General_BIN2,
+    GenericText = CAST(LOWER(m.GenericName) AS nvarchar(2000)) COLLATE Latin1_General_BIN2
+INTO #Medication
+FROM dbo.MedicationDim m
+WHERE m.MedicationKey > 0;
+
+CREATE CLUSTERED INDEX IX_Medication_Key ON #Medication (MedicationKey);
+
+SELECT
+    r.DurableKey,
+    Pattern = CAST(N'%' + LOWER(r.MedicationMatchName) + N'%' AS nvarchar(200)) COLLATE Latin1_General_BIN2
+INTO #MatchPattern
+FROM #ReferenceDrug r
+WHERE r.DurableKey > 0;
+
+SET @Elapsed = DATEDIFF(second, @Started, SYSDATETIME());
+RAISERROR(N'%4d s  Staged MedicationDim', 0, 1, @Elapsed) WITH NOWAIT;
+
+-- ##DrugDim: reference drug joined to the hospital's MedicationDim rows where
+-- MedicationDim.Name or .GenericName contains the drug's MedicationMatchName.
 SELECT
     DrugKey               = CAST(ROW_NUMBER() OVER (ORDER BY r.DurableKey, m.MedicationKey) AS int),
     r.DurableKey,
@@ -358,7 +392,7 @@ SELECT
     MedicationGenericName = m.GenericName,
     MedicationMatchedOn   = CAST(CASE
                                 WHEN m.MedicationKey IS NULL THEN N'*No match'
-                                WHEN m.GenericName LIKE '%' + r.MedicationMatchName + '%' THEN N'GenericName'
+                                WHEN m.GenericText LIKE p.Pattern THEN N'GenericName'
                                 ELSE N'Name'
                             END AS nvarchar(20)),
     -- Epic names investigational (study) medications with an "INV" prefix,
@@ -393,11 +427,8 @@ SELECT
     r.[_IsDeleted]
 INTO ##DrugDim
 FROM #ReferenceDrug r
-LEFT JOIN dbo.MedicationDim m
-       ON m.MedicationKey > 0
-      AND (   m.Name        LIKE '%' + r.MedicationMatchName + '%'
-           OR m.GenericName LIKE '%' + r.MedicationMatchName + '%')
-WHERE r.DurableKey > 0;
+JOIN #MatchPattern p ON p.DurableKey = r.DurableKey
+LEFT JOIN #Medication m ON m.SearchText LIKE p.Pattern;
 
 -- Caboodle reserved rows keep their negative keys.
 INSERT INTO ##DrugDim
@@ -431,6 +462,7 @@ ALTER TABLE ##DrugDim ADD PRIMARY KEY (DrugKey);
 CREATE INDEX IX_DrugDim_DurableKey    ON ##DrugDim (DurableKey);
 CREATE INDEX IX_DrugDim_MedicationKey ON ##DrugDim (MedicationKey);
 
+DROP TABLE #MatchPattern;
 DROP TABLE #ReferenceDrug;
 
 SET @Elapsed = DATEDIFF(second, @Started, SYSDATETIME());
@@ -1420,17 +1452,19 @@ RAISERROR(N'%4d s  Loaded ##DrugApprovalFact (830 rows)', 0, 1, @Elapsed) WITH N
 -- class column, the first value among the drug's matched MedicationDim rows
 -- that is not NULL, blank or a Caboodle placeholder (*Unspecified etc.).
 -- Non-investigational medications are preferred, then lowest MedicationKey.
-UPDATE f SET
+-- Resolved once per drug from the staged #Medication copy, then applied.
+SELECT
+    drug.DurableKey,
     MedicationPharmaceuticalClass = c1.Value,
     MedicationPharmaceuticalSubclass = c2.Value,
     MedicationTherapeuticClass = c3.Value
-FROM ##DrugApprovalFact f
+INTO #DrugMedicationClass
+FROM (SELECT DISTINCT DurableKey FROM ##DrugDim WHERE MedicationKey > 0) drug
 OUTER APPLY (
     SELECT TOP (1) m.PharmaceuticalClass AS Value
     FROM ##DrugDim d
-    JOIN dbo.MedicationDim m ON m.MedicationKey = d.MedicationKey
-    WHERE d.DurableKey = f.DrugDurableKey
-      AND d.MedicationKey > 0
+    JOIN #Medication m ON m.MedicationKey = d.MedicationKey
+    WHERE d.DurableKey = drug.DurableKey
       AND NULLIF(LTRIM(RTRIM(m.PharmaceuticalClass)), N'') IS NOT NULL
       AND m.PharmaceuticalClass NOT LIKE N'*%'
     ORDER BY d.Investigational, d.MedicationKey
@@ -1438,9 +1472,8 @@ OUTER APPLY (
 OUTER APPLY (
     SELECT TOP (1) m.PharmaceuticalSubclass AS Value
     FROM ##DrugDim d
-    JOIN dbo.MedicationDim m ON m.MedicationKey = d.MedicationKey
-    WHERE d.DurableKey = f.DrugDurableKey
-      AND d.MedicationKey > 0
+    JOIN #Medication m ON m.MedicationKey = d.MedicationKey
+    WHERE d.DurableKey = drug.DurableKey
       AND NULLIF(LTRIM(RTRIM(m.PharmaceuticalSubclass)), N'') IS NOT NULL
       AND m.PharmaceuticalSubclass NOT LIKE N'*%'
     ORDER BY d.Investigational, d.MedicationKey
@@ -1448,13 +1481,22 @@ OUTER APPLY (
 OUTER APPLY (
     SELECT TOP (1) m.TherapeuticClass AS Value
     FROM ##DrugDim d
-    JOIN dbo.MedicationDim m ON m.MedicationKey = d.MedicationKey
-    WHERE d.DurableKey = f.DrugDurableKey
-      AND d.MedicationKey > 0
+    JOIN #Medication m ON m.MedicationKey = d.MedicationKey
+    WHERE d.DurableKey = drug.DurableKey
       AND NULLIF(LTRIM(RTRIM(m.TherapeuticClass)), N'') IS NOT NULL
       AND m.TherapeuticClass NOT LIKE N'*%'
     ORDER BY d.Investigational, d.MedicationKey
 ) c3;
+
+UPDATE f SET
+    MedicationPharmaceuticalClass = c.MedicationPharmaceuticalClass,
+    MedicationPharmaceuticalSubclass = c.MedicationPharmaceuticalSubclass,
+    MedicationTherapeuticClass = c.MedicationTherapeuticClass
+FROM ##DrugApprovalFact f
+JOIN #DrugMedicationClass c ON c.DurableKey = f.DrugDurableKey;
+
+DROP TABLE #DrugMedicationClass;
+DROP TABLE #Medication;
 
 
 SET @Elapsed = DATEDIFF(second, @Started, SYSDATETIME());

@@ -85,6 +85,11 @@ A hospital medication matches a reference drug when:
 OR MedicationDim.GenericName LIKE '%' + DrugDim.MedicationMatchName + '%'
 ```
 
+The match is case-insensitive. For speed, the script reads `MedicationDim`
+once into a temp table: each row's `Name` and `GenericName` are lowercased into
+one search string, stored in a binary collation. Each drug-vs-medication check
+is then a single cheap binary `LIKE`.
+
 `MedicationMatchName` is the drug's first generic ingredient, from the
 `medication_match` column in `data/seed/drug.tsv`. It comes from the generic
 name as follows:

@@ -157,9 +157,14 @@ class GeneratedSqlTest(unittest.TestCase):
         self.assertIn("CREATE TABLE ##DrugApprovalFact (", self.sql)
 
     def test_medication_join_matches_name_or_generic_name(self):
-        join = re.search(r"LEFT JOIN dbo\.MedicationDim m(.*?);", self.sql, re.S).group(1)
-        self.assertIn("m.Name        LIKE '%' + r.MedicationMatchName + '%'", join)
-        self.assertIn("OR m.GenericName LIKE '%' + r.MedicationMatchName + '%'", join)
+        # MedicationDim is staged once as a lowercase binary-collation search
+        # string over Name and GenericName, matched against each drug's
+        # lowercased MedicationMatchName.
+        self.assertIn("SearchText  = CAST(LOWER(CONCAT(m.Name, N' | ', m.GenericName)) AS nvarchar(2000)) COLLATE Latin1_General_BIN2", self.sql)
+        self.assertIn("FROM dbo.MedicationDim m\nWHERE m.MedicationKey > 0;", self.sql)
+        self.assertIn("Pattern = CAST(N'%' + LOWER(r.MedicationMatchName) + N'%' AS nvarchar(200)) COLLATE Latin1_General_BIN2", self.sql)
+        self.assertIn("LEFT JOIN #Medication m ON m.SearchText LIKE p.Pattern;", self.sql)
+        self.assertEqual(self.sql.count("dbo.MedicationDim"), 1, "MedicationDim should be read exactly once")
 
     def test_every_tsv_row_is_inserted_one_row_per_statement(self):
         for table, tsv in (("#ReferenceDrug", "DrugDim"), ("##DiseaseDim", "DiseaseDim"), ("##DrugApprovalFact", "DrugApprovalFact")):
@@ -177,7 +182,7 @@ class GeneratedSqlTest(unittest.TestCase):
                 self.assertEqual(len(literal.findall(values)), columns, f"{table}: {values[:80]}")
 
     def test_reports_progress_after_each_step(self):
-        self.assertEqual(self.sql.count("WITH NOWAIT;"), 5)
+        self.assertEqual(self.sql.count("WITH NOWAIT;"), 6)
 
     def test_investigational_flags_inv_prefix_case_sensitively(self):
         self.assertIn("WHEN LEFT(m.Name, 3) COLLATE Latin1_General_CS_AS = N'INV' THEN 1", self.sql)
@@ -186,15 +191,16 @@ class GeneratedSqlTest(unittest.TestCase):
 
     def test_fact_gets_first_real_medication_classes(self):
         create = re.search(r"CREATE TABLE ##DrugApprovalFact \((.*?)\n\);", self.sql, re.S).group(1)
-        update = re.search(r"UPDATE f SET(.*?);\n", self.sql, re.S).group(1)
+        section = self.sql[self.sql.index("INTO #DrugMedicationClass") - 400 : self.sql.index("DROP TABLE #DrugMedicationClass;")]
         for fact_col, med_col in (
             ("MedicationPharmaceuticalClass", "PharmaceuticalClass"),
             ("MedicationPharmaceuticalSubclass", "PharmaceuticalSubclass"),
             ("MedicationTherapeuticClass", "TherapeuticClass"),
         ):
             self.assertIn(f"[{fact_col}] nvarchar", create)
-            self.assertIn(f"SELECT TOP (1) m.{med_col} AS Value", update)
-            self.assertIn(f"m.{med_col} NOT LIKE N'*%'", update)
+            self.assertIn(f"SELECT TOP (1) m.{med_col} AS Value", section)
+            self.assertIn(f"m.{med_col} NOT LIKE N'*%'", section)
+            self.assertIn(f"{fact_col} = c.{fact_col}", section)
         # The update must come after the fact rows are inserted.
         self.assertGreater(self.sql.index("UPDATE f SET"), self.sql.rindex("INSERT INTO ##DrugApprovalFact"))
 
