@@ -76,7 +76,7 @@ access or `BULK INSERT` permission is needed. It creates:
 |---|---|
 | `##DrugDim` | One row per reference drug × matching `dbo.MedicationDim` row. Adds `MedicationKey`, `MedicationName`, `MedicationGenericName`, `MedicationMatchedOn` (`GenericName`, `Name`, or `*No match`), and `Investigational`. Drugs with no match keep one row with `MedicationKey = -1`. |
 | `##DiseaseDim` | The disease dimension |
-| `##DrugApprovalFact` | The approval facts |
+| `##DrugApprovalFact` | The approval facts, plus `MedicationPharmaceuticalClass`, `MedicationPharmaceuticalSubclass` and `MedicationTherapeuticClass`. Each is the first real value among the drug's matched `MedicationDim` rows. NULL, blank and `*`-placeholder values (`*Unspecified`, `*Not Applicable`, …) are skipped. Non-investigational medications are tried first, then lowest `MedicationKey`. |
 
 A hospital medication matches a reference drug when:
 

@@ -8,7 +8,9 @@
                         (drugs with no hospital match keep one row with MedicationKey = -1).
                         Investigational = 1 when MedicationDim.Name starts with "INV".
     ##DiseaseDim        one row per disease (ICD-10-CM + ICD-O-3)
-    ##DrugApprovalFact  one row per approval period
+    ##DrugApprovalFact  one row per approval period, plus the hospital's
+                        MedicationDim PharmaceuticalClass / PharmaceuticalSubclass /
+                        TherapeuticClass for the drug (first non-placeholder value)
 
   A hospital medication matches a reference drug when
       MedicationDim.Name        LIKE '%' + DrugDim.GenericName + '%'
@@ -559,6 +561,9 @@ CREATE TABLE ##DrugApprovalFact (
     [_LastUpdatedInstant] datetime2(0) NOT NULL,
     [_IsInferred] bit NOT NULL,
     [_IsDeleted] bit NOT NULL,
+    [MedicationPharmaceuticalClass] nvarchar(400) COLLATE DATABASE_DEFAULT NULL,
+    [MedicationPharmaceuticalSubclass] nvarchar(400) COLLATE DATABASE_DEFAULT NULL,
+    [MedicationTherapeuticClass] nvarchar(400) COLLATE DATABASE_DEFAULT NULL,
     PRIMARY KEY ([DrugApprovalKey])
 );
 
@@ -1395,6 +1400,47 @@ INSERT INTO ##DrugApprovalFact ([DrugApprovalKey], [DrugDurableKey], [DiseaseKey
   (828, 269, 80, 80, N'FDA', N'Regular approval', 1, N'2026-06-17', NULL, N'Day', 1, NULL, N'Adult and pediatric', N'2L+', N'Unresectable/Metastatic', N'Age >=12; HLA-A*02:01P/02:02P/02:03P/02:06P positive; MAGE-A4 expressing; prior chemotherapy', NULL, N'BL 125789/136', N'Date verified (FDA CBER letter)', N'Conversion to traditional approval extended the indication to age >=12', 1, N'2026-12-08T00:00:00', N'2026-12-08T00:00:00', 0, 0),
   (829, 274, 81, 81, N'FDA', N'Regular approval', 1, N'2023-04-17', NULL, N'Day', 1, NULL, N'Adult and pediatric', N'N/A', N'Transplant', N'Age >=12 planned for umbilical cord blood transplantation after myeloablative conditioning', NULL, N'BL 125738/0', N'Date verified (FDA CBER letter)', NULL, 1, N'2026-12-08T00:00:00', N'2026-12-08T00:00:00', 0, 0),
   (830, 275, 81, 81, N'FDA', N'Regular approval', 1, N'2026-07-01', NULL, N'Day', 1, NULL, N'Adult', N'N/A', N'Transplant', N'Matched-donor HSCT with myeloablative conditioning; to improve cGVHD-free survival', NULL, N'BL 125868/0', N'Date verified (FDA CBER letter)', NULL, 1, N'2026-12-08T00:00:00', N'2026-12-08T00:00:00', 0, 0);
+
+-- Stamp each approval with the hospital's own classes for the drug: for each
+-- class column, the first value among the drug's matched MedicationDim rows
+-- that is not NULL, blank or a Caboodle placeholder (*Unspecified etc.).
+-- Non-investigational medications are preferred, then lowest MedicationKey.
+UPDATE f SET
+    MedicationPharmaceuticalClass = c1.Value,
+    MedicationPharmaceuticalSubclass = c2.Value,
+    MedicationTherapeuticClass = c3.Value
+FROM ##DrugApprovalFact f
+OUTER APPLY (
+    SELECT TOP (1) m.PharmaceuticalClass AS Value
+    FROM ##DrugDim d
+    JOIN dbo.MedicationDim m ON m.MedicationKey = d.MedicationKey
+    WHERE d.DurableKey = f.DrugDurableKey
+      AND d.MedicationKey > 0
+      AND NULLIF(LTRIM(RTRIM(m.PharmaceuticalClass)), N'') IS NOT NULL
+      AND m.PharmaceuticalClass NOT LIKE N'*%'
+    ORDER BY d.Investigational, d.MedicationKey
+) c1
+OUTER APPLY (
+    SELECT TOP (1) m.PharmaceuticalSubclass AS Value
+    FROM ##DrugDim d
+    JOIN dbo.MedicationDim m ON m.MedicationKey = d.MedicationKey
+    WHERE d.DurableKey = f.DrugDurableKey
+      AND d.MedicationKey > 0
+      AND NULLIF(LTRIM(RTRIM(m.PharmaceuticalSubclass)), N'') IS NOT NULL
+      AND m.PharmaceuticalSubclass NOT LIKE N'*%'
+    ORDER BY d.Investigational, d.MedicationKey
+) c2
+OUTER APPLY (
+    SELECT TOP (1) m.TherapeuticClass AS Value
+    FROM ##DrugDim d
+    JOIN dbo.MedicationDim m ON m.MedicationKey = d.MedicationKey
+    WHERE d.DurableKey = f.DrugDurableKey
+      AND d.MedicationKey > 0
+      AND NULLIF(LTRIM(RTRIM(m.TherapeuticClass)), N'') IS NOT NULL
+      AND m.TherapeuticClass NOT LIKE N'*%'
+    ORDER BY d.Investigational, d.MedicationKey
+) c3;
+
 
 CREATE INDEX IX_DrugApprovalFact_Drug    ON ##DrugApprovalFact (DrugDurableKey, StartDate, EndDate);
 CREATE INDEX IX_DrugApprovalFact_Disease ON ##DrugApprovalFact (DiseaseKey, StartDate, EndDate);

@@ -327,10 +327,13 @@ def sql_literal(v):
     return "N'" + str(v).replace("'", "''") + "'"
 
 
-def create_and_insert(table, rows, primary_key):
+def create_and_insert(table, rows, primary_key, extra_columns=()):
+    """CREATE TABLE plus batched INSERTs. extra_columns are (name, type) pairs
+    declared on the table but filled later by the script, not from the TSV."""
     cols = list(rows[0])
     lines = [f"CREATE TABLE {table} ("]
     lines += [f"    [{c}] {sql_type(c, rows)}," for c in cols]
+    lines += [f"    [{c}] {t}," for c, t in extra_columns]
     lines += [f"    PRIMARY KEY ([{primary_key}])", ");", ""]
     collist = ", ".join(f"[{c}]" for c in cols)
     for i in range(0, len(rows), 500):
@@ -352,7 +355,9 @@ SQL_HEADER = """\
                         (drugs with no hospital match keep one row with MedicationKey = -1).
                         Investigational = 1 when MedicationDim.Name starts with "INV".
     ##DiseaseDim        one row per disease (ICD-10-CM + ICD-O-3)
-    ##DrugApprovalFact  one row per approval period
+    ##DrugApprovalFact  one row per approval period, plus the hospital's
+                        MedicationDim PharmaceuticalClass / PharmaceuticalSubclass /
+                        TherapeuticClass for the drug (first non-placeholder value)
 
   A hospital medication matches a reference drug when
       MedicationDim.Name        LIKE '%' + DrugDim.GenericName + '%'
@@ -426,6 +431,25 @@ DROP TABLE #ReferenceDrug;
 
 """
 
+# Hospital MedicationDim classes stamped onto the fact.
+MEDICATION_CLASS_COLUMNS = [
+    ("MedicationPharmaceuticalClass", "PharmaceuticalClass"),
+    ("MedicationPharmaceuticalSubclass", "PharmaceuticalSubclass"),
+    ("MedicationTherapeuticClass", "TherapeuticClass"),
+]
+
+MEDICATION_CLASS_SQL = """\
+-- Stamp each approval with the hospital's own classes for the drug: for each
+-- class column, the first value among the drug's matched MedicationDim rows
+-- that is not NULL, blank or a Caboodle placeholder (*Unspecified etc.).
+-- Non-investigational medications are preferred, then lowest MedicationKey.
+UPDATE f SET
+{assignments}
+FROM ##DrugApprovalFact f
+{applies};
+
+"""
+
 SQL_FOOTER = """\
 CREATE INDEX IX_DrugApprovalFact_Drug    ON ##DrugApprovalFact (DrugDurableKey, StartDate, EndDate);
 CREATE INDEX IX_DrugApprovalFact_Disease ON ##DrugApprovalFact (DiseaseKey, StartDate, EndDate);
@@ -447,6 +471,25 @@ ORDER BY d.MedicationName;
 """
 
 
+def medication_class_sql():
+    assignments, applies = [], []
+    for i, (fact_col, med_col) in enumerate(MEDICATION_CLASS_COLUMNS, start=1):
+        assignments.append(f"    {fact_col} = c{i}.Value")
+        applies.append(
+            f"""OUTER APPLY (
+    SELECT TOP (1) m.{med_col} AS Value
+    FROM ##DrugDim d
+    JOIN dbo.MedicationDim m ON m.MedicationKey = d.MedicationKey
+    WHERE d.DurableKey = f.DrugDurableKey
+      AND d.MedicationKey > 0
+      AND NULLIF(LTRIM(RTRIM(m.{med_col})), N'') IS NOT NULL
+      AND m.{med_col} NOT LIKE N'*%'
+    ORDER BY d.Investigational, d.MedicationKey
+) c{i}"""
+        )
+    return MEDICATION_CLASS_SQL.format(assignments=",\n".join(assignments), applies="\n".join(applies))
+
+
 def write_sql(drugs, diseases, fact):
     ref = [{k: v for k, v in r.items() if k != "DrugKey"} for r in drugs]
     ref_cols = [c for c in ref[0] if c != "DurableKey"]
@@ -454,7 +497,11 @@ def write_sql(drugs, diseases, fact):
     lines += create_and_insert("#ReferenceDrug", ref, "DurableKey")
     lines.append(DRUG_DIM_SQL.format(ref_columns=",\n    ".join(f"r.[{c}]" for c in ref_cols)))
     lines += create_and_insert("##DiseaseDim", diseases, "DiseaseKey")
-    lines += create_and_insert("##DrugApprovalFact", fact, "DrugApprovalKey")
+    class_type = "nvarchar(400) COLLATE DATABASE_DEFAULT NULL"
+    lines += create_and_insert(
+        "##DrugApprovalFact", fact, "DrugApprovalKey", [(c, class_type) for c, _ in MEDICATION_CLASS_COLUMNS]
+    )
+    lines.append(medication_class_sql())
     lines.append(SQL_FOOTER)
     SQL.parent.mkdir(parents=True, exist_ok=True)
     SQL.write_text("\n".join(lines))

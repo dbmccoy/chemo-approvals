@@ -164,6 +164,20 @@ class GeneratedSqlTest(unittest.TestCase):
         self.assertIn("WHEN LEFT(m.Name, 3) COLLATE Latin1_General_CS_AS = N'INV' THEN 1", self.sql)
         self.assertRegex(self.sql, r"Investigational\s+= CAST\(CASE")
 
+    def test_fact_gets_first_real_medication_classes(self):
+        create = re.search(r"CREATE TABLE ##DrugApprovalFact \((.*?)\n\);", self.sql, re.S).group(1)
+        update = re.search(r"UPDATE f SET(.*?);\n", self.sql, re.S).group(1)
+        for fact_col, med_col in (
+            ("MedicationPharmaceuticalClass", "PharmaceuticalClass"),
+            ("MedicationPharmaceuticalSubclass", "PharmaceuticalSubclass"),
+            ("MedicationTherapeuticClass", "TherapeuticClass"),
+        ):
+            self.assertIn(f"[{fact_col}] nvarchar", create)
+            self.assertIn(f"SELECT TOP (1) m.{med_col} AS Value", update)
+            self.assertIn(f"m.{med_col} NOT LIKE N'*%'", update)
+        # The update must come after the fact rows are inserted.
+        self.assertGreater(self.sql.index("UPDATE f SET"), self.sql.rindex("INSERT INTO ##DrugApprovalFact"))
+
     def test_text_columns_use_database_collation(self):
         create_blocks = re.findall(r"CREATE TABLE \S+ \((.*?)\n\);", self.sql, re.S)
         for block in create_blocks:
