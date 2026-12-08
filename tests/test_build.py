@@ -171,6 +171,7 @@ class GeneratedSqlTest(unittest.TestCase):
 
     def test_investigational_flags_inv_prefix_case_sensitively(self):
         self.assertIn("WHEN LEFT(m.Name, 3) COLLATE Latin1_General_CS_AS = N'INV' THEN 1", self.sql)
+        self.assertIn("WHEN LEFT(m.Name, 7) COLLATE Latin1_General_CS_AS = N'ZZZ INV' THEN 1", self.sql)
         self.assertRegex(self.sql, r"Investigational\s+= CAST\(CASE")
 
     def test_fact_gets_first_real_medication_classes(self):

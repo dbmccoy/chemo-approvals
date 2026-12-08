@@ -98,8 +98,8 @@ name as follows:
 
 Edit that column to change how any drug matches.
 
-`Investigational` is 1 when `MedicationDim.Name` starts with `INV`, Epic's
-usual prefix for study drugs. The check is case-sensitive, so a name that just
+`Investigational` is 1 when `MedicationDim.Name` starts with `INV` (Epic's
+usual prefix for study drugs) or `ZZZ INV` (a retired study-drug record). The check is case-sensitive, so a name that just
 begins "Inv…" doesn't count. It is 0 for other matched medications and NULL
 when there is no hospital match.
 

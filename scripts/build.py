@@ -357,7 +357,7 @@ SQL_HEADER = """\
 
     ##DrugDim           one row per reference drug x matching hospital MedicationDim row
                         (drugs with no hospital match keep one row with MedicationKey = -1).
-                        Investigational = 1 when MedicationDim.Name starts with "INV".
+                        Investigational = 1 when MedicationDim.Name starts with "INV" or "ZZZ INV".
     ##DiseaseDim        one row per disease (ICD-10-CM + ICD-O-3)
     ##DrugApprovalFact  one row per approval period, plus the hospital's
                         MedicationDim PharmaceuticalClass / PharmaceuticalSubclass /
@@ -405,11 +405,13 @@ SELECT
                                 WHEN m.GenericName LIKE '%' + r.MedicationMatchName + '%' THEN N'GenericName'
                                 ELSE N'Name'
                             END AS nvarchar(20)),
-    -- Epic names investigational (study) medications with an "INV" prefix.
-    -- Case-sensitive, so ordinary names beginning "Inv..." don't count.
+    -- Epic names investigational (study) medications with an "INV" prefix,
+    -- or "ZZZ INV" once retired. Case-sensitive, so ordinary names beginning
+    -- "Inv..." don't count.
     Investigational       = CAST(CASE
                                 WHEN m.MedicationKey IS NULL THEN NULL
                                 WHEN LEFT(m.Name, 3) COLLATE Latin1_General_CS_AS = N'INV' THEN 1
+                                WHEN LEFT(m.Name, 7) COLLATE Latin1_General_CS_AS = N'ZZZ INV' THEN 1
                                 ELSE 0
                             END AS bit),
     {ref_columns}
