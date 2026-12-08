@@ -103,16 +103,25 @@ class BuiltDataTest(unittest.TestCase):
             [("Regular approval", "Pediatric", "2003-05-20", None, None)],
         )
 
-    def test_car_t_products_are_cber_and_unverified(self):
+    def test_cber_dates_are_verified_against_fda_letters_or_press_releases(self):
         self.assertEqual(
-            self.one("SELECT RegulatoryCenter, MoleculeType FROM DrugDim WHERE BrandName = 'Kymriah'"),
-            ("CBER", "Autologous CAR-T cell therapy"),
+            self.one("SELECT RegulatoryCenter, MoleculeType, FdaApplicationNumber FROM DrugDim WHERE BrandName = 'Kymriah'"),
+            ("CBER", "Autologous CAR-T cell therapy", "BL 125646"),
         )
         statuses = {r[0] for r in self.all(
             """SELECT f.VerificationStatus FROM DrugApprovalFact f
                JOIN DrugDim d ON d.DurableKey = f.DrugDurableKey WHERE d.RegulatoryCenter = 'CBER'"""
         )}
-        self.assertEqual(statuses, {"Unverified (CBER product)"})
+        self.assertEqual(statuses, {"Date verified (FDA CBER letter)", "Date verified (FDA press release)"})
+
+    def test_cber_conversion_from_approval_letter(self):
+        self.assertEqual(
+            self.approvals("Breyanzi", "s.DiseaseId = 'FL'"),
+            [
+                ("Accelerated approval", "Adult", "2024-05-15", "2026-02-20", "CONVERTED"),
+                ("Regular approval", "Adult", "2026-02-20", None, None),
+            ],
+        )
 
     def test_orig_token_resolves_to_fda_original_approval(self):
         self.assertEqual(
@@ -150,6 +159,10 @@ class GeneratedSqlTest(unittest.TestCase):
             block = re.findall(rf"INSERT INTO {re.escape(table)} \(.*?\) VALUES\n(.*?);\n", self.sql, re.S)
             inserted = sum(len(b.split("\n")) for b in block)
             self.assertEqual(inserted, expected, table)
+
+    def test_investigational_flags_inv_prefix_case_sensitively(self):
+        self.assertIn("WHEN LEFT(m.Name, 3) COLLATE Latin1_General_CS_AS = N'INV' THEN 1", self.sql)
+        self.assertRegex(self.sql, r"Investigational\s+= CAST\(CASE")
 
     def test_text_columns_use_database_collation(self):
         create_blocks = re.findall(r"CREATE TABLE \S+ \((.*?)\n\);", self.sql, re.S)

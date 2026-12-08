@@ -18,10 +18,13 @@ from collections import defaultdict
 from datetime import date
 from pathlib import Path
 
+from fda_events import load_events
+
 ROOT = Path(__file__).resolve().parent.parent
 SEED = ROOT / "data" / "seed"
 OUT = ROOT / "data" / "caboodle"
 CACHE = ROOT / "data" / "reference" / "openfda_applications.json"
+CBER_CACHE = ROOT / "data" / "reference" / "cber_approvals.json"
 SQL = ROOT / "sql" / "create_global_temp_tables.sql"
 
 # Fixed so regenerated outputs only change when the data does.
@@ -62,16 +65,21 @@ def audit():
 # ---------------------------------------------------------------- dimensions
 
 
-def build_drug_dim(drugs, cache, errors):
+def build_drug_dim(drugs, cache, cber, errors):
     rows = []
     for key, d in enumerate(drugs, start=1):
-        apps = cache.get(d["drug_id"])
-        check(apps is not None, f"drug {d['drug_id']}: missing from openFDA cache; run scripts/fetch_openfda.py {d['drug_id']}", errors)
         check(d["regulatory_center"] in ("CDER", "CBER"), f"drug {d['drug_id']}: regulatory_center must be CDER or CBER", errors)
-        first = min(
-            ((s["date"], a["application_number"], a["sponsor_name"]) for a in apps or [] for s in a["submissions"] if s["type"] == "ORIG"),
-            default=(None, None, None),
-        )
+        if d["regulatory_center"] == "CBER":
+            product = cber.get(d["drug_id"])
+            check(product, f"drug {d['drug_id']}: missing from CBER cache; run scripts/fetch_cber.py {d['drug_id']}", errors)
+            first = (None, f"BL {product['stn']}" if product else None, None)
+        else:
+            apps = cache.get(d["drug_id"])
+            check(apps is not None, f"drug {d['drug_id']}: missing from openFDA cache; run scripts/fetch_openfda.py {d['drug_id']}", errors)
+            first = min(
+                ((s["date"], a["application_number"], a["sponsor_name"]) for a in apps or [] for s in a["submissions"] if s["type"] == "ORIG"),
+                default=(None, None, None),
+            )
         generic = d["generic_name"]
         brand = d["brand_name"] or None
         rows.append(
@@ -158,29 +166,16 @@ def special_rows(key_col, rows):
 # ---------------------------------------------------------------------- fact
 
 
-def find_submission(apps, d):
-    """The ORIG/EFFICACY submission approved on date d, if any."""
-    for a in apps:
-        for s in a["submissions"]:
-            if s["date"] == d:
-                kind = "ORIG" if s["type"] == "ORIG" else f"SUPPL-{s['number']}"
-                return f"{a['application_number']} {kind}"
-    return None
+def find_event(events, d):
+    """The FDA approval event on date d, if any."""
+    return next((e for e in events if e.date == d), None)
 
 
-def first_orig(apps):
-    return min((s["date"] for a in apps for s in a["submissions"] if s["type"] == "ORIG"), default=None)
+def first_orig(events):
+    return next((e.date for e in events if e.kind == "ORIG"), None)
 
 
-def verification(source, drug):
-    if source:
-        return "Date verified (openFDA)"
-    if drug["RegulatoryCenter"] == "CBER":
-        return "Unverified (CBER product)"
-    return "Unverified"
-
-
-def build_fact(facts, drug_by_id, disease_by_id, cache, errors):
+def build_fact(facts, drug_by_id, disease_by_id, all_events, errors):
     rows = []
     for key, f in enumerate(facts, start=1):
         where = f"drug_approval.tsv line {key + 1} ({f['drug_id']}/{f['disease_id']})"
@@ -192,12 +187,12 @@ def build_fact(facts, drug_by_id, disease_by_id, cache, errors):
         check(f["patient_age_group"] in AGE_GROUPS, f"{where}: patient_age_group must be one of {sorted(AGE_GROUPS)}", errors)
         if not (drug and disease and f["approval_level"] in LEVELS):
             continue
-        apps = cache.get(f["drug_id"], [])
+        events = all_events.get(f["drug_id"], [])
 
         start = f["start_date"]
         if start == "ORIG":
-            start = first_orig(apps)
-            check(start, f"{where}: start_date ORIG but no original application in openFDA cache", errors)
+            start = first_orig(events)
+            check(start, f"{where}: start_date ORIG but no original approval in the FDA caches", errors)
             if not start:
                 continue
         end = f["end_date"] or None
@@ -214,7 +209,7 @@ def build_fact(facts, drug_by_id, disease_by_id, cache, errors):
         check(f["date_precision"] in PRECISION, f"{where}: date_precision must be D, M or Y", errors)
 
         level, is_full = LEVELS[f["approval_level"]]
-        source = find_submission(apps, start)
+        event = find_event(events, start)
         rows.append(
             {
                 "DrugApprovalKey": key,
@@ -234,8 +229,8 @@ def build_fact(facts, drug_by_id, disease_by_id, cache, errors):
                 "TherapySetting": f["therapy_setting"] or None,
                 "Population": f["population"] or None,
                 "Regimen": f["regimen"] or None,
-                "SourceSubmission": source,
-                "VerificationStatus": verification(source, drug),
+                "SourceSubmission": event.source if event else None,
+                "VerificationStatus": event.status if event else "Unverified",
                 "Notes": f["notes"] or None,
                 "Count": 1,
                 **audit(),
@@ -267,8 +262,9 @@ def check_periods(rows, errors):
 
 def build():
     cache = json.loads(CACHE.read_text())
+    cber = json.loads(CBER_CACHE.read_text())
     errors = []
-    drugs = build_drug_dim(read("drug.tsv"), cache, errors)
+    drugs = build_drug_dim(read("drug.tsv"), cache, cber, errors)
     diseases = build_disease_dim(read("disease.tsv"), errors)
     for label, rows, col in (("drug", drugs, "DrugId"), ("disease", diseases, "DiseaseId")):
         ids = [r[col] for r in rows]
@@ -278,12 +274,12 @@ def build():
         read("drug_approval.tsv"),
         {r["DrugId"]: r for r in drugs},
         {r["DiseaseId"]: r for r in diseases},
-        cache,
+        load_events(),
         errors,
     )
     if errors:
         raise SeedError("\n".join(errors))
-    # CBER products have no Drugs@FDA history; fall back to their earliest approval.
+    # Drugs with no original-approval event fall back to their earliest approval.
     earliest = {}
     for r in fact:
         earliest[r["DrugDurableKey"]] = min(r["StartDate"], earliest.get(r["DrugDurableKey"], r["StartDate"]))
@@ -353,7 +349,8 @@ SQL_HEADER = """\
   Run in the Caboodle database. Creates three global temp tables:
 
     ##DrugDim           one row per reference drug x matching hospital MedicationDim row
-                        (drugs with no hospital match keep one row with MedicationKey = -1)
+                        (drugs with no hospital match keep one row with MedicationKey = -1).
+                        Investigational = 1 when MedicationDim.Name starts with "INV".
     ##DiseaseDim        one row per disease (ICD-10-CM + ICD-O-3)
     ##DrugApprovalFact  one row per approval period
 
@@ -397,6 +394,13 @@ SELECT
                                 WHEN m.GenericName LIKE '%' + r.GenericName + '%' THEN N'GenericName'
                                 ELSE N'Name'
                             END AS nvarchar(20)),
+    -- Epic names investigational (study) medications with an "INV" prefix.
+    -- Case-sensitive, so ordinary names beginning "Inv..." don't count.
+    Investigational       = CAST(CASE
+                                WHEN m.MedicationKey IS NULL THEN NULL
+                                WHEN LEFT(m.Name, 3) COLLATE Latin1_General_CS_AS = N'INV' THEN 1
+                                ELSE 0
+                            END AS bit),
     {ref_columns}
 INTO ##DrugDim
 FROM #ReferenceDrug r
@@ -408,7 +412,7 @@ WHERE r.DurableKey > 0;
 
 -- Caboodle reserved rows keep their negative keys.
 INSERT INTO ##DrugDim
-SELECT r.DurableKey, r.DurableKey, r.DurableKey, r.Name, r.Name, r.Name,
+SELECT r.DurableKey, r.DurableKey, r.DurableKey, r.Name, r.Name, r.Name, NULL,
        {ref_columns}
 FROM #ReferenceDrug r
 WHERE r.DurableKey < 0;
@@ -468,7 +472,7 @@ def main():
     verified = sum(r["VerificationStatus"].startswith("Date verified") for r in fact)
     print(
         f"DrugDim {len(drugs) - 3} | DiseaseDim {len(diseases) - 3} | "
-        f"DrugApprovalFact {len(fact)} ({verified} start dates verified against openFDA)"
+        f"DrugApprovalFact {len(fact)} ({verified} start dates verified against FDA sources)"
     )
 
 

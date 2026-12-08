@@ -272,3 +272,5 @@ amtagvi	lifileucel	Amtagvi	Cellular therapy	Tumor-infiltrating lymphocytes	IV	0	
 provenge	sipuleucel-T	Provenge	Cellular therapy	Autologous cellular immunotherapy (PAP-GM-CSF)	IV	0	Autologous cellular immunotherapy	CBER
 imlygic	talimogene laherparepvec	Imlygic	Gene therapy	Oncolytic HSV-1	Intralesional	0	Oncolytic viral therapy	CBER
 adstiladrin	nadofaragene firadenovec-vncg	Adstiladrin	Gene therapy	Non-replicating adenoviral IFN alfa-2b vector	Intravesical	0	Gene therapy	CBER
+omisirge	omidubicel-onlv	Omisirge	Cellular therapy	Nicotinamide-expanded cord blood progenitor cells	IV	0	Allogeneic cord blood cell therapy	CBER
+tregzi	allogeneic regulatory T cell immunotherapy with HSPC and T cells-vldq	Tregzi	Cellular therapy	Allogeneic regulatory T cells with HSPC	IV	0	Allogeneic cell therapy	CBER

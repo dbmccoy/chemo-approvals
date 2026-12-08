@@ -13,18 +13,19 @@ hospital MedicationDim (joined at load time)
 
 | Table | Grain | Rows |
 |---|---|---|
-| `DrugDim` | One FDA-approved product (brand + generic) | 273 |
-| `DiseaseDim` | One disease, coded in ICD-10-CM and ICD-O-3 | 80 |
-| `DrugApprovalFact` | One drug × disease × approval level × age group × indication × period in effect | 824 |
+| `DrugDim` | One FDA-approved product (brand + generic) | 275 |
+| `DiseaseDim` | One disease, coded in ICD-10-CM and ICD-O-3 | 81 |
+| `DrugApprovalFact` | One drug × disease × approval level × age group × indication × period in effect | 830 |
 
 ## What's in it
 
-**Drugs:** 261 CDER products and 12 CBER products.
+**Drugs:** 261 CDER products and 14 CBER products.
 - **CDER products:** cytotoxic chemotherapy, targeted agents, immunotherapy,
   ADCs, bispecifics and hormonal drugs.
 - **CBER products:** CAR-T (Kymriah, Yescarta, Tecartus, Breyanzi, Aucatzyl,
-  Abecma, Carvykti), TCR-T (Tecelra), TIL (Amtagvi), Provenge, and the gene
-  therapies Imlygic and Adstiladrin.
+  Abecma, Carvykti), TCR-T (Tecelra), TIL (Amtagvi), Provenge, the gene
+  therapies Imlygic and Adstiladrin, and the transplant cell therapies Omisirge
+  and Tregzi.
 
 Columns include `GenericName`, `BrandName`, `PharmaceuticalClass`, `IsCytotoxic`,
 `MoleculeType` and `RegulatoryCenter`. Each row is a product, so Adriamycin and
@@ -73,7 +74,7 @@ access or `BULK INSERT` permission is needed. It creates:
 
 | Table | Contents |
 |---|---|
-| `##DrugDim` | One row per reference drug × matching `dbo.MedicationDim` row. Adds `MedicationKey`, `MedicationName`, `MedicationGenericName`, and `MedicationMatchedOn` (`GenericName`, `Name`, or `*No match`). Drugs with no match keep one row with `MedicationKey = -1`. |
+| `##DrugDim` | One row per reference drug × matching `dbo.MedicationDim` row. Adds `MedicationKey`, `MedicationName`, `MedicationGenericName`, `MedicationMatchedOn` (`GenericName`, `Name`, or `*No match`), and `Investigational`. Drugs with no match keep one row with `MedicationKey = -1`. |
 | `##DiseaseDim` | The disease dimension |
 | `##DrugApprovalFact` | The approval facts |
 
@@ -83,6 +84,11 @@ A hospital medication matches a reference drug when:
    MedicationDim.Name        LIKE '%' + DrugDim.GenericName + '%'
 OR MedicationDim.GenericName LIKE '%' + DrugDim.GenericName + '%'
 ```
+
+`Investigational` is 1 when `MedicationDim.Name` starts with `INV`, Epic's
+usual prefix for study drugs. The check is case-sensitive, so a name that just
+begins "Inv…" doesn't count. It is 0 for other matched medications and NULL
+when there is no hospital match.
 
 Join the fact to `##DrugDim` on `DurableKey`. One approval then fans out to
 every hospital medication matched to that drug:
@@ -121,31 +127,35 @@ conflicts. The script needs SQL Server 2017 or later (`STRING_AGG`,
 
 ## How accurate is it
 
-Approval facts were curated by hand and then checked against FDA records:
+Approval facts were curated by hand, then every date was checked against FDA
+records. **793 of 830** start dates match an FDA approval action, and the
+matching document is stored in `SourceSubmission`.
 
-- `scripts/fetch_openfda.py` caches each CDER product's NDA/BLA submission
-  history from the [openFDA Drugs@FDA API](https://open.fda.gov/apis/drug/drugsfda/).
-- Approval and conversion dates are matched against approved original or
-  efficacy-supplement submissions on that application. **764 of 824** match
-  exactly. The matched submission is stored in `SourceSubmission`.
-- `ORIG` as a seed start date means "this product's original approval date".
-  The build fills in the date from FDA data.
+| Source | Products | Script | `VerificationStatus` |
+|---|---|---|---|
+| [openFDA Drugs@FDA](https://open.fda.gov/apis/drug/drugsfda/): NDA/BLA original and efficacy-supplement approvals | CDER drugs | `fetch_openfda.py` → `data/reference/openfda_applications.json` | `Date verified (openFDA)` (764) |
+| FDA CBER approval letters: the script reads [FDA's approved cellular and gene therapy list](https://www.fda.gov/vaccines-blood-biologics/cellular-gene-therapy-products/approved-cellular-and-gene-therapy-products), follows each product page, and parses every approval letter PDF for its date, STN and what it approved | Cell and gene therapies | `fetch_cber.py` → `data/reference/cber_approvals.json` | `Date verified (FDA CBER letter)` (27) |
+| FDA press releases, for approvals that predate the letters on the product pages (Provenge 2010, Imlygic 2015) | 2 products | hand-curated in `data/reference/cber_other_sources.tsv`, with URLs | `Date verified (FDA press release)` (2) |
+
+Conversion dates are checked the same way. For example, the 2026-02-20 Breyanzi
+letter converts its follicular lymphoma approval from accelerated to
+traditional. `ORIG` as a seed start date means "this product's original
+approval date". The build fills it in from these sources.
 
 Limits:
 
 - **A verified date is not a verified indication.** FDA approved something on
-  that application that day; the `Population` and `Regimen` wording is
-  curated, not taken from the label.
-- **23 CBER rows are `Unverified (CBER product)`.** Cell and gene therapies are
-  not in Drugs@FDA, so these dates are curated only.
+  that application that day. The `Population` and `Regimen` wording is curated,
+  although for CBER products the cache also stores each letter's approval
+  sentence and the current label indication, so they can be compared.
 - **37 CDER rows are `Unverified`.** Mostly pre-1980 generics whose innovator
   application isn't in Drugs@FDA.
 - **Withdrawal and discontinuation dates can't be checked** against FDA
   records. Approximate ones are marked `DatePrecision = Month`.
 - **Coverage is broad but not exhaustive.** Major labeled indications and
-  pediatric extensions are included. Every dosing change and wording change is
-  not. Radiopharmaceuticals, biosimilars, supportive-care drugs and
-  transplant-graft products (e.g. Omisirge) are not included.
+  pediatric extensions are included, but not every dosing or wording change.
+  Radiopharmaceuticals, biosimilars, supportive-care drugs and cord-blood HPC
+  products are not included.
 - **One representative ICD-10-CM code per disease.** To match patient
   diagnoses, use code ranges (`C50%`) or ICD-O-3 morphology (for example NSCLC
   vs. SCLC within `C34`).
@@ -160,7 +170,7 @@ data/seed/                        hand-curated source of truth (edit these)
   disease.tsv                     diseases: ICD-10-CM + ICD-O-3
   drug_approval.tsv               indication periods
   SNAPSHOT                        date stamped into audit columns
-data/reference/                   cached openFDA application histories
+data/reference/                   cached FDA sources (openFDA, CBER letters, press releases)
 data/caboodle/                    GENERATED DrugDim / DiseaseDim / DrugApprovalFact TSVs
 sql/create_global_temp_tables.sql GENERATED loader for Caboodle
 scripts/                          fetch, reconcile, build
@@ -170,8 +180,9 @@ tests/
 ## Editing the data
 
 ```
-python3 scripts/fetch_openfda.py <drug_id>   # only for a newly added CDER drug
-python3 scripts/reconcile_openfda.py         # dates that don't match an FDA action
+python3 scripts/fetch_openfda.py <drug_id>   # newly added CDER drug
+python3 scripts/fetch_cber.py <drug_id>      # newly added CBER product (needs: pip install pypdf)
+python3 scripts/reconcile.py                 # dates that don't match an FDA approval action
 python3 scripts/build.py                     # validates; regenerates data/caboodle and the SQL
 python3 -m unittest discover -s tests
 ```
@@ -187,4 +198,5 @@ python3 -m unittest discover -s tests
 
 Surrogate keys follow row order, so add new rows at the end of the seed files.
 
-No dependencies beyond Python 3.9+.
+The build and tests need only Python 3.9+. `fetch_cber.py` also needs `pypdf`,
+to read the approval letter PDFs.

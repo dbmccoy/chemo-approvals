@@ -79,3 +79,4 @@ SEGA	Subependymal giant cell astrocytoma (tuberous sclerosis complex)	Solid tumo
 ASPS	Alveolar soft part sarcoma	Solid tumor	C49.9	Malignant neoplasm of connective and soft tissue, unspecified	C49.9	Connective, subcutaneous and other soft tissues, NOS	9581/3	Alveolar soft part sarcoma
 IMT	Inflammatory myofibroblastic tumor	Solid tumor	D48.1	Neoplasm of uncertain behavior of connective and other soft tissue	C49.9	Connective, subcutaneous and other soft tissues, NOS	8825/1	Inflammatory myofibroblastic tumor
 SYNOVIAL	Synovial sarcoma	Solid tumor	C49.9	Malignant neoplasm of connective and soft tissue, unspecified	C49.9	Connective, subcutaneous and other soft tissues, NOS	9040/3	Synovial sarcoma, NOS
+HEME_MALIG	Hematologic malignancy (transplant indication, subtype unspecified)	Hematologic	C96.9	Malignant neoplasm of lymphoid, hematopoietic and related tissue, unspecified	C42.1	Bone marrow	9800/3	Leukemia, NOS

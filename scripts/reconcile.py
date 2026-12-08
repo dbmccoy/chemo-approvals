@@ -1,30 +1,26 @@
-"""Check approval-fact dates against the cached Drugs@FDA submission history.
+"""Check approval-fact dates against every cached FDA source.
 
 Every regulatory event in drug_approval.tsv -- an approval (start_date) or a
 conversion/label change (end_date with reason CONVERTED, RESTRICTED or
-SUPERSEDED) -- should coincide with an approved ORIG or EFFICACY submission on
-the drug's NDA/BLA. This prints each date that does not, with the nearest
+SUPERSEDED) -- should coincide with an FDA approval action: an ORIG or
+EFFICACY submission in Drugs@FDA (CDER), or an approval letter or press
+release (CBER). This prints each date that does not, with the nearest
 candidate dates, so the seed can be corrected. Withdrawals and
 discontinuations are not FDA approval actions and are not checked.
 
-Usage: python3 scripts/reconcile_openfda.py [--all]
+Usage: python3 scripts/reconcile.py [--all]
 """
 
 import bisect
 import csv
-import json
 import sys
 from datetime import date
 from pathlib import Path
 
-ROOT = Path(__file__).resolve().parent.parent
-CACHE = ROOT / "data" / "reference" / "openfda_applications.json"
-FACTS = ROOT / "data" / "seed" / "drug_approval.tsv"
+from fda_events import load_events
+
+FACTS = Path(__file__).resolve().parent.parent / "data" / "seed" / "drug_approval.tsv"
 CHECKED_END_REASONS = {"CONVERTED", "RESTRICTED", "SUPERSEDED"}
-
-
-def event_dates(apps):
-    return sorted({s["date"] for a in apps for s in a["submissions"]})
 
 
 def nearest(dates, d, n=3):
@@ -34,12 +30,12 @@ def nearest(dates, d, n=3):
 
 
 def main(show_all):
-    cache = json.loads(CACHE.read_text())
+    events = load_events()
     with FACTS.open() as f:
         facts = list(csv.DictReader(f, delimiter="\t"))
     misses = 0
     for line, r in enumerate(facts, start=2):
-        dates = event_dates(cache.get(r["drug_id"], []))
+        dates = sorted({e.date for e in events.get(r["drug_id"], [])})
         if not dates:
             continue
         checks = [("start", r["start_date"])]
@@ -52,9 +48,8 @@ def main(show_all):
             if ok and not show_all:
                 continue
             misses += not ok
-            hint = ", ".join(nearest(dates, d.replace("?", "01"))) if "-" in d else ""
-            print(f"{'OK ' if ok else 'MISS'} line {line:<4} {r['drug_id']:<14} {r['disease_id']:<14} {which}={d:<11} nearest: {hint}")
-    print(f"\n{misses} date(s) without a matching ORIG/EFFICACY submission")
+            print(f"{'OK ' if ok else 'MISS'} line {line:<4} {r['drug_id']:<14} {r['disease_id']:<14} {which}={d:<11} nearest: {', '.join(nearest(dates, d))}")
+    print(f"\n{misses} date(s) without a matching FDA approval action")
 
 
 if __name__ == "__main__":

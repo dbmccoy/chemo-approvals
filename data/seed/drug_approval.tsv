@@ -800,26 +800,32 @@ ojemda	PEDS_LGG	ACC	ORIG			Pediatric	2L+	Relapsed/Refractory	BRAF fusion/rearran
 koselugo	NF1_PN	REG	ORIG			Pediatric	Any	Symptomatic, inoperable	Age >=2		D	
 gomekli	NF1_PN	REG	ORIG			Adult and pediatric	Any	Symptomatic, not amenable to complete resection	Age >=2		D	
 iwilfin	NEUROBLASTOMA	REG	ORIG			Adult and pediatric	1L	Maintenance	High-risk with at least partial response to multiagent multimodality therapy incl. anti-GD2		D	
-kymriah	BALL	REG	2017-08-30			Adult and pediatric	3L+	Relapsed/Refractory	Patients up to age 25: refractory or in second or later relapse		D	CBER product; not in Drugs@FDA; date unverified
-kymriah	DLBCL	REG	2018-05-01			Adult	3L+	Relapsed/Refractory	Large B-cell lymphoma after >=2 lines incl. DLBCL NOS/HGBL/DLBCL from FL		D	CBER product; not in Drugs@FDA; date unverified
-kymriah	FL	ACC	2022-05-27			Adult	3L+	Relapsed/Refractory	After >=2 lines of systemic therapy		D	CBER product; not in Drugs@FDA; date unverified
-yescarta	DLBCL	REG	2017-10-18			Adult	3L+	Relapsed/Refractory	Large B-cell lymphoma after >=2 lines incl. PMBCL/HGBL/DLBCL from FL		D	CBER product; not in Drugs@FDA; date unverified
-yescarta	FL	ACC	2021-03-05			Adult	3L+	Relapsed/Refractory	After >=2 lines of systemic therapy		D	CBER product; not in Drugs@FDA; date unverified
-yescarta	DLBCL	REG	2022-04-01			Adult	2L	Relapsed/Refractory	Large B-cell lymphoma refractory to or relapsed within 12 months of first-line chemoimmunotherapy		D	CBER product; not in Drugs@FDA; date unverified
-tecartus	MCL	ACC	2020-07-24			Adult	2L+	Relapsed/Refractory			D	CBER product; not in Drugs@FDA; date unverified
-tecartus	BALL	REG	2021-10-01			Adult	2L+	Relapsed/Refractory	B-cell precursor ALL		D	CBER product; not in Drugs@FDA; date unverified
-breyanzi	DLBCL	REG	2021-02-05			Adult	3L+	Relapsed/Refractory	Large B-cell lymphoma after >=2 lines		D	CBER product; not in Drugs@FDA; date unverified
-breyanzi	DLBCL	REG	2022-06-24			Adult	2L	Relapsed/Refractory	Refractory to or relapsed within 12 months of first-line, or not transplant candidates		D	CBER product; not in Drugs@FDA; date unverified
-breyanzi	CLL	ACC	2024-03-14			Adult	3L+	Relapsed/Refractory	CLL/SLL after >=2 lines incl. BTK inhibitor and BCL-2 inhibitor		D	CBER product; not in Drugs@FDA; date unverified
-breyanzi	FL	ACC	2024-05-15			Adult	3L+	Relapsed/Refractory	After >=2 lines of systemic therapy		D	CBER product; not in Drugs@FDA; date unverified
-breyanzi	MCL	ACC	2024-05-30			Adult	3L+	Relapsed/Refractory	After >=2 lines incl. a BTK inhibitor		D	CBER product; not in Drugs@FDA; date unverified
-aucatzyl	BALL	REG	2024-11-08			Adult	2L+	Relapsed/Refractory	B-cell precursor ALL		D	CBER product; not in Drugs@FDA; date unverified
-abecma	MM	REG	2021-03-26	2024-04-04	SUPERSEDED	Adult	5L+	Relapsed/Refractory	After >=4 prior lines incl. IMiD/PI/anti-CD38		D	CBER product; not in Drugs@FDA; date unverified
-abecma	MM	REG	2024-04-04			Adult	3L+	Relapsed/Refractory	After >=2 prior lines incl. IMiD/PI/anti-CD38		D	CBER product; not in Drugs@FDA; date unverified
-carvykti	MM	REG	2022-02-28	2024-04-05	SUPERSEDED	Adult	5L+	Relapsed/Refractory	After >=4 prior lines incl. IMiD/PI/anti-CD38		D	CBER product; not in Drugs@FDA; date unverified
-carvykti	MM	REG	2024-04-05			Adult	2L+	Relapsed/Refractory	After >=1 prior line incl. PI and IMiD; lenalidomide-refractory		D	CBER product; not in Drugs@FDA; date unverified
-tecelra	SYNOVIAL	ACC	2024-08-01			Adult	2L+	Unresectable/Metastatic	HLA-A*02 positive; MAGE-A4 expressing; prior chemotherapy		D	CBER product; not in Drugs@FDA; date unverified
-amtagvi	MELANOMA	ACC	2024-02-16			Adult	2L+	Unresectable/Metastatic	Previously treated with anti-PD-1 (and BRAF inhibitor if V600+)		D	CBER product; not in Drugs@FDA; date unverified
-provenge	PROSTATE	REG	2010-04-29			Adult	1L	Metastatic castration-resistant	Asymptomatic or minimally symptomatic		D	CBER product; not in Drugs@FDA; date unverified
-imlygic	MELANOMA	REG	2015-10-27			Adult	Any	Unresectable recurrent after initial surgery	Local treatment of cutaneous/subcutaneous/nodal lesions		D	CBER product; not in Drugs@FDA; date unverified
-adstiladrin	UROTHELIAL	REG	2022-12-16			Adult	2L	Non-muscle invasive	BCG-unresponsive high-risk CIS +/- papillary tumors	Intravesical	D	CBER product; not in Drugs@FDA; date unverified
+kymriah	BALL	REG	2017-08-30			Adult and pediatric	3L+	Relapsed/Refractory	Patients up to age 25: refractory or in second or later relapse		D	
+kymriah	DLBCL	REG	2018-05-01			Adult	3L+	Relapsed/Refractory	Large B-cell lymphoma after >=2 lines incl. DLBCL NOS/HGBL/DLBCL from FL		D	
+kymriah	FL	ACC	2022-05-27			Adult	3L+	Relapsed/Refractory	After >=2 lines of systemic therapy		D	
+yescarta	DLBCL	REG	2017-10-18			Adult	3L+	Relapsed/Refractory	Large B-cell lymphoma after >=2 lines incl. PMBCL/HGBL/DLBCL from FL		D	
+yescarta	FL	ACC	2021-04-02			Adult	3L+	Relapsed/Refractory	After >=2 lines of systemic therapy		D	
+yescarta	DLBCL	REG	2022-04-01			Adult	2L	Relapsed/Refractory	Large B-cell lymphoma refractory to or relapsed within 12 months of first-line chemoimmunotherapy		D	
+tecartus	MCL	ACC	2020-07-24	2026-04-01	CONVERTED	Adult	2L+	Relapsed/Refractory			D	
+tecartus	BALL	REG	2021-10-01			Adult	2L+	Relapsed/Refractory	B-cell precursor ALL		D	
+breyanzi	DLBCL	REG	2021-02-05			Adult	3L+	Relapsed/Refractory	Large B-cell lymphoma after >=2 lines		D	
+breyanzi	DLBCL	REG	2022-06-24			Adult	2L	Relapsed/Refractory	Refractory to or relapsed within 12 months of first-line, or not transplant candidates		D	
+breyanzi	CLL	ACC	2024-03-21			Adult	3L+	Relapsed/Refractory	CLL/SLL after >=2 lines incl. BTK inhibitor and BCL-2 inhibitor		D	
+breyanzi	FL	ACC	2024-05-15	2026-02-20	CONVERTED	Adult	3L+	Relapsed/Refractory	After >=2 lines of systemic therapy		D	
+breyanzi	MCL	REG	2024-05-30			Adult	3L+	Relapsed/Refractory	After >=2 lines incl. a BTK inhibitor		D	
+aucatzyl	BALL	REG	2024-11-08			Adult	2L+	Relapsed/Refractory	B-cell precursor ALL		D	
+abecma	MM	REG	2021-03-26	2024-04-04	SUPERSEDED	Adult	5L+	Relapsed/Refractory	After >=4 prior lines incl. IMiD/PI/anti-CD38		D	
+abecma	MM	REG	2024-04-04			Adult	3L+	Relapsed/Refractory	After >=2 prior lines incl. IMiD/PI/anti-CD38		D	
+carvykti	MM	REG	2022-02-28	2024-04-05	SUPERSEDED	Adult	5L+	Relapsed/Refractory	After >=4 prior lines incl. IMiD/PI/anti-CD38		D	
+carvykti	MM	REG	2024-04-05			Adult	2L+	Relapsed/Refractory	After >=1 prior line incl. PI and IMiD; lenalidomide-refractory		D	
+tecelra	SYNOVIAL	ACC	2024-08-01	2026-06-17	CONVERTED	Adult	2L+	Unresectable/Metastatic	HLA-A*02 positive; MAGE-A4 expressing; prior chemotherapy		D	
+amtagvi	MELANOMA	ACC	2024-02-16			Adult	2L+	Unresectable/Metastatic	Previously treated with anti-PD-1 (and BRAF inhibitor if V600+)		D	
+provenge	PROSTATE	REG	2010-04-29			Adult	1L	Metastatic castration-resistant	Asymptomatic or minimally symptomatic		D	
+imlygic	MELANOMA	REG	2015-10-27			Adult	Any	Unresectable recurrent after initial surgery	Local treatment of cutaneous/subcutaneous/nodal lesions		D	
+adstiladrin	UROTHELIAL	REG	2022-12-16			Adult	2L	Non-muscle invasive	BCG-unresponsive high-risk CIS +/- papillary tumors	Intravesical	D	
+breyanzi	FL	REG	2026-02-20			Adult	3L+	Relapsed/Refractory	After >=2 lines of systemic therapy		D	
+breyanzi	MZL	REG	2025-12-04			Adult	3L+	Relapsed/Refractory	After >=2 lines of systemic therapy		D	
+tecartus	MCL	REG	2026-04-01			Adult	2L+	Relapsed/Refractory			D	
+tecelra	SYNOVIAL	REG	2026-06-17			Adult and pediatric	2L+	Unresectable/Metastatic	Age >=12; HLA-A*02:01P/02:02P/02:03P/02:06P positive; MAGE-A4 expressing; prior chemotherapy		D	Conversion to traditional approval extended the indication to age >=12
+omisirge	HEME_MALIG	REG	2023-04-17			Adult and pediatric	N/A	Transplant	Age >=12 planned for umbilical cord blood transplantation after myeloablative conditioning		D	
+tregzi	HEME_MALIG	REG	2026-07-01			Adult	N/A	Transplant	Matched-donor HSCT with myeloablative conditioning; to improve cGVHD-free survival		D	

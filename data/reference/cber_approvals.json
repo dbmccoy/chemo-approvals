@@ -1,0 +1,624 @@
+{
+ "abecma": {
+  "current_indication": "Treatment of adult patients with relapsed or refractory multiple myeloma after two or more prior lines of therapy including an immunomodulatory agent, a proteasome inhibitor, and an anti-CD38 monoclonal antibody.",
+  "letters": [
+   {
+    "approved": "which is indicated for the treatment of adult patients with relapsed or refractory multiple myeloma after four or more prior lines of therapy including an immunomodulatory agent, a proteasome inhibitor, and an anti-CD38 monoclonal antibody.",
+    "date": "2021-03-26",
+    "stn": "125736/0",
+    "title": "March 26, 2021 Approval Letter - ABECMA",
+    "url": "https://www.fda.gov/media/147062/download"
+   },
+   {
+    "approved": "We have approved your request received February 15, 2023, to supplement your Biologics License Application (BLA) submitted under section 351(a) of the Public Health Service Act for idecabtagene vicleucel to include an indication for the treatment of adult patients with relapsed or refractory multiple myeloma after two or more prior lines of therapy including an immunomodulatory agent, a proteasome inhibitor, and an anti- CD38 monoclonal antibody.",
+    "date": "2024-04-04",
+    "stn": "125736/218",
+    "title": "April 4, 2024 Approval Letter - ABECMA",
+    "url": "https://www.fda.gov/media/177545/download"
+   },
+   {
+    "approved": "We have approved your request received March 21, 2025, to supplement your Biologics License Application (BLA) submitted under section 351(a) of the Public Health Service Act for idecabtagene vicleucel [ABECMA], for proposed modifications to the approved ABECMA risk evaluation and mitigation strategy (REMS) to eliminate the REMS, and to revise Sections 2 (Dosage and Administration), 5 (Warnings and Precautions), 17 (Patient Counseling Information) of the US Prescribing Information and Medication Guide, to align with REMS elimination and streamline monitoring for patients.",
+    "date": "2025-06-26",
+    "stn": "125736/488",
+    "title": "June 26, 2025 Approval Letter - ABECMA",
+    "url": "https://www.fda.gov/media/187332/download"
+   },
+   {
+    "approved": "We have approved your request received March 26, 2025, to supplement your Biologics License Application (BLA) submitted under section 351(a) of the Public Health Service Act for idecabtagene vicleucel to introduce a pouch (overwrap) on the final filled ide-cel drug product (DP) infusion bags 50, 250 and 500.",
+    "date": "2025-09-25",
+    "stn": "125736/491",
+    "title": "September 25, 2025 Approval Letter - ABECMA",
+    "url": "https://www.fda.gov/media/188959/download"
+   },
+   {
+    "approved": "We have approved your request received June 2, 2025, to supplement your Biologics License Application (BLA) submitted under section 351(a) of the Public Health Service Act for idecabtagene vicleucel to update the post-treatment safety monitoring information in the ABECMA United States Prescribing Information (USPI).",
+    "date": "2025-12-01",
+    "stn": "125736/518",
+    "title": "December 1, 2025 Approval Letter - ABECMA",
+    "url": "https://www.fda.gov/media/189980/download"
+   }
+  ],
+  "product_page": "https://www.fda.gov/vaccines-blood-biologics/abecma",
+  "stn": "125736"
+ },
+ "adstiladrin": {
+  "current_indication": "High-grade, Bacillus Calmette-Guerin (BCG) unresponsive non-muscle invasive bladder cancer",
+  "letters": [
+   {
+    "approved": "which is indicated for the treatment of adult patients with high-risk Bacillus Calmette-Guérin (BCG)-unresponsive non-muscle invasive bladder cancer (NMIBC) with carcinoma in situ (CIS) with or without papillary tumors.",
+    "date": "2022-12-16",
+    "stn": "125700/0",
+    "title": "December 16, 2022 Approval Letter - ADSTILADRIN",
+    "url": "https://www.fda.gov/media/164030/download"
+   },
+   {
+    "approved": "We have approved your request received December 18, 2023, to supplement your Biologics License Application (BLA) submitted under section 351(a) of the Public Health Service Act for nadofaragene firadenovec-vncg to extend the time that ADSTILADRIN drug product can be held in syringe prior to administration to 6 hours.",
+    "date": "2024-05-01",
+    "stn": "125700/46",
+    "title": "May 1, 2024 Approval Letter - ADSTILADRIN",
+    "url": "https://www.fda.gov/media/178247/download"
+   },
+   {
+    "approved": "We have approved your request received April 9, 2024, to supplement your Biologics License Application (BLA) submitted under section 351(a) of the Public Health Service Act for nadofaragene firadenovec-vncg to extend the hold time of thawed ADSTILADRIN to 7 days refrigerated at 2°C to 8°C and 24 hours at room temperature, and to include revised draft Prescribing Information labeling, including Structured Product Labeling (SPL), incorporating revised thawing instructions and storage times.",
+    "date": "2024-08-05",
+    "stn": "125700/90",
+    "title": "August 5, 2024 Approval Letter - ADSTILADRIN",
+    "url": "https://www.fda.gov/media/180756/download"
+   },
+   {
+    "approved": "We have approved your request received June 2, 2025, to supplement your Biologics License Application (BLA) submitted under section 351(a) of the Public Health Service Act for nadofaragene firadenovec-vncg to update the carton, vial and USPI labeling previously provided for Supplement 146.",
+    "date": "2025-10-09",
+    "stn": "125700/192",
+    "title": "October 9, 2025 Approval Letter - ADSTILADRIN",
+    "url": "https://www.fda.gov/media/189210/download"
+   },
+   {
+    "approved": null,
+    "date": "2026-03-23",
+    "stn": "125700/242",
+    "title": "March 23, 2026 Approval Letter - ADSTILADRIN",
+    "url": "https://www.fda.gov/media/191669/download"
+   }
+  ],
+  "product_page": "https://www.fda.gov/vaccines-blood-biologics/cellular-gene-therapy-products/adstiladrin",
+  "stn": "125700"
+ },
+ "amtagvi": {
+  "current_indication": "Treatment of adult patients with unresectable or metastatic melanoma previously treated with a PD-1 blocking antibody, and if BRAF V600 mutation positive, a BRAF inhibitor with or without a MEK inhibitor. This indication is approved under accelerated approval based on objective response rate (ORR). Continued approval for this indication may be contingent upon verification and description of clinical benefit in a confirmatory trial(s).",
+  "letters": [
+   {
+    "approved": "indicated for treatment of adult patients with unresectable or metastatic melanoma previously treated with a PD-1 blocking antibody, and if BRAF V600 mutation positive, a BRAF inhibitor with or without a MEK inhibitor.",
+    "date": "2024-02-16",
+    "stn": "125773/0",
+    "title": "February 16, 2024 Approval Letter - AMTAGVI",
+    "url": "https://www.fda.gov/media/176418/download"
+   }
+  ],
+  "product_page": "https://www.fda.gov/vaccines-blood-biologics/approved-blood-products/amtagvi",
+  "stn": "125773"
+ },
+ "aucatzyl": {
+  "current_indication": "For the treatment of adults with relapsed or refractory B-cell precursor acute lymphoblastic leukemia (ALL).",
+  "letters": [
+   {
+    "approved": "which is indicated for the treatment of adults with relapsed or refractory B- cell precursor acute lymphoblastic leukemia (ALL).",
+    "date": "2024-11-08",
+    "stn": "125813/0",
+    "title": "November 8, 2024 Approval Letter - AUCATZYL",
+    "url": "https://www.fda.gov/media/183464/download"
+   },
+   {
+    "approved": "We have approved your request received August 27, 2025, to supplement your Biologics License Application (BLA) submitted under section 351(a) of the Public Health Service Act for obecabtagene autoleucel (Aucatzyl) with a labeling update reflecting changes requested by the Agency on July 18, 2025, to revise Sections 2 (Dosage and Administration), 5 (Warnings and Precautions), Section 12.6 (Immunogenicity) and 17 (Patient Counseling Information) of the US Prescribing Information and Medication Guide.",
+    "date": "2026-02-26",
+    "stn": "125813/64",
+    "title": "February 26, 2026 Approval Letter - AUCATZYL",
+    "url": "https://www.fda.gov/media/191355/download"
+   }
+  ],
+  "product_page": "https://www.fda.gov/vaccines-blood-biologics/aucatzyl",
+  "stn": "125813"
+ },
+ "breyanzi": {
+  "current_indication": "BREYANZI is a CD19-directed genetically modified autologous T cell immunotherapy indicated for the treatment of:\nAdult patients with large B-cell lymphoma (LBCL), including diffuse large B-cell lymphoma (DLBCL) not otherwise specified (including DLBCL arising from indolent lymphoma), high-grade B-cell lymphoma, primary mediastinal large B-cell lymphoma, and follicular lymphoma grade 3B, who have:\nRefractory disease to first-line chemoimmunotherapy or relapse within 12 months of first-line chemoimmunotherapy; or\nRefractory disease to first-line chemoimmunotherapy or relapse after first-line chemoimmunotherapy and are not eligible for hematopoietic stem cell transplantation (HSCT) due to comorbidities or age; or\nRelapsed or refractory disease after 2 or more lines of systemic therapy.\nLimitations of Use: BREYANZI is not indicated for the treatment of patients with primary central nervous system lymphoma.\nAdult patients with relapsed or refractory chronic lymphocytic leukemia (CLL) or small lymphocytic lymphoma (SLL) who have received at least 2 prior lines of therapy, including a Bruton tyrosine kinase (BTK) inhibitor and a B-cell lymphoma 2 (BCL-2) inhibitor. This indication is approved under accelerated approval based on response rate and duration of response. Continued approval for this indication may be contingent upon verification and description of clinical benefit in confirmatory trial(s).\nAdult patients with relapsed or refractory follicular lymphoma (FL) who have received 2 or more prior lines of systemic therapy.\nAdult patients with relapsed or refractory mantle cell lymphoma (MCL) who have received at least 2 prior lines of systemic therapy, including a Bruton tyrosine kinase (BTK) inhibitor.\nAdult patients with relapsed or refractory marginal zone lymphoma (MZL) who have received at least 2 prior lines of systemic therapy.",
+  "letters": [
+   {
+    "approved": "which is indicated for the treatment of adult patients with relapsed or refractory large B-cell lymphoma after two or more lines of systemic therapy, including diffuse large B cell lymphoma (DLBCL) not otherwise specified (including DLBCL arising from indolent lymphoma), high-grade B-cell lymphoma, primary mediastinal large B-cell lymphoma, and follicular lymphoma grade 3B.",
+    "date": "2021-02-05",
+    "stn": "125714/0",
+    "title": "February 5, 2021 Approval Letter - BREYANZI",
+    "url": "https://www.fda.gov/media/145712/download"
+   },
+   {
+    "approved": "We have approved your request received December 23, 2021, to supplement your Biologics License Application (BLA) submitted under section 351(a) of the Public Health Service Act for lisocabtagene maraleucel, to support two new indications for the treatment of adult patients with large B-cell lymphoma (LBCL), including diffuse large B- cell lymphoma (DLBCL) not otherwise specified (including DLBCL arising from indolent lymphoma), high-grade B-cell lymphoma, primary mediastinal large B-cell lymphoma, and follicular lymphoma grade 3B, who have: • refractory disease to first-line chemoimmunotherapy or relapse within 12 months of first-line chemoimmunotherapy; or • refractory disease to first-line chemoimmunotherapy or relapse after first-line chemoimmunotherapy and are not eligible for hematopoietic stem cell transplantation (HSCT) due to comorbidities or age.",
+    "date": "2022-06-24",
+    "stn": "125714/90",
+    "title": "June 24, 2022 Approval Letter - BREYANZI",
+    "url": "https://www.fda.gov/media/159473/download"
+   },
+   {
+    "approved": "We have approved your request received September 13, 2023, to supplement your Biologics License Application (BLA) submitted under section 351(a) of the Public Health Service Act for lisocabtagene maraleucel, to support a new indication in relapsed/ refractory chronic lymphocytic leukemia or small lymphocytic lymphoma in patients who have received at least two prior lines of therapy including a Bruton’s tyrosine kinase (BTK) inhibitor and a B-cell lymphoma-2 (BCL-2) inhibitor, according to the regulations for accelerated approval, 21 CFR 601.41.",
+    "date": "2024-03-21",
+    "stn": "125714/205",
+    "title": "March 21, 2024 Approval Letter - BREYANZI",
+    "url": "https://www.fda.gov/media/177113/download"
+   },
+   {
+    "approved": "We have approved your request received November 22, 2023, to supplement your Biologics License Application (BLA) submitted under section 351(a) of the Public Health Service Act for lisocabtagene maraleucel, to add a new indication for the treatment of adult patients with relapsed or refractory follicular lymphoma (FL) who have received two or more prior lines of systemic therapy, according to the regulations for accelerated approval, 21 CFR 601.41.",
+    "date": "2024-05-15",
+    "stn": "125714/225",
+    "title": "May 15, 2024 Approval Letter - BREYANZI",
+    "url": "https://www.fda.gov/media/178659/download"
+   },
+   {
+    "approved": "We have approved your request received November 30, 2023, to supplement your Biologics License Application (BLA) submitted under section 351(a) of the Public Health Service Act for lisocabtagene maraleucel to add a new indication for the treatment of adult patients with relapsed or refractory mantle cell lymphoma (MCL) who have received at least two prior lines of systemic therapy, including a Bruton tyrosine kinase (BTK) inhibitor.",
+    "date": "2024-05-30",
+    "stn": "125714/227",
+    "title": "May 30, 2024 Approval Letter - BREYANZI",
+    "url": "https://www.fda.gov/media/178992/download"
+   },
+   {
+    "approved": "We have approved your request received March 21, 2025 to supplement your Biologics License Application (BLA) submitted under section 351(a) of the Public Health Service Act for lisocabtagene maraleucel (BREYANZI) for proposed modifications to the approved BREYANZI risk evaluation and mitigation strategy (REMS) to eliminate the REMS, and to revise Sections 2 (Dosage and Administration), 5 (Warnings and Precautions), 17 (Patient Counseling Information) of the US Prescribing Information and Medication Guide, to align with REMS elimination and streamline monitoring for patients.",
+    "date": "2025-06-26",
+    "stn": "125714/591",
+    "title": "June 26, 2025 REMS Approval Letter - BREYANZI",
+    "url": "https://www.fda.gov/media/187950/download"
+   },
+   {
+    "approved": "We have approved your request received June 5, 2025, to supplement your Biologics License Application (BLA) submitted under section 351(a) of the Public Health Service Act for lisocabtagene maraleucel, to add a new indication for the treatment of adult patients with relapsed or refractory marginal zone lymphoma (MZL) who have received at least 2 prior lines of systemic therapy, and to update the harmonized Drug Product Component Specification for and .",
+    "date": "2025-12-04",
+    "stn": "125714/644",
+    "title": "December 4, 2025 Approval Letter - BREYANZI",
+    "url": "https://www.fda.gov/media/190001/download"
+   },
+   {
+    "approved": "We have approved your request received August 21, 2025, to supplement your Biologics License Application (BLA) submitted under section 351(a) of the Public Health Service Act for lisocabtagene maraleucel, to fulfill the BL 125714/225 accelerated approval required study, final milestone, and to provide evidence of effectiveness necessary to support the conversion from an accelerated approval to a traditional approval of lisocabtagene maraleucel for the treatment of adult patients with relapsed or refractory follicular lymphoma (FL) who have received two or more prior lines of systemic therapy.",
+    "date": "2026-02-20",
+    "stn": "125714/703",
+    "title": "February 20, 2026 Approval Letter - BREYANZI",
+    "url": "https://www.fda.gov/media/191255/download"
+   }
+  ],
+  "product_page": "https://www.fda.gov/vaccines-blood-biologics/cellular-gene-therapy-products/breyanzi",
+  "stn": "125714"
+ },
+ "carvykti": {
+  "current_indication": "Treatment of adult patients with relapsed or refractory multiple myeloma who have received at least 1 prior line of therapy, including a proteasome inhibitor and an immunomodulatory agent, and are refractory to lenalidomide.",
+  "letters": [
+   {
+    "approved": "indicated for the treatment of adult patients with relapsed or refractory multiple myeloma after four or more prior lines of therapy, including a proteasome inhibitor, an immunomodulatory agent, and an anti-CD38 monoclonal antibody.",
+    "date": "2022-02-28",
+    "stn": "125746/0",
+    "title": "February 28, 2022 Approval Letter - CARVYKTI",
+    "url": "https://www.fda.gov/media/156572/download"
+   },
+   {
+    "approved": "We have approved your request received August 23, 2022, to supplement your Biologics License Application (BLA) submitted under section 351(a) of the Public Health Service Act for ciltacabtagene autoleucel [CARVYKTI] to revise Section 5 (Warnings and Precautions) and Section 6 (Adverse Reactions) of the US Prescribing Information based on additional safety information.",
+    "date": "2023-02-22",
+    "stn": "125746/49",
+    "title": "February 22, 2023 Approval Letter - CARVYKTI",
+    "url": "https://www.fda.gov/media/165633/download"
+   },
+   {
+    "approved": "We have approved your request received February 22, 2023, to supplement your Biologics License Application (BLA) submitted under section 351(a) of the Public Health Service Act for ciltacabtagene autoleucel to revise Boxed Warning, Section 5 (Warnings and Precautions), Section 6 (Adverse Reactions), and Section 14 (Clinical Studies) of the U.S.",
+    "date": "2023-12-21",
+    "stn": "125746/57",
+    "title": "December 21, 2023 Approval Letter - CARVYKTI",
+    "url": "https://www.fda.gov/media/175070/download"
+   },
+   {
+    "approved": "We have approved your request received June 6, 2023, to supplement your Biologics License Application (BLA) submitted under section 351(a) of the Public Health Service Act for ciltacabtagene autoleucel, to extend the indication based on the results of the CARTITUDE-4 clinical trial (NCT04181827).",
+    "date": "2024-04-05",
+    "stn": "125746/74",
+    "title": "April 5, 2024 Approval Letter - CARVYKTI",
+    "url": "https://www.fda.gov/media/177564/download"
+   },
+   {
+    "approved": "We have approved your request received March 21, 2025, to supplement your Biologics License Application (BLA) submitted under section 351(a) of the Public Health Service Act for ciltacabtagene autoleucel [CARVYKTI], for proposed modifications to the approved CARVYKTI risk evaluation and mitigation strategy (REMS) to eliminate the REMS, and to revise Sections 2 (Dosage and Administration), 5 (Warnings and Precautions), 17 (Patient Counseling Information) of the US Prescribing Information and Medication Guide, to align with REMS elimination and streamline monitoring for patients.",
+    "date": "2025-06-26",
+    "stn": "125746/277",
+    "title": "June 26, 2025 Approval Letter - CARVYKTI",
+    "url": "https://www.fda.gov/media/187328/download"
+   },
+   {
+    "approved": "We have approved your request received December 13, 2024, to supplement your Biologics License Application (BLA) submitted under section 351(a) of the Public Health Service Act for ciltacabtagene autoleucel to update the US Prescribing Information (USPI) to include results from a protocol-specified second interim analysis from CARTITUDE-4.",
+    "date": "2025-10-10",
+    "stn": "125746/249",
+    "title": "October 10, 2025 Approval Letter - CARVYKTI",
+    "url": "https://www.fda.gov/media/189221/download"
+   }
+  ],
+  "product_page": "https://www.fda.gov/vaccines-blood-biologics/cellular-gene-therapy-products/carvykti",
+  "stn": "125746"
+ },
+ "imlygic": {
+  "current_indication": "For the local treatment of unresectable cutaneous, subcutaneous, and nodal lesions in patients with melanoma recurrent after initial surgery.",
+  "letters": [
+   {
+    "approved": "We have approved your request submitted June 7, 2021, and received June 8, 2021, to supplement your Biologics License Application (BLA) under section 351(a) of the Public Health Service Act for talimogene laherparepvec to update the guidance on the time required to complete thaw of frozen talimogene laherparepvec final drug product.",
+    "date": "2021-12-08",
+    "stn": "125518/507",
+    "title": "December 8, 2021 Approval Letter - IMLYGIC",
+    "url": "https://www.fda.gov/media/154750/download"
+   },
+   {
+    "approved": "We have approved your request received December 13, 2021, to supplement your Biologics License Application (BLA) submitted under section 351(a) of the Public Health Service Act for Talimogene laherparepvec (IMLYGIC), to add the risk of hepatic hemorrhage with transcutaneous intrahepatic route of administration to the Warnings & Precautions section of the IMLYGIC U.S.",
+    "date": "2022-06-14",
+    "stn": "125518/528",
+    "title": "June 14, 2022 Approval Letter - IMLYGIC",
+    "url": "https://www.fda.gov/media/159664/download"
+   },
+   {
+    "approved": "We have approved your request received December 13, 2021, to supplement your Biologics License Application (BLA) submitted under section 351(a) of the Public Health Service Act for Talimogene laherparepvec (IMLYGIC), to add the risk of hepatic hemorrhage with transcutaneous intrahepatic route of administration to the Warnings & Precautions section of the IMLYGIC U.S.",
+    "date": "2022-06-30",
+    "stn": "125518/528",
+    "title": "June 30, 2022 Approval Letter (Replacement) - IMLYGIC",
+    "url": "https://www.fda.gov/media/159665/download"
+   },
+   {
+    "approved": "We have approved your request received August 12, 2022, to supplement your Biologics License Application (BLA) submitted under section 351(a) of the Public Health Service Act for talimogene laherparepvec (IMLYGIC) to update the US Prescribing Information (USPI) Section 5.2 Herpetic Infection, Section 6.2 Postmarketing Experience, and Medication Guide (MG) Section What are possible side effects of IMLYGIC?, reflecting herpetic infection, including disseminated herpetic infection, as an adverse drug reaction with talimogene laherparepvec administration.",
+    "date": "2023-02-10",
+    "stn": "125518/551",
+    "title": "February 10, 2023 Approval Letter - IMLYGIC",
+    "url": "https://www.fda.gov/media/165431/download"
+   }
+  ],
+  "product_page": "https://www.fda.gov/vaccines-blood-biologics/cellular-gene-therapy-products/imlygic",
+  "stn": "125518"
+ },
+ "kymriah": {
+  "current_indication": "KYMRIAH is a CD19-directed genetically modified autologous T-cell immunotherapy indicated for the treatment of:\nPatients up to 25 years of age with B-cell precursor acute lymphoblastic leukemia (ALL) that is refractory or in second or later relapse.\nAdult patients with relapsed or refractory (r/r) large B-cell lymphoma after two or more lines of systemic therapy, including diffuse large B-cell lymphoma (DLBCL) not otherwise specified, high grade B-cell lymphoma and DLBCL arising from follicular lymphoma.\nLimitations of Use: KYMRIAH is not indicated for treatment of patients with primary central nervous system lymphoma.\nAdult patients with relapsed or refractory follicular lymphoma (FL) after two or more lines of systemic therapy. This indication is approved under accelerated approval based on response rate and duration of response. Continued approval for this indication may be contingent upon verification and description of clinical benefit in confirmatory trial(s).",
+  "letters": [
+   {
+    "approved": "indicated for the treatment of patients up to 25 years of age with B- cell precursor acute lymphoblastic leukemia (ALL) that is refractory or in second or later relapse.",
+    "date": "2017-08-30",
+    "stn": "125646/0",
+    "title": "August 30, 2017 Approval Letter - KYMRIAH",
+    "url": "https://www.fda.gov/media/106989/download"
+   },
+   {
+    "approved": "We have approved your request dated October 27, 2017, to supplement your Biologics License Application (BLA) submitted under section 351(a) of the Public Health Service Act (42 U.S.C. 262) for tisagenlecleucel to add a new indication for the treatment of adult patients with relapsed or refractory (r/r) large B-cell lymphoma after two or more lines of systemic therapy including diffuse large B-cell lymphoma (DLBCL) not otherwise specified, high grade B-cell lymphoma and DLBCL arising from follicular lymphoma.",
+    "date": "2018-05-01",
+    "stn": "125646/76",
+    "title": "May 1, 2018 Approval Letter - KYMRIAH",
+    "url": "https://www.fda.gov/media/112803/download"
+   },
+   {
+    "approved": "We have approved your request submitted and received on December 11, 2020, to supplement your Biologics License Application (BLA) under section 351(a) of the Public Health Service Act for tisagenlecleucel to update the safety sections of the U.S. prescribing information (USPI), and modify the Risk Evaluation and Mitigation Strategies (REMS), based on updated data from studies CCTL019B2202 (B2202) and CCTL019C2201 (C2201).",
+    "date": "2021-06-11",
+    "stn": "125646/429",
+    "title": "June 11, 2021 Approval Letter - KYMRIAH",
+    "url": "https://www.fda.gov/media/150087/download"
+   },
+   {
+    "approved": "We have approved your request received August 27, 2021, to supplement your Biologics License Application (BLA) submitted under section 351(a) of the Public Health Service Act for tisagenlecleucel, to add a new indication for the treatment of adult patients with relapsed or refractory (r/r) follicular lymphoma (FL) after two or more lines of systemic therapy, and to include a major modification to the approved Risk Evaluation and Mitigation Strategy (REMS), according to [21 CFR 601.41].",
+    "date": "2022-05-27",
+    "stn": "125646/663",
+    "title": "May 27, 2022 Approval Letter - KYMRIAH",
+    "url": "https://www.fda.gov/media/158835/download"
+   },
+   {
+    "approved": "We have approved your request submitted and received on February 22, 2024, to supplement your Biologics License Application (BLA) submitted under section 351(a) of the Public Health Service Act for tisagenlecleucel (KYMRIAH) to update the following sections of the package insert to include new safety information on the risk of T cell malignancies following BCMA- and CD19-directed genetically modified autologous T cell immunotherapies: Boxed Warning, Warnings and Precautions, Postmarketing Experience, Patient Counseling Information and Medication Guide.",
+    "date": "2024-04-12",
+    "stn": "125646/854",
+    "title": "April 12, 2024 Approval Letter - KYMRIAH",
+    "url": "https://www.fda.gov/media/178030/download"
+   },
+   {
+    "approved": "We have approved your request received March 25, 2024, to supplement your Biologics License Application (BLA) submitted under section 351(a) of the Public Health Service Act for tisagenlecleucel to include a major modification to the approved Risk Evaluation and Mitigation Strategy (REMS).",
+    "date": "2024-06-13",
+    "stn": "125646/860",
+    "title": "June 13, 2024 Approval Letter - KYMRIAH",
+    "url": "https://www.fda.gov/media/179659/download"
+   },
+   {
+    "approved": "We have approved your request received July 17, 2024, to supplement your Biologics License Application (BLA) submitted under section 351(a) of the Public Health Service Act for tisagenlecleucel to include a minor modification to the approved Risk Evaluation and Mitigation Strategy (REMS).",
+    "date": "2024-08-16",
+    "stn": "125646/902",
+    "title": "August 16, 2024 Approval Letter - KYMRIAH",
+    "url": "https://www.fda.gov/media/181491/download"
+   },
+   {
+    "approved": "We have approved your request received March 21, 2025 to supplement your Biologics License Application (BLA) submitted under section 351(a) of the Public Health Service Act for tisagenlecleucel [KYMRIAH], for proposed modifications to the approved KYMRIAH risk evaluation and mitigation strategy (REMS) to eliminate the REMS, and to revise Sections 2 (Dosage and Administration), 5 (Warnings and Precautions), 17 (Patient Counseling Information) of the US Prescribing Information and Medication Guide, to align with REMS elimination and streamline monitoring for patients.",
+    "date": "2025-06-26",
+    "stn": "125646/984",
+    "title": "June 26, 2025 Approval Letter - KYMRIAH",
+    "url": "https://www.fda.gov/media/187395/download"
+   }
+  ],
+  "product_page": "https://www.fda.gov/vaccines-blood-biologics/cellular-gene-therapy-products/kymriah",
+  "stn": "125646"
+ },
+ "omisirge": {
+  "current_indication": null,
+  "letters": [
+   {
+    "approved": "which is indicated for use in adults and pediatric patients 12 years and older with hematologic malignancies who are planned for umbilical cord blood transplantation following myeloablative conditioning to reduce the time to neutrophil recovery and the incidence of infection.",
+    "date": "2023-04-17",
+    "stn": "125738/0",
+    "title": "April 17, 2023 Approval Letter - OMISIRGE",
+    "url": "https://www.fda.gov/media/167203/download"
+   },
+   {
+    "approved": null,
+    "date": "2025-12-05",
+    "stn": null,
+    "title": "December 5, 2025 Approval Letter - OMISIRGE",
+    "url": "https://www.fda.gov/media/190056/download"
+   },
+   {
+    "approved": "We have approved your request received August 15, 2025, to supplement your Biologics License Application (BLA) submitted under section 351(a) of the Public Health Service Act for omidubicel-onlv to remove the “do not open until thaw” instruction from the Package Insert and cassette labeling.",
+    "date": "2026-02-11",
+    "stn": "125738/78",
+    "title": "February 11, 2026 Approval Letter - OMISIRGE",
+    "url": "https://www.fda.gov/media/191086/download"
+   }
+  ],
+  "product_page": "https://www.fda.gov/vaccines-blood-biologics/omisirge",
+  "stn": "125738"
+ },
+ "provenge": {
+  "current_indication": "For the treatment of asymptomatic or minimally symptomatic metastatic castrate resistant (hormone refractory) prostate cancer.",
+  "letters": [],
+  "product_page": "https://www.fda.gov/vaccines-blood-biologics/cellular-gene-therapy-products/provenge-sipuleucel-t",
+  "stn": "125197"
+ },
+ "tecartus": {
+  "current_indication": "TECARTUS is indicated for the treatment of:\nAdult patients with relapsed or refractory mantle cell lymphoma (MCL).\nAdult patients with relapsed or refractory B-cell precursor acute lymphoblastic leukemia (ALL).",
+  "letters": [
+   {
+    "approved": "indicated for the treatment of adult patients with relapsed/refractory mantle cell lymphoma (MCL).",
+    "date": "2020-07-24",
+    "stn": "125703/0",
+    "title": "July 24, 2020 Approval Letter - TECARTUS",
+    "url": "https://www.fda.gov/media/140415/download"
+   },
+   {
+    "approved": "We have approved your request submitted August 25, 2020, received August 26, 2020, to supplement your Biologics License Application (BLA) under section 351(a) of the Public Health Service Act for brexucabtagene autoleucel to update Section 5.5 (Serious Infections) of the Prescribing Information for consistency with the KTE-X19 Company Core Data Sheet based on a review of opportunistic infections as part of your ongoing pharmacovigilance procedures.",
+    "date": "2021-02-24",
+    "stn": "125703/18",
+    "title": "February 24, 2021 Approval Letter - TECARTUS",
+    "url": "https://www.fda.gov/media/146253/download"
+   },
+   {
+    "approved": "We have approved your request submitted March 31, 2021, received April 1, 2021, to supplement your Biologics License Application (BLA) under section 351(a) of the Public Health Service Act for brexucabtagene autoleucel to add a new indication for adult patients with relapsed or refractory (r/r) B-cell precursor acute lymphoblastic leukemia (ALL).",
+    "date": "2021-10-01",
+    "stn": "125703/91",
+    "title": "October 1, 2021 Approval Letter - TECARTUS",
+    "url": "https://www.fda.gov/media/152696/download"
+   },
+   {
+    "approved": "We have approved your request received June 12, 2023, to supplement your Biologics License Application (BLA) submitted under section 351(a) of the Public Health Service Act for brexucabtagene autoleucel to revise the TECARTUS Package Insert by including “Infusion Related Reaction (IRR)” as an adverse reaction to the Postmarketing Experience section.",
+    "date": "2023-12-11",
+    "stn": "125703/241",
+    "title": "December 11, 2023 Approval Letter - TECARTUS",
+    "url": "https://www.fda.gov/media/174695/download"
+   },
+   {
+    "approved": "We have approved your request submitted and received February 16, 2024, to supplement your Biologics License Application (BLA) submitted under section 351(a) of the Public Health Service Act for brexucabtagene autoleucel (TECARTUS) to update the following sections of the package insert to include new safety information on the risk of T cell malignancies s following BCMA- and CD19-directed genetically modified autologous T cell immunotherapies: Boxed Warning, Warnings and Precautions, Postmarketing Experience, Patient Counseling Information and Medication Guide.",
+    "date": "2024-04-12",
+    "stn": "125703/361",
+    "title": "April 12, 2024 Approval Letter - TECARTUS",
+    "url": "https://www.fda.gov/media/178072/download"
+   },
+   {
+    "approved": "We have approved your request received March 26, 2024, to supplement your Biologics License Application (BLA) submitted under section 351(a) of the Public Health Service Act for brexucabtagene autoleucel to revise the TECARTUS prescribing information label in Section 2.2 Administration, Section 5.3 Warnings and Precautions: YESCARTA and TECARTUS REMS, and Section 17 Patient Counseling Information.",
+    "date": "2024-06-12",
+    "stn": "125703/363",
+    "title": "June 12, 2024 Approval Letter - TECARTUS",
+    "url": "https://www.fda.gov/media/179361/download"
+   },
+   {
+    "approved": "We have approved your request received March 25, 2024, to supplement your Biologics License Application (BLA) submitted under section 351(a) of the Public Health Service Act for axicabtagene ciloleucel (YESCARTA) and to include a major modification to the approved Risk Evaluation and Mitigation Strategy (REMS).",
+    "date": "2024-06-12",
+    "stn": "125643/645",
+    "title": "June 12, 2024 REMS Major Modification Approval Letter - TECARTUS",
+    "url": "https://www.fda.gov/media/179363/download"
+   },
+   {
+    "approved": "We have approved your request received March 21, 2025 to supplement your Biologics License Application (BLA) submitted under section 351(a) of the Public Health Service Act for axicabtagene ciloleucel (YESCARTA) and brexucabtagene autoleucel (TECARTUS), for proposed modifications to the approved YESCARTA and TECARTUS risk evaluation and mitigation strategy (REMS) to eliminate the REMS.",
+    "date": "2025-06-26",
+    "stn": "125643/724",
+    "title": "June 26, 2025 REMS Elimination Approval Letter – TECARTUS",
+    "url": "https://www.fda.gov/media/187345/download"
+   },
+   {
+    "approved": "We have approved your request received March 21, 2025, to supplement your Biologics License Application (BLA) submitted under section 351(a) of the Public Health Service Act for brexucabtagene autoleucel to remove references to Risk Evaluation and Mitigation Strategies (REMS) from the United States Prescribing Information (USPI) and to revise Sections 2 (Dosage and Administration), 5 (Warnings and Precautions), 17 (Patient Counseling Information) of the US Prescribing Information and Medication Guide, to align with REMS elimination and streamline monitoring for patients.",
+    "date": "2025-06-26",
+    "stn": "125703/433",
+    "title": "June 26, 2025 Approval Letter - TECARTUS",
+    "url": "https://www.fda.gov/media/187337/download"
+   },
+   {
+    "approved": "We have approved your request received April 24, 2025, to supplement your Biologics License Application (BLA) submitted under section 351(a) of the Public Health Service Act for brexucabtagene autoleucel (brexu-cel; Tecartus) to include an optional short- term storage of Tecartus commercial product at -80°C ± 10°C for a period of up to 90 days at authorized treatment centers (ATCs) and the product must be discarded after the product reaches its labeled expiration date of 12 months at ≤ −150°C or 90 days at −80°C, whichever occurs first..",
+    "date": "2025-10-21",
+    "stn": "125703/437",
+    "title": "October 21, 2025 Approval Letter - TECARTUS",
+    "url": "https://www.fda.gov/media/189363/download"
+   },
+   {
+    "approved": "We have approved your request received September 30, 2025, to supplement your Biologics License Application (BLA) submitted under section 351(a) of the Public Health Service Act for brexucabtagene autoleucel to include the completed accelerated approval required study (ZUMA-2) final report for PMR #2 in the approval letter issued on July 24, 2020 for BLA STN 125703/0 to convert from an accelerated to a traditional approval for the treatment of adult patients with relapsed or refractory mantle cell lymphoma (MCL) with revisions to sections 1 INDICATIONS AND USAGE, 2 DOSAGE AND ADMINISTRATION, 5 WARNINGS AND PRECAUTIONS, 6 ADVERSE REACTIONS, 12 CLINICAL PHARMACOLOGY, 14 CLINICAL STUDIES and MEDICATION GUIDE in the prescribing information label.",
+    "date": "2026-04-01",
+    "stn": "125703/464",
+    "title": "April 1, 2026 Approval Letter - TECARTUS",
+    "url": "https://www.fda.gov/media/191807/download"
+   },
+   {
+    "approved": "We have approved your request received December 19, 2025, to supplement your Biologics License Application (BLA) submitted under section 351(a) of the Public Health Service Act for brexucabtagene autoleucel (brexu-cel; Tecartus) for long-term storage of Tecartus drug product at less than or equal to -120°C during the 12-month shelf-life period at authorized treatment centers (ATCs), with a single transfer allowed from vapor phase of liquid nitrogen (≤-150°C) to ≤-120°C mechanical freezer storage.",
+    "date": "2026-06-16",
+    "stn": "125703/481",
+    "title": "June 16, 2026 Approval Letter - TECARTUS",
+    "url": "https://www.fda.gov/media/193166/download"
+   }
+  ],
+  "product_page": "https://www.fda.gov/vaccines-blood-biologics/cellular-gene-therapy-products/tecartus",
+  "stn": "125703"
+ },
+ "tecelra": {
+  "current_indication": "Treatment of adults and pediatric patients 12 years of age and older with unresectable or metastatic synovial sarcoma who have received prior chemotherapy, are HLAA* 02:01P, -A*02:02P, -A*02:03P, or -A*02:06P positive and whose tumor expresses the MAGEA4 antigen as determined by FDA-approved or cleared companion diagnostic devices.",
+  "letters": [
+   {
+    "approved": "which is indicated for treatment of adults with unresectable or metastatic synovial sarcoma who have received prior chemotherapy, are HLA-A*02:01P, - A*02:02P, -A*02:03P, or -A*02:06P positive and whose tumor expresses the MAGE-A4 antigen as determined by FDA-approved or cleared companion diagnostic devices.",
+    "date": "2024-08-01",
+    "stn": "125789/0",
+    "title": "August 1, 2024 Approval Letter - TECELRA",
+    "url": "https://www.fda.gov/media/180568/download"
+   },
+   {
+    "approved": "We have approved your request received December 19, 2025, to supplement your Biologics License Application (BLA) submitted under section 351(a) of the Public Health Service Act for afamitresgene autoleucel to fulfill the BLA 125789/0 accelerated approval required study, final milestone, and to provide evidence of effectiveness necessary to support the conversion from an accelerated approval to a traditional approval of afamitresgene autoleucel for the treatment of adult patients with unresectable or metastatic synovial sarcoma who have received prior chemotherapy therapy, are HLA-A*02:01P, -A*02:02P, -A*02:03P, or -A*02:06P positive, and whose tumor expresses the MAGE-A4 antigen as detected by an FDA-approved or cleared companion diagnostic device.",
+    "date": "2026-06-17",
+    "stn": "125789/136",
+    "title": "June 17, 2026 Approval Letter - TECELRA",
+    "url": "https://www.fda.gov/media/193220/download"
+   }
+  ],
+  "product_page": "https://www.fda.gov/vaccines-blood-biologics/cellular-gene-therapy-products/tecelra",
+  "stn": "125789"
+ },
+ "tregzi": {
+  "current_indication": "For use in matched donor hematopoietic stem cell transplantation with myeloablative preparative regimen, for hematopoietic and immunologic reconstitution and to improve chronic graft-versus-host disease (cGVHD)-free survival, in the treatment of adults with hematological malignancies",
+  "letters": [
+   {
+    "approved": "which is indicated for use in matched donor hematopoietic stem cell transplantation with myeloablative preparative regimen, for hematopoietic and immunologic reconstitution and to improve chronic graft-versus- host disease (cGVHD)-free survival, in the treatment of adults with hematological malignancies.",
+    "date": "2026-07-01",
+    "stn": "125868/0",
+    "title": "July 1, 2026 Approval Letter - TREGZI",
+    "url": "https://www.fda.gov/media/193424/download"
+   }
+  ],
+  "product_page": "https://www.fda.gov/vaccines-blood-biologics/tregzi",
+  "stn": "125868"
+ },
+ "yescarta": {
+  "current_indication": "For the treatment of adult patients with large B-cell lymphoma that is refractory to first-line chemoimmunotherapy or that relapses within 12 months of first-line chemoimmunotherapy; adult patients with relapsed or refractory large B-cell lymphoma after two or more lines of systemic therapy, including diffuse large B-cell lymphoma (DLBCL) not otherwise specified, primary mediastinal large B-cell lymphoma, high grade B-cell lymphoma, and DLBCL arising from follicular lymphoma; adult patients with relapsed or refractory follicular lymphoma (FL) after two or more lines of systemic therapy. This indication is approved under accelerated approval based on response rate. Continued approval for this indication may be contingent upon verification and description of clinical benefit in confirmatory trial(s).",
+  "letters": [
+   {
+    "approved": "which is indicated for the treatment of adult patients with relapsed or refractory large B-cell lymphoma after two or more lines of systemic therapy, including diffuse large B-cell lymphoma (DLBCL) not otherwise specified, primary mediastinal large B-cell lymphoma, high grade B-cell lymphoma, and DLBCL arising from follicular lymphoma.",
+    "date": "2017-10-18",
+    "stn": "125643/0",
+    "title": "October 18, 2017 Approval Letter - YESCARTA",
+    "url": "https://www.fda.gov/media/108458/download"
+   },
+   {
+    "approved": "We have approved your request submitted November 22, 2019, received November 25, 2019, to supplement your Biologics License Application (BLA) under section 351(a) of the Public Health Service Act for axicabtagene ciloleucel to update the safety information in the US Package Insert (USPI).",
+    "date": "2020-05-18",
+    "stn": "125643/156",
+    "title": "May 18, 2020 Approval Letter - YESCARTA",
+    "url": "https://www.fda.gov/media/138391/download"
+   },
+   {
+    "approved": "We have approved your request submitted September 3, 2020, received September 4, 2020, to supplement your Biologics License Application (BLA) under section 351(a) of the Public Health Service Act for axicabtagene ciloleucel to include a new indication for adult patients with relapsed or refractory follicular lymphoma after two or more lines of systemic therapy, according to the regulations for accelerated approval [21 CFR 601.41].",
+    "date": "2021-04-02",
+    "stn": "125643/248",
+    "title": "April 2, 2021 Approval Letter - YESCARTA",
+    "url": "https://www.fda.gov/media/148510/download"
+   },
+   {
+    "approved": "We have approved your request submitted June 24, 2020, received June 25, 2020, to supplement your Biologics License Application (BLA) under section 351(a) of the Public Health Service Act for axicabtagene ciloleucel to update the existing United States Prescribing Information (USPI) for YESCARTA with safety results from the Phase 2 Safety Management Cohort 4 from Study ZUMA-1, which assessed the effect of earlier intervention with corticosteroids and/or tocilizumab on the incidence and severity of CRS and neurologic events.",
+    "date": "2021-04-22",
+    "stn": "125643/231",
+    "title": "April 22, 2021 Approval Letter - YESCARTA",
+    "url": "https://www.fda.gov/media/148386/download"
+   },
+   {
+    "approved": "We have approved your request submitted July 23, 2021, received July 26, 2021, to supplement your Biologics License Application (BLA) under section 351(a) of the Public Health Service Act for axicabtagene ciloleucel, to update the U.S.",
+    "date": "2022-01-25",
+    "stn": "125643/362",
+    "title": "January 25, 2022 Approval Letter - YESCARTA",
+    "url": "https://www.fda.gov/media/155736/download"
+   },
+   {
+    "approved": "We have approved your request received September 30, 2021, to supplement your Biologics License Application (BLA) submitted under section 351(a) of the Public Health Service Act for axicabtagene ciloleucel to add a new indication for the treatment of adult patients with large B-cell lymphoma that is refractory to first-line chemoimmunotherapy or that relapses within 12 months of first-line chemoimmunotherapy.",
+    "date": "2022-04-01",
+    "stn": "125643/394",
+    "title": "April 1, 2022 Approval Letter - YESCARTA",
+    "url": "https://www.fda.gov/media/157539/download"
+   },
+   {
+    "approved": "We have approved your request received May 6, 2022, to supplement your Biologics License Application (BLA) submitted under section 351(a) of the Public Health Service Act for axicabtagene ciloleucel to update Section 6.3 Postmarketing Experience in the U.S.",
+    "date": "2022-11-02",
+    "stn": "125643/482",
+    "title": "November 2, 2022 Approval Letter - YESCARTA",
+    "url": "https://www.fda.gov/media/162956/download"
+   },
+   {
+    "approved": "We have approved your request received June 28, 2023 to supplement your Biologics License Application (BLA), submitted under section 351(a) of the Public Health Service Act for axicabtagene ciloleucel, to revise Section 14 CLINICAL STUDIES in the U.S.",
+    "date": "2023-12-21",
+    "stn": "125643/524",
+    "title": "December 21, 2023 Approval Letter - YESCARTA",
+    "url": "https://www.fda.gov/media/175122/download"
+   },
+   {
+    "approved": "We have approved your request received August 31, 2023, to supplement your Biologics License Application (BLA) submitted under section 351(a) of the Public Health Service Act for axicabtagene ciloleucel (YESCARTA), to revise Section 5.8 Secondary Malignancies and Section 6.3 Postmarketing Experience of the United States Prescribing Information label with changes made to be consistent with the Company Core Data Sheet v13.0 and v14.0 following a safety review of 2 infusion-related reactions.",
+    "date": "2024-03-01",
+    "stn": "125643/533",
+    "title": "March 1, 2024 Approval Letter - YESCARTA",
+    "url": "https://www.fda.gov/media/176802/download"
+   },
+   {
+    "approved": "We have approved your request submitted and received February 16, 2024, to supplement your Biologics License Application (BLA) submitted under section 351(a) of the Public Health Service Act for axicabtagene ciloleucel (YESCARTA) to update the following sections of the package insert to include new safety information on the risk of T cell malignancies following BCMA- and CD19-directed genetically modified autologous T cell immunotherapies: Boxed Warning, Warnings and Precautions, Postmarketing Experience, Patient Counseling Information and Medication Guide.",
+    "date": "2024-04-12",
+    "stn": "125643/640",
+    "title": "April 12, 2024 Approval Letter - YESCARTA",
+    "url": "https://www.fda.gov/media/178106/download"
+   },
+   {
+    "approved": "We have approved your request received March 26, 2024, to supplement your Biologics License Application (BLA) submitted under section 351(a) of the Public Health Service Act for axicabtagene ciloleucel to revise the YESCARTA prescribing information label in Section 2.2 Administration, Section 5.3 Warnings and Precautions: YESCARTA and TECARTUS REMS, and Section 17 Patient Counseling Information.",
+    "date": "2024-06-12",
+    "stn": "125643/646",
+    "title": "June 12, 2024 Approval Letter - YESCARTA",
+    "url": "https://www.fda.gov/media/179360/download"
+   },
+   {
+    "approved": "We have approved your request received March 25, 2024, to supplement your Biologics License Application (BLA) submitted under section 351(a) of the Public Health Service Act for axicabtagene ciloleucel (YESCARTA) and to include a major modification to the approved Risk Evaluation and Mitigation Strategy (REMS).",
+    "date": "2024-06-12",
+    "stn": "125643/645",
+    "title": "June 12, 2024 REMS Major Modification Approval Letter - YESCARTA",
+    "url": "https://www.fda.gov/media/179362/download"
+   },
+   {
+    "approved": "We have approved your request received March 21, 2025 to supplement your Biologics License Application (BLA) submitted under section 351(a) of the Public Health Service Act for axicabtagene ciloleucel (YESCARTA) and brexucabtagene autoleucel (TECARTUS), for proposed modifications to the approved YESCARTA and TECARTUS risk evaluation and mitigation strategy (REMS) to eliminate the REMS.",
+    "date": "2025-06-26",
+    "stn": "125643/724",
+    "title": "June 26, 2025 REMS Elimination Approval Letter – YESCARTA",
+    "url": "https://www.fda.gov/media/187346/download"
+   },
+   {
+    "approved": "We have approved your request received March 21, 2025, to supplement your Biologics License Application (BLA) submitted under section 351(a) of the Public Health Service Act for axicabtagene ciloleucel [YESCARTA] to remove references to Risk Evaluation and Mitigation Strategies (REMS) from the United States Prescribing Information (USPI) and to revise Sections 2 (Dosage and Administration), 5 (Warnings and Precautions), 17 (Patient Counseling Information) of the US Prescribing Information and Medication Guide, to align with REMS elimination and streamline monitoring for patients.",
+    "date": "2025-06-26",
+    "stn": "125643/725",
+    "title": "June 26, 2025 Approval Letter - YESCARTA",
+    "url": "https://www.fda.gov/media/187334/download"
+   },
+   {
+    "approved": "We have approved your request received April 24, 2025, to supplement your Biologics License Application (BLA) submitted under section 351(a) of the Public Health Service Act for axicabtagene ciloleucel (axi-cel; Yescarta) to include an optional one-time short- term storage of Yescarta commercial product at - 80°C ± 10°C for a period of up to 90 days at authorized treatment centers (ATCs) and the product must be discarded after the product reaches its labeled expiration date of 12 months at ≤ − 150°C or 90 days at − 80°C, whichever occurs first..",
+    "date": "2025-10-21",
+    "stn": "125643/733",
+    "title": "October 21, 2025 Approval Letter - YESCARTA",
+    "url": "https://www.fda.gov/media/189364/download"
+   },
+   {
+    "approved": "We have approved your request received August 6, 2025, to supplement your Biologics License Application (BLA) submitted under section 351(a) of the Public Health Service Act for axicabtagene ciloleucel.",
+    "date": "2026-02-05",
+    "stn": "125643/753",
+    "title": "February 5, 2026 Approval Letter - YESCARTA",
+    "url": "https://www.fda.gov/media/191091/download"
+   },
+   {
+    "approved": "We have approved your request received December 19, 2025, to supplement your Biologics License Application (BLA) submitted under section 351(a) of the Public Health Service Act for axicabtagene ciloleucel (axi-cel; Yescarta) for long-term storage of Yescarta drug product at less than or equal to -120°C during the 12-month shelf-life period at authorized treatment centers (ATCs), with a single transfer allowed from vapor phase of liquid nitrogen (≤-150°C) to ≤-120°C mechanical freezer storage.",
+    "date": "2026-06-15",
+    "stn": "125643/793",
+    "title": "June 15, 2026 Approval Letter - YESCARTA",
+    "url": "https://www.fda.gov/media/193159/download"
+   },
+   {
+    "approved": "We have approved your request received February 4, 2026, to supplement your Biologics License Application (BLA) submitted under section 351(a) of the Public Health Service Act for axicabtagene ciloleucel [YESCARTA] to include revisions to the YESCARTA label in Section 5 WARNINGS AND PRECAUTIONS and Section 6 ADVERSE REACTIONS for the increased risk of cerebral edema in patients with primary mediastinal B-cell lymphoma.",
+    "date": "2026-08-06",
+    "stn": "125643/802",
+    "title": "August 6, 2026 Approval Letter - YESCARTA",
+    "url": "https://www.fda.gov/media/194133/download"
+   }
+  ],
+  "product_page": "https://www.fda.gov/vaccines-blood-biologics/cellular-gene-therapy-products/yescarta",
+  "stn": "125643"
+ }
+}
