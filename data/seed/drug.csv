@@ -1,0 +1,258 @@
+drug_id,generic_name,brand_name,pharmaceutical_class,pharmaceutical_subclass,route,is_cytotoxic,molecule_type
+mustargen,mechlorethamine,Mustargen,Alkylating agent,Nitrogen mustard,IV,1,Small molecule
+cytoxan,cyclophosphamide,Cytoxan,Alkylating agent,Nitrogen mustard,IV/PO,1,Small molecule
+ifex,ifosfamide,Ifex,Alkylating agent,Nitrogen mustard,IV,1,Small molecule
+alkeran,melphalan,Alkeran,Alkylating agent,Nitrogen mustard,IV/PO,1,Small molecule
+pepaxto,melphalan flufenamide,Pepaxto,Alkylating agent,Peptide-drug conjugate,IV,1,Small molecule
+treanda,bendamustine,Treanda,Alkylating agent,Nitrogen mustard,IV,1,Small molecule
+leukeran,chlorambucil,Leukeran,Alkylating agent,Nitrogen mustard,PO,1,Small molecule
+myleran,busulfan,Myleran,Alkylating agent,Alkyl sulfonate,PO,1,Small molecule
+busulfex,busulfan,Busulfex,Alkylating agent,Alkyl sulfonate,IV,1,Small molecule
+bicnu,carmustine,BiCNU,Alkylating agent,Nitrosourea,IV,1,Small molecule
+gliadel,carmustine,Gliadel,Alkylating agent,Nitrosourea,Intracavitary implant,1,Small molecule
+gleostine,lomustine,Gleostine,Alkylating agent,Nitrosourea,PO,1,Small molecule
+zanosar,streptozocin,Zanosar,Alkylating agent,Nitrosourea,IV,1,Small molecule
+tepadina,thiotepa,Tepadina,Alkylating agent,Ethylenimine,IV/Intravesical,1,Small molecule
+dtic,dacarbazine,DTIC-Dome,Alkylating agent,Triazene,IV,1,Small molecule
+temodar,temozolomide,Temodar,Alkylating agent,Triazene,PO/IV,1,Small molecule
+matulane,procarbazine,Matulane,Alkylating agent,Methylhydrazine,PO,1,Small molecule
+hexalen,altretamine,Hexalen,Alkylating agent,Triazine,PO,1,Small molecule
+yondelis,trabectedin,Yondelis,Alkylating agent,Tetrahydroisoquinoline alkaloid,IV,1,Small molecule
+zepzelca,lurbinectedin,Zepzelca,Alkylating agent,Tetrahydroisoquinoline alkaloid,IV,1,Small molecule
+platinol,cisplatin,Platinol,Platinum compound,Platinum,IV,1,Small molecule
+paraplatin,carboplatin,Paraplatin,Platinum compound,Platinum,IV,1,Small molecule
+eloxatin,oxaliplatin,Eloxatin,Platinum compound,Platinum,IV,1,Small molecule
+methotrexate,methotrexate,,Antimetabolite,Folate antagonist,IV/IM/IT/PO,1,Small molecule
+alimta,pemetrexed,Alimta,Antimetabolite,Folate antagonist,IV,1,Small molecule
+folotyn,pralatrexate,Folotyn,Antimetabolite,Folate antagonist,IV,1,Small molecule
+adrucil,fluorouracil,Adrucil,Antimetabolite,Pyrimidine analog,IV,1,Small molecule
+xeloda,capecitabine,Xeloda,Antimetabolite,Pyrimidine analog,PO,1,Small molecule
+fudr,floxuridine,FUDR,Antimetabolite,Pyrimidine analog,Intra-arterial,1,Small molecule
+lonsurf,trifluridine and tipiracil,Lonsurf,Antimetabolite,Pyrimidine analog,PO,1,Small molecule
+cytosar,cytarabine,Cytosar-U,Antimetabolite,Pyrimidine analog,IV/SC/IT,1,Small molecule
+depocyt,cytarabine liposome,DepoCyt,Antimetabolite,Pyrimidine analog,IT,1,Small molecule
+gemzar,gemcitabine,Gemzar,Antimetabolite,Pyrimidine analog,IV,1,Small molecule
+vidaza,azacitidine,Vidaza,Antimetabolite,Hypomethylating agent,IV/SC,1,Small molecule
+onureg,azacitidine,Onureg,Antimetabolite,Hypomethylating agent,PO,1,Small molecule
+dacogen,decitabine,Dacogen,Antimetabolite,Hypomethylating agent,IV,1,Small molecule
+inqovi,decitabine and cedazuridine,Inqovi,Antimetabolite,Hypomethylating agent,PO,1,Small molecule
+fludara,fludarabine,Fludara,Antimetabolite,Purine analog,IV,1,Small molecule
+leustatin,cladribine,Leustatin,Antimetabolite,Purine analog,IV,1,Small molecule
+clolar,clofarabine,Clolar,Antimetabolite,Purine analog,IV,1,Small molecule
+arranon,nelarabine,Arranon,Antimetabolite,Purine analog,IV,1,Small molecule
+nipent,pentostatin,Nipent,Antimetabolite,Purine analog,IV,1,Small molecule
+purinethol,mercaptopurine,Purinethol,Antimetabolite,Purine analog,PO,1,Small molecule
+tabloid,thioguanine,Tabloid,Antimetabolite,Purine analog,PO,1,Small molecule
+hydrea,hydroxyurea,Hydrea,Antimetabolite,Ribonucleotide reductase inhibitor,PO,1,Small molecule
+adriamycin,doxorubicin,Adriamycin,Antitumor antibiotic,Anthracycline,IV,1,Small molecule
+doxil,doxorubicin liposomal,Doxil,Antitumor antibiotic,Anthracycline,IV,1,Small molecule
+cerubidine,daunorubicin,Cerubidine,Antitumor antibiotic,Anthracycline,IV,1,Small molecule
+vyxeos,daunorubicin and cytarabine liposome,Vyxeos,Antitumor antibiotic,Anthracycline + pyrimidine analog,IV,1,Small molecule
+ellence,epirubicin,Ellence,Antitumor antibiotic,Anthracycline,IV,1,Small molecule
+idamycin,idarubicin,Idamycin,Antitumor antibiotic,Anthracycline,IV,1,Small molecule
+novantrone,mitoxantrone,Novantrone,Antitumor antibiotic,Anthracenedione,IV,1,Small molecule
+valstar,valrubicin,Valstar,Antitumor antibiotic,Anthracycline,Intravesical,1,Small molecule
+blenoxane,bleomycin,Blenoxane,Antitumor antibiotic,Glycopeptide,IV/IM/SC,1,Small molecule
+cosmegen,dactinomycin,Cosmegen,Antitumor antibiotic,Actinomycin,IV,1,Small molecule
+mutamycin,mitomycin,Mutamycin,Antitumor antibiotic,Mitomycin,IV,1,Small molecule
+jelmyto,mitomycin,Jelmyto,Antitumor antibiotic,Mitomycin,Pyelocalyceal,1,Small molecule
+camptosar,irinotecan,Camptosar,Topoisomerase inhibitor,Topoisomerase I,IV,1,Small molecule
+onivyde,irinotecan liposome,Onivyde,Topoisomerase inhibitor,Topoisomerase I,IV,1,Small molecule
+hycamtin,topotecan,Hycamtin,Topoisomerase inhibitor,Topoisomerase I,IV/PO,1,Small molecule
+vepesid,etoposide,VePesid,Topoisomerase inhibitor,Topoisomerase II,IV/PO,1,Small molecule
+etopophos,etoposide phosphate,Etopophos,Topoisomerase inhibitor,Topoisomerase II,IV,1,Small molecule
+taxol,paclitaxel,Taxol,Microtubule inhibitor,Taxane,IV,1,Small molecule
+abraxane,paclitaxel protein-bound,Abraxane,Microtubule inhibitor,Taxane,IV,1,Small molecule
+taxotere,docetaxel,Taxotere,Microtubule inhibitor,Taxane,IV,1,Small molecule
+jevtana,cabazitaxel,Jevtana,Microtubule inhibitor,Taxane,IV,1,Small molecule
+oncovin,vincristine,Oncovin,Microtubule inhibitor,Vinca alkaloid,IV,1,Small molecule
+marqibo,vincristine sulfate liposome,Marqibo,Microtubule inhibitor,Vinca alkaloid,IV,1,Small molecule
+velban,vinblastine,Velban,Microtubule inhibitor,Vinca alkaloid,IV,1,Small molecule
+navelbine,vinorelbine,Navelbine,Microtubule inhibitor,Vinca alkaloid,IV,1,Small molecule
+halaven,eribulin,Halaven,Microtubule inhibitor,Halichondrin,IV,1,Small molecule
+ixempra,ixabepilone,Ixempra,Microtubule inhibitor,Epothilone,IV,1,Small molecule
+emcyt,estramustine,Emcyt,Microtubule inhibitor,Estrogen-nitrogen mustard,PO,1,Small molecule
+trisenox,arsenic trioxide,Trisenox,Differentiating agent,Arsenical,IV,1,Small molecule
+vesanoid,tretinoin,Vesanoid,Differentiating agent,Retinoid,PO,0,Small molecule
+erwinaze,asparaginase Erwinia chrysanthemi,Erwinaze,Enzyme,Asparaginase,IM/IV,1,Biologic
+rylaze,asparaginase Erwinia chrysanthemi (recombinant)-rywn,Rylaze,Enzyme,Asparaginase,IM,1,Biologic
+oncaspar,pegaspargase,Oncaspar,Enzyme,Asparaginase,IM/IV,1,Biologic
+asparlas,calaspargase pegol-mknl,Asparlas,Enzyme,Asparaginase,IV,1,Biologic
+synribo,omacetaxine mepesuccinate,Synribo,Protein synthesis inhibitor,Cephalotaxine,SC,1,Small molecule
+lysodren,mitotane,Lysodren,Adrenolytic,Adrenal cytotoxic,PO,1,Small molecule
+targretin,bexarotene,Targretin,Retinoid,RXR agonist,PO,0,Small molecule
+istodax,romidepsin,Istodax,Epigenetic modifier,HDAC inhibitor,IV,0,Small molecule
+zolinza,vorinostat,Zolinza,Epigenetic modifier,HDAC inhibitor,PO,0,Small molecule
+beleodaq,belinostat,Beleodaq,Epigenetic modifier,HDAC inhibitor,IV,0,Small molecule
+farydak,panobinostat,Farydak,Epigenetic modifier,HDAC inhibitor,PO,0,Small molecule
+tazverik,tazemetostat,Tazverik,Epigenetic modifier,EZH2 inhibitor,PO,0,Small molecule
+revuforj,revumenib,Revuforj,Epigenetic modifier,Menin inhibitor,PO,0,Small molecule
+xpovio,selinexor,Xpovio,Nuclear export inhibitor,XPO1 inhibitor,PO,0,Small molecule
+venclexta,venetoclax,Venclexta,Apoptosis modulator,BCL-2 inhibitor,PO,0,Small molecule
+velcade,bortezomib,Velcade,Proteasome inhibitor,Proteasome inhibitor,IV/SC,0,Small molecule
+kyprolis,carfilzomib,Kyprolis,Proteasome inhibitor,Proteasome inhibitor,IV,0,Small molecule
+ninlaro,ixazomib,Ninlaro,Proteasome inhibitor,Proteasome inhibitor,PO,0,Small molecule
+thalomid,thalidomide,Thalomid,Immunomodulator,Thalidomide analog,PO,0,Small molecule
+revlimid,lenalidomide,Revlimid,Immunomodulator,Thalidomide analog,PO,0,Small molecule
+pomalyst,pomalidomide,Pomalyst,Immunomodulator,Thalidomide analog,PO,0,Small molecule
+proleukin,aldesleukin,Proleukin,Cytokine,Interleukin-2,IV,0,Biologic
+intron_a,interferon alfa-2b,Intron A,Cytokine,Interferon,IM/SC/IV,0,Biologic
+kimmtrak,tebentafusp-tebn,Kimmtrak,Bispecific T-cell engager,gp100 x CD3,IV,0,Biologic
+gleevec,imatinib,Gleevec,Kinase inhibitor,BCR-ABL / KIT / PDGFR,PO,0,Small molecule
+sprycel,dasatinib,Sprycel,Kinase inhibitor,BCR-ABL,PO,0,Small molecule
+tasigna,nilotinib,Tasigna,Kinase inhibitor,BCR-ABL,PO,0,Small molecule
+bosulif,bosutinib,Bosulif,Kinase inhibitor,BCR-ABL,PO,0,Small molecule
+iclusig,ponatinib,Iclusig,Kinase inhibitor,BCR-ABL,PO,0,Small molecule
+scemblix,asciminib,Scemblix,Kinase inhibitor,BCR-ABL (STAMP),PO,0,Small molecule
+iressa,gefitinib,Iressa,Kinase inhibitor,EGFR,PO,0,Small molecule
+tarceva,erlotinib,Tarceva,Kinase inhibitor,EGFR,PO,0,Small molecule
+gilotrif,afatinib,Gilotrif,Kinase inhibitor,EGFR/HER2,PO,0,Small molecule
+tagrisso,osimertinib,Tagrisso,Kinase inhibitor,EGFR,PO,0,Small molecule
+vizimpro,dacomitinib,Vizimpro,Kinase inhibitor,EGFR,PO,0,Small molecule
+exkivity,mobocertinib,Exkivity,Kinase inhibitor,EGFR exon 20,PO,0,Small molecule
+lazcluze,lazertinib,Lazcluze,Kinase inhibitor,EGFR,PO,0,Small molecule
+tykerb,lapatinib,Tykerb,Kinase inhibitor,EGFR/HER2,PO,0,Small molecule
+nerlynx,neratinib,Nerlynx,Kinase inhibitor,HER2,PO,0,Small molecule
+tukysa,tucatinib,Tukysa,Kinase inhibitor,HER2,PO,0,Small molecule
+xalkori,crizotinib,Xalkori,Kinase inhibitor,ALK/ROS1/MET,PO,0,Small molecule
+zykadia,ceritinib,Zykadia,Kinase inhibitor,ALK,PO,0,Small molecule
+alecensa,alectinib,Alecensa,Kinase inhibitor,ALK,PO,0,Small molecule
+alunbrig,brigatinib,Alunbrig,Kinase inhibitor,ALK,PO,0,Small molecule
+lorbrena,lorlatinib,Lorbrena,Kinase inhibitor,ALK/ROS1,PO,0,Small molecule
+rozlytrek,entrectinib,Rozlytrek,Kinase inhibitor,TRK/ROS1,PO,0,Small molecule
+vitrakvi,larotrectinib,Vitrakvi,Kinase inhibitor,TRK,PO,0,Small molecule
+augtyro,repotrectinib,Augtyro,Kinase inhibitor,ROS1/TRK,PO,0,Small molecule
+tabrecta,capmatinib,Tabrecta,Kinase inhibitor,MET,PO,0,Small molecule
+tepmetko,tepotinib,Tepmetko,Kinase inhibitor,MET,PO,0,Small molecule
+retevmo,selpercatinib,Retevmo,Kinase inhibitor,RET,PO,0,Small molecule
+gavreto,pralsetinib,Gavreto,Kinase inhibitor,RET,PO,0,Small molecule
+lumakras,sotorasib,Lumakras,KRAS inhibitor,KRAS G12C,PO,0,Small molecule
+krazati,adagrasib,Krazati,KRAS inhibitor,KRAS G12C,PO,0,Small molecule
+zelboraf,vemurafenib,Zelboraf,Kinase inhibitor,BRAF,PO,0,Small molecule
+tafinlar,dabrafenib,Tafinlar,Kinase inhibitor,BRAF,PO,0,Small molecule
+mekinist,trametinib,Mekinist,Kinase inhibitor,MEK,PO,0,Small molecule
+braftovi,encorafenib,Braftovi,Kinase inhibitor,BRAF,PO,0,Small molecule
+mektovi,binimetinib,Mektovi,Kinase inhibitor,MEK,PO,0,Small molecule
+cotellic,cobimetinib,Cotellic,Kinase inhibitor,MEK,PO,0,Small molecule
+nexavar,sorafenib,Nexavar,Kinase inhibitor,Multikinase (VEGFR/RAF),PO,0,Small molecule
+sutent,sunitinib,Sutent,Kinase inhibitor,Multikinase (VEGFR/KIT),PO,0,Small molecule
+votrient,pazopanib,Votrient,Kinase inhibitor,Multikinase (VEGFR),PO,0,Small molecule
+inlyta,axitinib,Inlyta,Kinase inhibitor,VEGFR,PO,0,Small molecule
+cabometyx,cabozantinib,Cabometyx,Kinase inhibitor,Multikinase (MET/VEGFR/AXL),PO,0,Small molecule
+cometriq,cabozantinib,Cometriq,Kinase inhibitor,Multikinase (MET/VEGFR/RET),PO,0,Small molecule
+lenvima,lenvatinib,Lenvima,Kinase inhibitor,Multikinase (VEGFR),PO,0,Small molecule
+stivarga,regorafenib,Stivarga,Kinase inhibitor,Multikinase (VEGFR),PO,0,Small molecule
+caprelsa,vandetanib,Caprelsa,Kinase inhibitor,Multikinase (RET/VEGFR/EGFR),PO,0,Small molecule
+fotivda,tivozanib,Fotivda,Kinase inhibitor,VEGFR,PO,0,Small molecule
+fruzaqla,fruquintinib,Fruzaqla,Kinase inhibitor,VEGFR,PO,0,Small molecule
+qinlock,ripretinib,Qinlock,Kinase inhibitor,KIT/PDGFRA,PO,0,Small molecule
+ayvakit,avapritinib,Ayvakit,Kinase inhibitor,KIT/PDGFRA,PO,0,Small molecule
+afinitor,everolimus,Afinitor,Kinase inhibitor,mTOR,PO,0,Small molecule
+torisel,temsirolimus,Torisel,Kinase inhibitor,mTOR,IV,0,Small molecule
+ibrance,palbociclib,Ibrance,Kinase inhibitor,CDK4/6,PO,0,Small molecule
+kisqali,ribociclib,Kisqali,Kinase inhibitor,CDK4/6,PO,0,Small molecule
+verzenio,abemaciclib,Verzenio,Kinase inhibitor,CDK4/6,PO,0,Small molecule
+piqray,alpelisib,Piqray,Kinase inhibitor,PI3K-alpha,PO,0,Small molecule
+truqap,capivasertib,Truqap,Kinase inhibitor,AKT,PO,0,Small molecule
+itovebi,inavolisib,Itovebi,Kinase inhibitor,PI3K-alpha,PO,0,Small molecule
+zydelig,idelalisib,Zydelig,Kinase inhibitor,PI3K-delta,PO,0,Small molecule
+aliqopa,copanlisib,Aliqopa,Kinase inhibitor,PI3K,IV,0,Small molecule
+copiktra,duvelisib,Copiktra,Kinase inhibitor,PI3K-delta/gamma,PO,0,Small molecule
+ukoniq,umbralisib,Ukoniq,Kinase inhibitor,PI3K-delta/CK1-epsilon,PO,0,Small molecule
+imbruvica,ibrutinib,Imbruvica,Kinase inhibitor,BTK,PO,0,Small molecule
+calquence,acalabrutinib,Calquence,Kinase inhibitor,BTK,PO,0,Small molecule
+brukinsa,zanubrutinib,Brukinsa,Kinase inhibitor,BTK,PO,0,Small molecule
+jaypirca,pirtobrutinib,Jaypirca,Kinase inhibitor,BTK (non-covalent),PO,0,Small molecule
+jakafi,ruxolitinib,Jakafi,Kinase inhibitor,JAK1/2,PO,0,Small molecule
+inrebic,fedratinib,Inrebic,Kinase inhibitor,JAK2,PO,0,Small molecule
+vonjo,pacritinib,Vonjo,Kinase inhibitor,JAK2/FLT3,PO,0,Small molecule
+ojjaara,momelotinib,Ojjaara,Kinase inhibitor,JAK1/2/ACVR1,PO,0,Small molecule
+rydapt,midostaurin,Rydapt,Kinase inhibitor,FLT3/KIT,PO,0,Small molecule
+xospata,gilteritinib,Xospata,Kinase inhibitor,FLT3,PO,0,Small molecule
+vanflyta,quizartinib,Vanflyta,Kinase inhibitor,FLT3,PO,0,Small molecule
+tibsovo,ivosidenib,Tibsovo,IDH inhibitor,IDH1,PO,0,Small molecule
+idhifa,enasidenib,Idhifa,IDH inhibitor,IDH2,PO,0,Small molecule
+rezlidhia,olutasidenib,Rezlidhia,IDH inhibitor,IDH1,PO,0,Small molecule
+voranigo,vorasidenib,Voranigo,IDH inhibitor,IDH1/2,PO,0,Small molecule
+daurismo,glasdegib,Daurismo,Hedgehog pathway inhibitor,SMO,PO,0,Small molecule
+erivedge,vismodegib,Erivedge,Hedgehog pathway inhibitor,SMO,PO,0,Small molecule
+odomzo,sonidegib,Odomzo,Hedgehog pathway inhibitor,SMO,PO,0,Small molecule
+lynparza,olaparib,Lynparza,PARP inhibitor,PARP,PO,0,Small molecule
+rubraca,rucaparib,Rubraca,PARP inhibitor,PARP,PO,0,Small molecule
+zejula,niraparib,Zejula,PARP inhibitor,PARP,PO,0,Small molecule
+talzenna,talazoparib,Talzenna,PARP inhibitor,PARP,PO,0,Small molecule
+balversa,erdafitinib,Balversa,Kinase inhibitor,FGFR,PO,0,Small molecule
+pemazyre,pemigatinib,Pemazyre,Kinase inhibitor,FGFR,PO,0,Small molecule
+truseltiq,infigratinib,Truseltiq,Kinase inhibitor,FGFR,PO,0,Small molecule
+lytgobi,futibatinib,Lytgobi,Kinase inhibitor,FGFR,PO,0,Small molecule
+nolvadex,tamoxifen,Nolvadex,Hormonal agent,Selective estrogen receptor modulator,PO,0,Small molecule
+arimidex,anastrozole,Arimidex,Hormonal agent,Aromatase inhibitor,PO,0,Small molecule
+femara,letrozole,Femara,Hormonal agent,Aromatase inhibitor,PO,0,Small molecule
+aromasin,exemestane,Aromasin,Hormonal agent,Aromatase inhibitor,PO,0,Small molecule
+faslodex,fulvestrant,Faslodex,Hormonal agent,Selective estrogen receptor degrader,IM,0,Small molecule
+orserdu,elacestrant,Orserdu,Hormonal agent,Selective estrogen receptor degrader,PO,0,Small molecule
+zytiga,abiraterone acetate,Zytiga,Hormonal agent,CYP17 inhibitor,PO,0,Small molecule
+xtandi,enzalutamide,Xtandi,Hormonal agent,Androgen receptor inhibitor,PO,0,Small molecule
+erleada,apalutamide,Erleada,Hormonal agent,Androgen receptor inhibitor,PO,0,Small molecule
+nubeqa,darolutamide,Nubeqa,Hormonal agent,Androgen receptor inhibitor,PO,0,Small molecule
+casodex,bicalutamide,Casodex,Hormonal agent,Androgen receptor inhibitor,PO,0,Small molecule
+lupron_depot,leuprolide acetate,Lupron Depot,Hormonal agent,GnRH agonist,IM,0,Small molecule
+firmagon,degarelix,Firmagon,Hormonal agent,GnRH antagonist,SC,0,Small molecule
+orgovyx,relugolix,Orgovyx,Hormonal agent,GnRH antagonist,PO,0,Small molecule
+rituxan,rituximab,Rituxan,Monoclonal antibody,Anti-CD20,IV,0,Biologic
+gazyva,obinutuzumab,Gazyva,Monoclonal antibody,Anti-CD20,IV,0,Biologic
+arzerra,ofatumumab,Arzerra,Monoclonal antibody,Anti-CD20,IV,0,Biologic
+herceptin,trastuzumab,Herceptin,Monoclonal antibody,Anti-HER2,IV,0,Biologic
+perjeta,pertuzumab,Perjeta,Monoclonal antibody,Anti-HER2,IV,0,Biologic
+margenza,margetuximab-cmkb,Margenza,Monoclonal antibody,Anti-HER2,IV,0,Biologic
+kadcyla,ado-trastuzumab emtansine,Kadcyla,Antibody-drug conjugate,Anti-HER2 ADC,IV,1,Biologic
+enhertu,fam-trastuzumab deruxtecan-nxki,Enhertu,Antibody-drug conjugate,Anti-HER2 ADC,IV,1,Biologic
+avastin,bevacizumab,Avastin,Monoclonal antibody,Anti-VEGF-A,IV,0,Biologic
+cyramza,ramucirumab,Cyramza,Monoclonal antibody,Anti-VEGFR2,IV,0,Biologic
+zaltrap,ziv-aflibercept,Zaltrap,Fusion protein,VEGF trap,IV,0,Biologic
+erbitux,cetuximab,Erbitux,Monoclonal antibody,Anti-EGFR,IV,0,Biologic
+vectibix,panitumumab,Vectibix,Monoclonal antibody,Anti-EGFR,IV,0,Biologic
+portrazza,necitumumab,Portrazza,Monoclonal antibody,Anti-EGFR,IV,0,Biologic
+rybrevant,amivantamab-vmjw,Rybrevant,Bispecific antibody,EGFR x MET,IV,0,Biologic
+darzalex,daratumumab,Darzalex,Monoclonal antibody,Anti-CD38,IV,0,Biologic
+sarclisa,isatuximab-irfc,Sarclisa,Monoclonal antibody,Anti-CD38,IV,0,Biologic
+empliciti,elotuzumab,Empliciti,Monoclonal antibody,Anti-SLAMF7,IV,0,Biologic
+campath,alemtuzumab,Campath,Monoclonal antibody,Anti-CD52,IV,0,Biologic
+adcetris,brentuximab vedotin,Adcetris,Antibody-drug conjugate,Anti-CD30 ADC,IV,1,Biologic
+polivy,polatuzumab vedotin-piiq,Polivy,Antibody-drug conjugate,Anti-CD79b ADC,IV,1,Biologic
+mylotarg,gemtuzumab ozogamicin,Mylotarg,Antibody-drug conjugate,Anti-CD33 ADC,IV,1,Biologic
+besponsa,inotuzumab ozogamicin,Besponsa,Antibody-drug conjugate,Anti-CD22 ADC,IV,1,Biologic
+padcev,enfortumab vedotin-ejfv,Padcev,Antibody-drug conjugate,Anti-Nectin-4 ADC,IV,1,Biologic
+trodelvy,sacituzumab govitecan-hziy,Trodelvy,Antibody-drug conjugate,Anti-Trop-2 ADC,IV,1,Biologic
+tivdak,tisotumab vedotin-tftv,Tivdak,Antibody-drug conjugate,Anti-tissue factor ADC,IV,1,Biologic
+elahere,mirvetuximab soravtansine-gynx,Elahere,Antibody-drug conjugate,Anti-FRalpha ADC,IV,1,Biologic
+zynlonta,loncastuximab tesirine-lpyl,Zynlonta,Antibody-drug conjugate,Anti-CD19 ADC,IV,1,Biologic
+blenrep,belantamab mafodotin-blmf,Blenrep,Antibody-drug conjugate,Anti-BCMA ADC,IV,1,Biologic
+lumoxiti,moxetumomab pasudotox-tdfk,Lumoxiti,Immunotoxin,Anti-CD22 immunotoxin,IV,1,Biologic
+lartruvo,olaratumab,Lartruvo,Monoclonal antibody,Anti-PDGFRalpha,IV,0,Biologic
+unituxin,dinutuximab,Unituxin,Monoclonal antibody,Anti-GD2,IV,0,Biologic
+danyelza,naxitamab-gqgk,Danyelza,Monoclonal antibody,Anti-GD2,IV,0,Biologic
+poteligeo,mogamulizumab-kpkc,Poteligeo,Monoclonal antibody,Anti-CCR4,IV,0,Biologic
+monjuvi,tafasitamab-cxix,Monjuvi,Monoclonal antibody,Anti-CD19,IV,0,Biologic
+vyloy,zolbetuximab-clzb,Vyloy,Monoclonal antibody,Anti-claudin 18.2,IV,0,Biologic
+blincyto,blinatumomab,Blincyto,Bispecific T-cell engager,CD19 x CD3,IV,0,Biologic
+tecvayli,teclistamab-cqyv,Tecvayli,Bispecific T-cell engager,BCMA x CD3,SC,0,Biologic
+talvey,talquetamab-tgvs,Talvey,Bispecific T-cell engager,GPRC5D x CD3,SC,0,Biologic
+elrexfio,elranatamab-bcmm,Elrexfio,Bispecific T-cell engager,BCMA x CD3,SC,0,Biologic
+epkinly,epcoritamab-bysp,Epkinly,Bispecific T-cell engager,CD20 x CD3,SC,0,Biologic
+columvi,glofitamab-gxbm,Columvi,Bispecific T-cell engager,CD20 x CD3,IV,0,Biologic
+lunsumio,mosunetuzumab-axgb,Lunsumio,Bispecific T-cell engager,CD20 x CD3,IV,0,Biologic
+imdelltra,tarlatamab-dlle,Imdelltra,Bispecific T-cell engager,DLL3 x CD3,IV,0,Biologic
+yervoy,ipilimumab,Yervoy,Immune checkpoint inhibitor,Anti-CTLA-4,IV,0,Biologic
+imjudo,tremelimumab-actl,Imjudo,Immune checkpoint inhibitor,Anti-CTLA-4,IV,0,Biologic
+opdivo,nivolumab,Opdivo,Immune checkpoint inhibitor,Anti-PD-1,IV,0,Biologic
+opdualag,nivolumab and relatlimab-rmbw,Opdualag,Immune checkpoint inhibitor,Anti-PD-1 + anti-LAG-3,IV,0,Biologic
+keytruda,pembrolizumab,Keytruda,Immune checkpoint inhibitor,Anti-PD-1,IV,0,Biologic
+libtayo,cemiplimab-rwlc,Libtayo,Immune checkpoint inhibitor,Anti-PD-1,IV,0,Biologic
+jemperli,dostarlimab-gxly,Jemperli,Immune checkpoint inhibitor,Anti-PD-1,IV,0,Biologic
+zynyz,retifanlimab-dlwr,Zynyz,Immune checkpoint inhibitor,Anti-PD-1,IV,0,Biologic
+loqtorzi,toripalimab-tpzi,Loqtorzi,Immune checkpoint inhibitor,Anti-PD-1,IV,0,Biologic
+tevimbra,tislelizumab-jsgr,Tevimbra,Immune checkpoint inhibitor,Anti-PD-1,IV,0,Biologic
+tecentriq,atezolizumab,Tecentriq,Immune checkpoint inhibitor,Anti-PD-L1,IV,0,Biologic
+imfinzi,durvalumab,Imfinzi,Immune checkpoint inhibitor,Anti-PD-L1,IV,0,Biologic
+bavencio,avelumab,Bavencio,Immune checkpoint inhibitor,Anti-PD-L1,IV,0,Biologic

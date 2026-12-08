@@ -1,0 +1,3 @@
+approval_level_id,agency,agency_name,level_name,level_description,is_full_approval,requires_confirmatory_trial
+REG,FDA,U.S. Food and Drug Administration,Regular approval,"Traditional approval based on demonstrated clinical benefit (21 CFR 314.105 / 601.4). Pre-1992 approvals are recorded at this level.",1,0
+ACC,FDA,U.S. Food and Drug Administration,Accelerated approval,"Approval based on a surrogate or intermediate endpoint reasonably likely to predict clinical benefit (21 CFR 314 Subpart H / 601 Subpart E); continued approval is contingent on a confirmatory trial.",0,1
